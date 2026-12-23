@@ -1,4 +1,4 @@
-﻿using System.Collections;
+using System.Collections;
 using UnityEngine;
 
 /// <summary>
@@ -17,7 +17,7 @@ public class EnemyDropper : MonoBehaviour
     void Awake()
     {
         if (itemDatabase == null)
-            itemDatabase = FindObjectOfType<ItemDatabase>();
+            itemDatabase = FindFirstObjectByType<ItemDatabase>();
     }
 
     public void Drop(Vector3 dropPosition)

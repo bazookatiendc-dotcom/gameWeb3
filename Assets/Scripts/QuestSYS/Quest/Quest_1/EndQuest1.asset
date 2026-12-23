@@ -13,5 +13,7 @@ MonoBehaviour:
   m_Name: EndQuest1
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
   lines:
-  - speaker: {fileID: 11400000, guid: e16e4dc24771dd84a864600aafd1ce26, type: 2}
-    text: "T\u1EF1 do kh\xE1m ph\xE1 nh\xE9!"
+  - speaker: {fileID: 11400000, guid: b98ef66264c37f74a9afd116c4a03bb2, type: 2}
+    text: "\u0110\u1EEBng c\xF3 \u0111\u1EE9ng \u0111\xF3. \u0110\u1ED3ng c\u1ECF
+      \u1EDF ph\xEDa b\u1EAFc, \u0111i tr\u01B0\u1EDBc \u0111i. V\xE0 \u0111\u1EE9ng
+      xu\xF4i gi\xF3 gi\xF9m t\xF4i, ng\u01B0\u1EDDi anh to\xE0n m\xF9i h\xE0nh."

@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8776e9ac0ffaf5f4c840ce7873093adf, type: 3}
+  m_Name: Meadow_Start
+  m_EditorClassIdentifier: Assembly-CSharp::TalkObjective
+  description: "Nh\u1EADn vi\u1EC7c d\u1ECDn \u0111\u1ED3ng c\u1ECF"
+  displayText: "N\xF3i chuy\u1EC7n v\u1EDBi Anhb"
+  isCompleted: 0
+  npcID: npc1
+  dialogueToPlay:
+  - {fileID: 11400000, guid: ce1029cd1110bd54596ddcef9cd9983c, type: 2}

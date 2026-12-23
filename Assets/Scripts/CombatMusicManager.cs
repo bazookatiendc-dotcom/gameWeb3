@@ -42,6 +42,7 @@ public class CombatMusicManager : MonoBehaviour
         if (shouldCombat == isInCombat) return;
 
         isInCombat = shouldCombat;
-        AudioManager.Instance.PlayMusic(isInCombat ? musicIndexCombat : musicIndexNormal);
+        // Lúc thoát game, quái bị hủy sau AudioManager thì không còn gì để phát
+        if (AudioManager.Instance != null) AudioManager.Instance.PlayMusic(isInCombat ? musicIndexCombat : musicIndexNormal);
     }
 }

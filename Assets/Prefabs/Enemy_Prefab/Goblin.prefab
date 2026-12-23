@@ -283,6 +283,9 @@ GameObject:
   - component: {fileID: 7661104718481614966}
   - component: {fileID: 7790367450044914720}
   - component: {fileID: 6212201897034024926}
+  - component: {fileID: 1393398045386603237}
+  - component: {fileID: 1175649419115114906}
+  - component: {fileID: 5827807761250175514}
   m_Layer: 6
   m_Name: Goblin
   m_TagString: Untagged
@@ -447,17 +450,100 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f733b8b1ed030e846bca50ca6bbe1de4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NormalEnemy
+  species: goblin
+  displayName: Goblin
+  level: 3
+  elite: 0
+  boss: 0
   player: {fileID: 0}
   detectionRange: 4
   attackRange: 1.2
   moveSpeed: 3
+  keepDistance: 0
+  knockbackResistance: 0
+  deathFx: {fileID: 11400000, guid: f928d20bbcd96854999c584834cade0a, type: 2}
   showAttackGizmos: 1
   hpBarFill: {fileID: 532667950480799757}
-  maxHealth: 10
-  attackDamage: 1
+  maxHealth: 348
+  attackDamage: 48
   attackCooldown: 1.5
   defense: 0
   exp: 10
+  coin: 10
+--- !u!114 &1393398045386603237
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4980931150595237419}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a269cb14430166c4e8b9f426327dfc7d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ChargeSkill
+  minRange: 2
+  maxRange: 4.5
+  cooldown: 6
+  minPhase: 0
+  castTime: 0.5
+  damageMultiplier: 1.5
+  sfx: 7
+  speed: 10
+  distance: 4
+  hitRadius: 0.7
+  trail: {r: 1, g: 0.4, b: 0.3, a: 0.5}
+  startFx: {fileID: 0}
+  repeats: 1
+  slashFx: {fileID: 0}
+--- !u!114 &1175649419115114906
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4980931150595237419}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0c75269d4b7323d428da705d65f675dd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LootDropper
+  loot:
+  - itemId: mat_fang
+    chance: 0.55
+    min: 1
+    max: 2
+  - itemId: potion_hp
+    chance: 0.08
+    min: 1
+    max: 1
+--- !u!114 &5827807761250175514
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4980931150595237419}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 478ce21a86cff9947b0f56918db6bb77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LeapSkill
+  minRange: 2.5
+  maxRange: 5
+  cooldown: 9
+  minPhase: 0
+  castTime: 0.35
+  damageMultiplier: 1.3
+  sfx: 5
+  radius: 1.2
+  airTime: 0.65
+  height: 1.6
+  hops: 1
+  shake: 0.12
+  color: {r: 0.7, g: 1, b: 0.45, a: 1}
+  shards: 0
+  shard: {fileID: 0}
 --- !u!1 &5632420859688304560
 GameObject:
   m_ObjectHideFlags: 0

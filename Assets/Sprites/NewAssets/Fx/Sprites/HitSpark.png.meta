@@ -1,0 +1,426 @@
+fileFormatVersion: 2
+guid: b16292ee0c9a624428175ecb1e7efe00
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7116089565800572974
+    second: HitSpark_0
+  - first:
+      213: 4187206371600509274
+    second: HitSpark_1
+  - first:
+      213: -8820623472752131227
+    second: HitSpark_2
+  - first:
+      213: 7591610923281283366
+    second: HitSpark_3
+  - first:
+      213: 4928048972345916742
+    second: HitSpark_4
+  - first:
+      213: -1650074953439459168
+    second: HitSpark_5
+  - first:
+      213: -7364613245852335506
+    second: HitSpark_6
+  - first:
+      213: 5699171948844125215
+    second: HitSpark_7
+  - first:
+      213: 2851391219810859494
+    second: HitSpark_8
+  - first:
+      213: 8055371373605761189
+    second: HitSpark_9
+  - first:
+      213: -4334624468212570283
+    second: HitSpark_10
+  - first:
+      213: 8920122965406495583
+    second: HitSpark_11
+  - first:
+      213: -5573748192339832010
+    second: HitSpark_12
+  - first:
+      213: -6633457484674126430
+    second: HitSpark_13
+  - first:
+      213: -1634256551660845996
+    second: HitSpark_14
+  - first:
+      213: -3717300011297294218
+    second: HitSpark_15
+  - first:
+      213: -5294672062700852712
+    second: HitSpark_16
+  - first:
+      213: 5751002972836464833
+    second: HitSpark_17
+  - first:
+      213: 3722536746719755830
+    second: HitSpark_18
+  - first:
+      213: 7890835342120735552
+    second: HitSpark_19
+  - first:
+      213: 2100636106126891266
+    second: HitSpark_20
+  - first:
+      213: -3767996813814092557
+    second: HitSpark_21
+  - first:
+      213: 5780807051535821271
+    second: HitSpark_22
+  - first:
+      213: -6876454387027258483
+    second: HitSpark_23
+  - first:
+      213: -6272717167664955483
+    second: HitSpark_24
+  - first:
+      213: -5085980680597614403
+    second: HitSpark_25
+  - first:
+      213: -1383050074523137666
+    second: HitSpark_26
+  - first:
+      213: -2337632162646784672
+    second: HitSpark_27
+  - first:
+      213: -6772819928574483289
+    second: HitSpark_28
+  - first:
+      213: -282485836976859713
+    second: HitSpark_29
+  - first:
+      213: -8368144828594135184
+    second: HitSpark_30
+  - first:
+      213: 657017524814265949
+    second: HitSpark_31
+  - first:
+      213: 8212827594153509149
+    second: HitSpark_32
+  - first:
+      213: -2953234612953356963
+    second: HitSpark_33
+  - first:
+      213: -2358748620646244248
+    second: HitSpark_34
+  - first:
+      213: -2292932337123667636
+    second: HitSpark_35
+  - first:
+      213: -814087139215157784
+    second: HitSpark_36
+  - first:
+      213: 2828211676883118913
+    second: HitSpark_37
+  - first:
+      213: 5708992933104565420
+    second: HitSpark_38
+  - first:
+      213: -6392966570861376058
+    second: HitSpark_39
+  - first:
+      213: 8354872601103608924
+    second: HitSpark_40
+  - first:
+      213: -6798062373661309353
+    second: HitSpark_41
+  - first:
+      213: -1577735399408613845
+    second: HitSpark_42
+  - first:
+      213: -1974416540745855851
+    second: HitSpark_43
+  - first:
+      213: -2139397279963072626
+    second: HitSpark_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 58.18182
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: HitSpark_00
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b38baf3b9f256c9468175e6074dfe986
+      internalID: -1198021137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitSpark_01
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 1
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 985ad84b63076e843bd1a85267ea8f5b
+      internalID: 1566235954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitSpark_02
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 1
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36e00e1ad6111f94a9f8a04fb54d4b34
+      internalID: -2029504189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitSpark_03
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 1
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01c3fe335d2bd4c4d83be68404818ec0
+      internalID: -616723556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitSpark_04
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 1
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4515705e354caa44a37d709670463fe
+      internalID: 23932271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitSpark_05
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 1
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e17c30146a89be44b9a62699fb2f578d
+      internalID: -1011589696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitSpark_06
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 1
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffd1b1cb32dbfde4aa03fc51b490535d
+      internalID: -618974151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 24b2ac6f42b118740ab33d2f78575f06
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      HitSpark_00: -1198021137
+      HitSpark_01: 1566235954
+      HitSpark_02: -2029504189
+      HitSpark_03: -616723556
+      HitSpark_04: 23932271
+      HitSpark_05: -1011589696
+      HitSpark_06: -618974151
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

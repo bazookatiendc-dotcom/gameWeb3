@@ -1,0 +1,76 @@
+{
+ "items": [
+  {
+   "name": "SporeShot",
+   "w": 12,
+   "h": 10,
+   "cols": 4,
+   "rows": 1,
+   "count": 4,
+   "fps": 12,
+   "ppu": 22,
+   "order": 20,
+   "tint": "FFFFFF"
+  },
+  {
+   "name": "SporeHit",
+   "w": 20,
+   "h": 18,
+   "cols": 4,
+   "rows": 1,
+   "count": 4,
+   "fps": 16,
+   "ppu": 14,
+   "order": 20,
+   "tint": "FFFFFF"
+  },
+  {
+   "name": "EyeShot",
+   "w": 16,
+   "h": 16,
+   "cols": 3,
+   "rows": 1,
+   "count": 3,
+   "fps": 12,
+   "ppu": 26,
+   "order": 20,
+   "tint": "FFFFFF"
+  },
+  {
+   "name": "EyeHit",
+   "w": 46,
+   "h": 44,
+   "cols": 5,
+   "rows": 1,
+   "count": 5,
+   "fps": 18,
+   "ppu": 24,
+   "order": 20,
+   "tint": "FFFFFF"
+  },
+  {
+   "name": "Dynamite",
+   "w": 32,
+   "h": 52,
+   "cols": 6,
+   "rows": 1,
+   "count": 6,
+   "fps": 12,
+   "ppu": 64,
+   "order": 20,
+   "tint": "FFFFFF"
+  },
+  {
+   "name": "TntExplosion",
+   "w": 106,
+   "h": 113,
+   "cols": 9,
+   "rows": 1,
+   "count": 9,
+   "fps": 16,
+   "ppu": 64,
+   "order": 20,
+   "tint": "FFFFFF"
+  }
+ ]
+}

@@ -1,13 +1,10 @@
-﻿using UnityEngine;
+using UnityEngine;
 using Thirdweb;
 using System.Threading.Tasks;
 using TMPro;
 using UnityEngine.SceneManagement;
 using System.Numerics;
-using UnityEngine.Networking;
-using System.Collections;
 using System;
-using NUnit.Framework.Interfaces;
 
 public class Web3Manager : MonoBehaviour
 {
@@ -22,7 +19,9 @@ public class Web3Manager : MonoBehaviour
     {""inputs"":[{""internalType"":""address"",""name"":""to"",""type"":""address""},{""internalType"":""string"",""name"":""uri"",""type"":""string""}],""name"":""mintItem"",""outputs"":[{""internalType"":""uint256"",""name"":"""",""type"":""uint256""}],""stateMutability"":""nonpayable"",""type"":""function""},
     {""inputs"":[{""internalType"":""uint256"",""name"":""tokenId"",""type"":""uint256""},{""internalType"":""uint256"",""name"":""price"",""type"":""uint256""}],""name"":""listItem"",""outputs"":[],""stateMutability"":""nonpayable"",""type"":""function""},
     {""inputs"":[{""internalType"":""uint256"",""name"":""tokenId"",""type"":""uint256""}],""name"":""buyItem"",""outputs"":[],""stateMutability"":""payable"",""type"":""function""},
-    {""inputs"":[{""internalType"":""address"",""name"":""owner"",""type"":""address""},{""internalType"":""address"",""name"":""operator"",""type"":""address""}],""name"":""isApprovedForAll"",""outputs"":[{""internalType"":""bool"",""name"":"""",""type"":""bool""}],""stateMutability"":""view"",""type"":""function""}
+    {""inputs"":[{""internalType"":""address"",""name"":""owner"",""type"":""address""},{""internalType"":""address"",""name"":""operator"",""type"":""address""}],""name"":""isApprovedForAll"",""outputs"":[{""internalType"":""bool"",""name"":"""",""type"":""bool""}],""stateMutability"":""view"",""type"":""function""},
+    {""inputs"":[{""internalType"":""address"",""name"":""operator"",""type"":""address""},{""internalType"":""bool"",""name"":""approved"",""type"":""bool""}],""name"":""setApprovalForAll"",""outputs"":[],""stateMutability"":""nonpayable"",""type"":""function""},
+    {""inputs"":[{""internalType"":""uint256"",""name"":""tokenId"",""type"":""uint256""}],""name"":""ownerOf"",""outputs"":[{""internalType"":""address"",""name"":"""",""type"":""address""}],""stateMutability"":""view"",""type"":""function""}
 ]";
 
 
@@ -38,8 +37,39 @@ public class Web3Manager : MonoBehaviour
         Debug.LogError(msg);*/
     }
 
+    // Trên WebGL, giao dịch có thể đã gửi thành công nhưng SDK vẫn báo lỗi khi lấy receipt.
+    // Trả về true nếu đã có receipt, false nếu đã gửi nhưng chưa xác nhận được. Lỗi khác thì ném ra.
+    private static async Task<bool> WriteAndConfirm(Contract contract, string functionName, params object[] args)
+    {
+        try
+        {
+            // Tham số đầu là TransactionRequest khi cần gửi kèm ETH
+            if (args.Length > 0 && args[0] is TransactionRequest options)
+                await contract.Write(functionName, options, args[1..]);
+            else
+                await contract.Write(functionName, args);
+            return true;
+        }
+        catch (System.Exception e)
+        {
+            if (!e.Message.Contains("eth_getTransactionReceipt")) throw;
+            return false;
+        }
+    }
+
+    private static async Task<bool> WaitUntilOnChain(Func<Task<bool>> condition, float timeoutSeconds = 90f)
+    {
+        float deadline = Time.realtimeSinceStartup + timeoutSeconds;
+        while (!await condition())
+        {
+            if (Time.realtimeSinceStartup >= deadline) return false;
+            await Awaitable.WaitForSecondsAsync(3f);
+        }
+        return true;
+    }
+
     // ================= MINT =================
-    public async Task<string> MintNFT(string walletAddress, string itemID, ItemData item, string docId)
+    public async Task<string> MintNFT(string walletAddress, ItemData item)
     {
         ShowError("Đang mint NFT...");
         try
@@ -50,7 +80,11 @@ public class Web3Manager : MonoBehaviour
             //"ipfs://bafkreidaaasgjwzoa23wfshm3pjh6tz5hl2imctm334arxgel5sz4twodm";
             //"ipfs://bafkreie7vr2h2fypya4czvyfdxkkxzfv4tyiqbafakxxiyycme6dnewgge";
 
-            await contract.Write("mintItem", walletAddress, uri);
+            var idBeforeMint = await contract.Read<BigInteger>("nextTokenId");
+
+            bool confirmed = await WriteAndConfirm(contract, "mintItem", walletAddress, uri);
+            if (!confirmed && !await WaitUntilOnChain(async () => await contract.Read<BigInteger>("nextTokenId") > idBeforeMint))
+                throw new System.Exception("Giao dịch mint chưa được xác nhận trên blockchain");
 
             var nextId = await contract.Read<BigInteger>("nextTokenId");
 
@@ -64,12 +98,7 @@ public class Web3Manager : MonoBehaviour
         }
         catch (System.Exception e)
         {
-            if (e.Message.Contains("eth_getTransactionReceipt"))
-            {
-                ShowError("Mint pending nhưng vẫn thành công (WebGL bug)");
-                return "1";
-            }
-
+            Debug.LogError("Mint lỗi: " + e);
             ShowError("Mint lỗi: " + e.Message);
             return "failed";
         }
@@ -88,14 +117,17 @@ public class Web3Manager : MonoBehaviour
             bool approved = await contract.Read<bool>("isApprovedForAll", myAddress, contractAddress);
             if (!approved)
             {
-                await contract.Write("setApprovalForAll", contractAddress, true);
+                bool confirmed = await WriteAndConfirm(contract, "setApprovalForAll", contractAddress, true);
+                if (!confirmed && !await WaitUntilOnChain(() => contract.Read<bool>("isApprovedForAll", myAddress, contractAddress)))
+                    throw new System.Exception("Giao dịch approve chưa được xác nhận trên blockchain");
             }
 
-            await contract.Write("listItem", tokenId, priceWei);
+            await WriteAndConfirm(contract, "listItem", tokenId, priceWei);
             return "success";
         }
         catch (System.Exception e)
         {
+            Debug.LogError("List lỗi: " + e);
             ShowError("List lỗi: " + e.Message);
             return "failed";
         }
@@ -108,29 +140,19 @@ public class Web3Manager : MonoBehaviour
         {
             var contract = ThirdwebManager.Instance.SDK.GetContract(contractAddress, contractABI);
 
-            Debug.Log("--- DEBUG BUY ---");
-            Debug.Log("Token ID: " + tokenId);
-            Debug.Log("Giá nhận từ UI (Eth): " + priceEth);
+            string buyer = await ThirdwebManager.Instance.SDK.wallet.GetAddress();
+            bool confirmed = await WriteAndConfirm(contract, "buyItem", new TransactionRequest() { value = Utils.ToWei(priceEth) }, tokenId);
 
-            string valueWei = Utils.ToWei(priceEth);
-            Debug.Log("Giá trị gửi lên Blockchain (Wei): " + valueWei);
-
-            string currentWallet = await ThirdwebManager.Instance.SDK.wallet.GetAddress();
-            Debug.Log("Địa chỉ ví đang gọi lệnh mua: " + currentWallet);
-
-            await contract.Write(
-                "buyItem",
-                new TransactionRequest() { value = valueWei },
-                tokenId
-            );
+            // Giao dịch đã gửi vẫn có thể thất bại (ví dụ người khác mua trước), nên phải xem NFT đã về ví mình chưa
+            if (!confirmed && !await WaitUntilOnChain(async () => string.Equals(
+                    await contract.Read<string>("ownerOf", tokenId), buyer, StringComparison.OrdinalIgnoreCase)))
+                throw new System.Exception("Giao dịch mua chưa được xác nhận trên blockchain");
 
             ShowError("Mua thành công!");
             return "success";
         }
         catch (System.Exception e)
         {
-            if (e.Message.Contains("eth_getTransactionReceipt")) return "success";
-
             Debug.LogError("Lỗi chi tiết: " + e.ToString());
             ShowError("Buy lỗi: " + e.Message);
             return "failed";
@@ -156,71 +178,6 @@ public class Web3Manager : MonoBehaviour
             if (walletObj != null) walletText = walletObj.GetComponent<TextMeshProUGUI>();
             GameObject errorObj = GameObject.Find("Loi");
             if (errorObj != null) error = errorObj.GetComponent<TextMeshProUGUI>();
-        }
-    }
-
-    public IEnumerator PostToMarketplace(string tokenId, string sellerWallet, string itemId, ItemData item)
-    {
-        string urlMarket = "https://firestore.googleapis.com/v1/projects/gamelord1-49c71/databases/(default)/documents/Marketplace";
-        string jsonData = "{\"fields\": {" +
-                          "\"tokenId\": {\"stringValue\": \"" + tokenId + "\"}," +
-                          "\"itemId\": {\"stringValue\": \"" + itemId + "\"}," +
-                          "\"price\": {\"stringValue\": \"" + item.basePrice + "\"}," +
-                          "\"armor\": {\"stringValue\": \"" + item.armor + "\"}," +
-                          "\"attack\": {\"stringValue\": \"" + item.attack + "\"}," +
-                          "\"hp\": {\"stringValue\": \"" + item.hp + "\"}," +
-                          "\"mana\": {\"stringValue\": \"" + item.mana + "\"}," +
-                          "\"seller\": {\"stringValue\": \"" + sellerWallet + "\"}" +
-                          "}}";
-
-        using (UnityWebRequest request = new UnityWebRequest(urlMarket, "POST"))
-        {
-            byte[] bodyRaw = System.Text.Encoding.UTF8.GetBytes(jsonData);
-            request.uploadHandler = new UploadHandlerRaw(bodyRaw);
-            request.downloadHandler = new DownloadHandlerBuffer();
-            request.SetRequestHeader("Content-Type", "application/json");
-            yield return request.SendWebRequest();
-        }
-    }
-
-    public IEnumerator UpdateFirebaseMintStatus(string tokenId, string docId, string wallet)
-    {
-        string url = $"https://firestore.googleapis.com/v1/projects/gamelord1-49c71/databases/(default)/documents/Users/{wallet}/Inventory/{docId}?updateMask.fieldPaths=isMinted&updateMask.fieldPaths=tokenId";
-        string json = "{\"fields\": {" +
-                      "\"isMinted\": {\"booleanValue\": true}," +
-                      "\"tokenId\": {\"stringValue\": \"" + tokenId + "\"}" +
-                      "}}";
-
-        using (UnityWebRequest request = new UnityWebRequest(url, "PATCH"))
-        {
-            byte[] bodyRaw = System.Text.Encoding.UTF8.GetBytes(json);
-            request.uploadHandler = new UploadHandlerRaw(bodyRaw);
-            request.downloadHandler = new DownloadHandlerBuffer();
-            request.SetRequestHeader("Content-Type", "application/json");
-            yield return request.SendWebRequest();
-        }
-    }
-    public IEnumerator DeleteItemFromFirebase(string wallet, string docId, GameObject uiSlot)
-    {
-        string url = $"https://firestore.googleapis.com/v1/projects/gamelord1-49c71/databases/(default)/documents/Users/{wallet}/Inventory/{docId}";
-
-        using (UnityWebRequest request = new UnityWebRequest(url, "DELETE"))
-        {
-            request.downloadHandler = new DownloadHandlerBuffer();
-            yield return request.SendWebRequest();
-
-            if (request.result == UnityWebRequest.Result.Success)
-            {
-                Debug.Log(">>> Đã xóa item khỏi Firebase thành công!" + wallet +" aaa " + docId);
-                if (uiSlot != null)
-                {
-                    Destroy(uiSlot);
-                }
-            }
-            else
-            {
-                Debug.LogError(">>> Lỗi xóa Firebase: " + request.error);
-            }
         }
     }
 }

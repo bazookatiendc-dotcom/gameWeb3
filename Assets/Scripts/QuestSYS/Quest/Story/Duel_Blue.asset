@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de6b9c7ee3a26134d8b4afb306bc9116, type: 3}
+  m_Name: Duel_Blue
+  m_EditorClassIdentifier: Assembly-CSharp::KillSpeciesObjective
+  description: "Th\u1EAFng K\u1EF5 S\u0129 Sao Mai"
+  displayText: "\u0110\u1EA5u v\u1EDBi K\u1EF5 S\u0129 Sao Mai \u1EDF \u0111\u1EA7u
+    c\u1EA7u"
+  isCompleted: 0
+  species: knight_blue
+  requiredAmount: 1
+  areaId: goblin
+  currentAmount: 0

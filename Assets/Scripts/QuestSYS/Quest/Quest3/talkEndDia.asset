@@ -14,4 +14,17 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
   lines:
   - speaker: {fileID: 11400000, guid: fb66434008672824fa208edb7640cc6e, type: 2}
-    text: "Th\u1EADt t\u1ED1t khi c\u1EADu quay v\u1EC1!"
+    text: "C\u1EADu c\xF2n s\u1ED1ng! M\u1EB7t \u0111\u1EA5t rung t\u1EDBi t\u1EADn
+      \u0111\xE2y."
+  - speaker: {fileID: 11400000, guid: b98ef66264c37f74a9afd116c4a03bb2, type: 2}
+    text: "Con Minotaur to nh\u01B0 c\xE1i nh\xE0. Anh ta c\u1EE9 th\u1EBF lao v\xE0o.
+      T\xF4i... th\xF4i, kh\xF4ng c\xF3 g\xEC."
+  - speaker: {fileID: 11400000, guid: 74ff79ffe05808b42b97eed64edc1a63, type: 2}
+    text: "C\xF4 \u0111\u1ECBnh khen t\xF4i \xE0?"
+  - speaker: {fileID: 11400000, guid: b98ef66264c37f74a9afd116c4a03bb2, type: 2}
+    text: "T\xF4i \u0111\u1ECBnh n\xF3i l\xE0 anh v\u1EABn c\xF2n m\xF9i h\xE0nh.
+      Nh\u01B0ng \xEDt h\u01A1n r\u1ED3i."
+  - speaker: {fileID: 11400000, guid: fb66434008672824fa208edb7640cc6e, type: 2}
+    text: "Hai ng\u01B0\u1EDDi c\xF2n l\u1EA1i canh ph\xEDa \u0111\xF4ng v\xE0 ph\xEDa
+      nam. C\u1EA7m thanh ki\u1EBFm hi\u1EC7p s\u0129 n\xE0y. C\u1EADu x\u1EE9ng
+      \u0111\xE1ng v\u1EDBi n\xF3."

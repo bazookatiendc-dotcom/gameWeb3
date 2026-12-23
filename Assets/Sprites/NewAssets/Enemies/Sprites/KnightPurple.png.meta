@@ -1,0 +1,1244 @@
+fileFormatVersion: 2
+guid: e1be0defe8f34714e99cc18c7c45203f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1389897571556377390
+    second: KnightPurple_0
+  - first:
+      213: 6216178540658851140
+    second: KnightPurple_1
+  - first:
+      213: -5901985395452031019
+    second: KnightPurple_2
+  - first:
+      213: 1225921294717628184
+    second: KnightPurple_3
+  - first:
+      213: 4184092958181505073
+    second: KnightPurple_4
+  - first:
+      213: -7739601052921228568
+    second: KnightPurple_5
+  - first:
+      213: -7600781866995400342
+    second: KnightPurple_6
+  - first:
+      213: -3274195662950832294
+    second: KnightPurple_7
+  - first:
+      213: -5748074372946018263
+    second: KnightPurple_8
+  - first:
+      213: 8013865417443005215
+    second: KnightPurple_9
+  - first:
+      213: -5604722509399302195
+    second: KnightPurple_10
+  - first:
+      213: 6925057687586202132
+    second: KnightPurple_11
+  - first:
+      213: -532568342167075140
+    second: KnightPurple_12
+  - first:
+      213: 7526232306181466938
+    second: KnightPurple_13
+  - first:
+      213: 7208103527896247605
+    second: KnightPurple_14
+  - first:
+      213: 4133384315182442362
+    second: KnightPurple_15
+  - first:
+      213: 6641627871099291786
+    second: KnightPurple_16
+  - first:
+      213: 1648366273590048716
+    second: KnightPurple_17
+  - first:
+      213: 435027569738349035
+    second: KnightPurple_18
+  - first:
+      213: 2712658439330000854
+    second: KnightPurple_19
+  - first:
+      213: 9066749100802991523
+    second: KnightPurple_20
+  - first:
+      213: -2620812019991569731
+    second: KnightPurple_21
+  - first:
+      213: -3640845891255017534
+    second: KnightPurple_22
+  - first:
+      213: 748284239033692115
+    second: KnightPurple_23
+  - first:
+      213: 4607557709983819739
+    second: KnightPurple_24
+  - first:
+      213: -944291368272874525
+    second: KnightPurple_25
+  - first:
+      213: 6214657680850838139
+    second: KnightPurple_26
+  - first:
+      213: -177421583343640504
+    second: KnightPurple_27
+  - first:
+      213: 2833022063377458774
+    second: KnightPurple_28
+  - first:
+      213: -981351807375421131
+    second: KnightPurple_29
+  - first:
+      213: -6527266608186641931
+    second: KnightPurple_30
+  - first:
+      213: -5604381600640318849
+    second: KnightPurple_31
+  - first:
+      213: -1773200474876632515
+    second: KnightPurple_32
+  - first:
+      213: -3234530306170540802
+    second: KnightPurple_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 26
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: KnightPurple_10
+      rect:
+        serializedVersion: 2
+        x: 1421
+        y: 199
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcf5e92a2960832b0800000000000000
+      internalID: -5604722509399302195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightPurple_11
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 133
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 412e9adb64fba1060800000000000000
+      internalID: 6925057687586202132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightPurple_12
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 133
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb6438a1aefeb98f0800000000000000
+      internalID: -532568342167075140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightPurple_13
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 133
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3be303286c827860800000000000000
+      internalID: 7526232306181466938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightPurple_14
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 133
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53dee7ce7f3580460800000000000000
+      internalID: 7208103527896247605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightPurple_15
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 133
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a77ee92922bbc5930800000000000000
+      internalID: 4133384315182442362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightPurple_16
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 133
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8805332c5dcb2c50800000000000000
+      internalID: 6641627871099291786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightPurple_17
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 133
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc7b115746c20e610800000000000000
+      internalID: 1648366273590048716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightPurple_18
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 133
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be971c11547890600800000000000000
+      internalID: 435027569738349035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightPurple_19
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 133
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dfea317a7c45a520800000000000000
+      internalID: 2712658439330000854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightPurple_20
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 133
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a564fcf44093dd70800000000000000
+      internalID: 9066749100802991523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightPurple_21
+      rect:
+        serializedVersion: 2
+        x: 1421
+        y: 133
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dba145d7a5101abd0800000000000000
+      internalID: -2620812019991569731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightPurple_22
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 67
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cfddc1b3fd197dc0800000000000000
+      internalID: -3640845891255017534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightPurple_23
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 67
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3df60a20d80726a00800000000000000
+      internalID: 748284239033692115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightPurple_24
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 67
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd7a2b9435551ff30800000000000000
+      internalID: 4607557709983819739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightPurple_25
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 67
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e3b0ade00435e2f0800000000000000
+      internalID: -944291368272874525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightPurple_26
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 67
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7264cbeb36ee3650800000000000000
+      internalID: 6214657680850838139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightPurple_27
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 67
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 840a05d820ca98df0800000000000000
+      internalID: -177421583343640504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightPurple_28
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 67
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65625708e8ae05720800000000000000
+      internalID: 2833022063377458774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightPurple_29
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 67
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53153b90bb98162f0800000000000000
+      internalID: -981351807375421131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightPurple_30
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 67
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f134c05a9d7a65a0800000000000000
+      internalID: -6527266608186641931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightPurple_31
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 67
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f724914a0ac3932b0800000000000000
+      internalID: -5604381600640318849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightPurple_32
+      rect:
+        serializedVersion: 2
+        x: 1421
+        y: 67
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d32ac6b10935467e0800000000000000
+      internalID: -1773200474876632515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightPurple_33
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efc2875e2d3ac13d0800000000000000
+      internalID: -3234530306170540802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightPurple_00
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 199
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d3e26d3e66678f43b0fe5dabc70ed7a
+      internalID: -709616432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightPurple_01
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 199
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 222b9a769bfaeca489125348267393ec
+      internalID: -642181423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightPurple_02
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 199
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ea26c787b93d2141a63578994b6879f
+      internalID: -189429292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightPurple_03
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 199
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d045d7a2fc2459149bc62d2756216596
+      internalID: -873650226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightPurple_04
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 199
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 281ad102eb62ea440964d229d7473655
+      internalID: 1138393609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightPurple_05
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 199
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f664b038b7ed73f489e4552374ce2a75
+      internalID: -1145673433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightPurple_06
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 199
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c29c5202ea65fe04a99104a5d646c2a0
+      internalID: 2063811677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightPurple_07
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 199
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb4d02bcbddb07746929b3fc320ccc26
+      internalID: -1022345351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightPurple_08
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 199
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d18333b113c666c4d989938cc78bea37
+      internalID: 550665933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightPurple_09
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 199
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6a36d42ddf37b144a20ca48a9165ab6
+      internalID: -1049579275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightPurple_34
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 1
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8134758de236ce44a0c7fe2b160447b
+      internalID: 1306631104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightPurple_35
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 1
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b018926413bd81b40a473a0f67189a03
+      internalID: 711811512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightPurple_36
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 1
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0a02612321b7684784798dafc67c385
+      internalID: 335592685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightPurple_37
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 1
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1abc7eeb2a35db54f960c08609632311
+      internalID: -1267452996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightPurple_38
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 1
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7ecb877266c1c141af73d7c75b3a951
+      internalID: -1074330223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightPurple_39
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 1
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5beb85d06e70ee40a6fda494e840de2
+      internalID: 277375750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightPurple_40
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 1
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42a0d8d04721b0942bc277213090a1b2
+      internalID: -1493829527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightPurple_41
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 1
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 629b95fcab080404681030a7527d839a
+      internalID: -38737921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightPurple_42
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 1
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d4ff8925e1e3e542b7b21257338da73
+      internalID: -1849305067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightPurple_43
+      rect:
+        serializedVersion: 2
+        x: 1421
+        y: 1
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 406f873878c06d34ebceb1115a86229f
+      internalID: -723127248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 0ed5965ef9e6e704fb0c1c0c79947712
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      KnightPurple_00: -709616432
+      KnightPurple_01: -642181423
+      KnightPurple_02: -189429292
+      KnightPurple_03: -873650226
+      KnightPurple_04: 1138393609
+      KnightPurple_05: -1145673433
+      KnightPurple_06: 2063811677
+      KnightPurple_07: -1022345351
+      KnightPurple_08: 550665933
+      KnightPurple_09: -1049579275
+      KnightPurple_10: -5604722509399302195
+      KnightPurple_11: 6925057687586202132
+      KnightPurple_12: -532568342167075140
+      KnightPurple_13: 7526232306181466938
+      KnightPurple_14: 7208103527896247605
+      KnightPurple_15: 4133384315182442362
+      KnightPurple_16: 6641627871099291786
+      KnightPurple_17: 1648366273590048716
+      KnightPurple_18: 435027569738349035
+      KnightPurple_19: 2712658439330000854
+      KnightPurple_20: 9066749100802991523
+      KnightPurple_21: -2620812019991569731
+      KnightPurple_22: -3640845891255017534
+      KnightPurple_23: 748284239033692115
+      KnightPurple_24: 4607557709983819739
+      KnightPurple_25: -944291368272874525
+      KnightPurple_26: 6214657680850838139
+      KnightPurple_27: -177421583343640504
+      KnightPurple_28: 2833022063377458774
+      KnightPurple_29: -981351807375421131
+      KnightPurple_30: -6527266608186641931
+      KnightPurple_31: -5604381600640318849
+      KnightPurple_32: -1773200474876632515
+      KnightPurple_33: -3234530306170540802
+      KnightPurple_34: 1306631104
+      KnightPurple_35: 711811512
+      KnightPurple_36: 335592685
+      KnightPurple_37: -1267452996
+      KnightPurple_38: -1074330223
+      KnightPurple_39: 277375750
+      KnightPurple_40: -1493829527
+      KnightPurple_41: -38737921
+      KnightPurple_42: -1849305067
+      KnightPurple_43: -723127248
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

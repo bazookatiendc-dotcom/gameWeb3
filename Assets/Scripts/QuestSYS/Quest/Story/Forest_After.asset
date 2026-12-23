@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 882732a6e728f554e9774f962e7efa63, type: 3}
+  m_Name: Forest_After
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
+  lines:
+  - speaker: {fileID: 11400000, guid: 9e5264adc7d5f6747b3403615c9a853c, type: 2}
+    text: "Ph\xEDa nam khu r\u1EEBng l\xE0 Tr\u1EA1i Goblin. Coi ch\u1EEBng thu\u1ED1c
+      n\u1ED5!"

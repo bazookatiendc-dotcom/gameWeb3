@@ -14,8 +14,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
   lines:
   - speaker: {fileID: 11400000, guid: 1d95eb2cb98893f4aac48af4a001c2e5, type: 2}
-    text: "v\u1EC1 r \xE0!"
-  - speaker: {fileID: 11400000, guid: 74ff79ffe05808b42b97eed64edc1a63, type: 2}
-    text: "\u0110\xE3 xong"
+    text: "B\u1EA7u tr\u1EDDi s\xE1ng l\xEAn r\u1ED3i. C\xF2n \u0111\xE2y h\u1EB3n
+      l\xE0 ch\u1ECB c\u1EE7a c\xF4 Linh?"
+  - speaker: {fileID: 11400000, guid: b98ef66264c37f74a9afd116c4a03bb2, type: 2}
+    text: "Ch\u1ECB \u1EA5y ng\u1EE7 m\u1ED9t gi\u1EA5c l\xE0 kh\u1ECFe. C\xF2n c\u1EADu
+      b\xE9 trong b\u1ED9 gi\xE1p \u0111en th\xEC \u0111ang \u0103n h\u1EBFt b\xE1nh
+      c\u1EE7a \xF4ng k\xECa."
   - speaker: {fileID: 11400000, guid: 1d95eb2cb98893f4aac48af4a001c2e5, type: 2}
-    text: "Oke. V\xE0ng n\xE8 :)))"
+    text: "Gi\u1EDD th\xEC cho t\xF4i bi\u1EBFt t\xEAn \u0111\u01B0\u1EE3c ch\u01B0a,
+      ch\xE0ng ph\u1EE5 b\u1EBFp?"
+  - speaker: {fileID: 11400000, guid: 74ff79ffe05808b42b97eed64edc1a63, type: 2}
+    text: "\xD4ng c\u1EE9 ghi l\xE0 \u0110\u1ECF. T\u1EEB nh\xE0 b\u1EBFp c\u1EE7a
+      Guild."
+  - speaker: {fileID: 11400000, guid: b98ef66264c37f74a9afd116c4a03bb2, type: 2}
+    text: "Ghi th\xEAm v\xE0o: k\u1EF5 s\u0129 gi\u1ECFi nh\u1EA5t t\xF4i t\u1EEBng
+      g\u1EB7p. V\xE0 n\u1EA5u \u0103n c\u0169ng \u0111\u01B0\u1EE3c."

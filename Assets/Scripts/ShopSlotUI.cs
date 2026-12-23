@@ -1,155 +1,97 @@
-﻿using UnityEngine;
-using UnityEngine.UI;
-using UnityEngine.Networking;
-using System.Collections;
 using TMPro;
-using System.Text;
+using UnityEngine;
+using UnityEngine.UI;
 
 public class ShopSlotUI : MonoBehaviour
 {
     public Image iconImage;
     public TextMeshProUGUI priceText;
-    public Text buttonText;
+    public TextMeshProUGUI buttonText;
+    public TextMeshProUGUI nameText;
+    public TextMeshProUGUI statsText;
     public Button actionButton;
 
     private ItemData itemData;
-    private string sellerAddress;
     private string marketDocId;
-    private string myWallet;
-    private string Wallet;
     private string priceETH;
     private string tokenId;
-    public GameObject showData;
-    public void Setup(ItemData data, string price, string seller, string mDocId, string currentWallet, string tId)
+
+    public void Setup(ItemData data, string price, string seller, string docId, string token)
     {
         itemData = data;
         priceETH = price;
-        sellerAddress = seller.Trim().ToLower();
-        marketDocId = mDocId;
-        myWallet = currentWallet.Trim().ToLower();
-        Wallet = currentWallet;
-        tokenId = tId;
+        marketDocId = docId;
+        tokenId = token;
 
         iconImage.sprite = data.itemIcon;
         priceText.text = price + " ETH";
+        nameText.text = InventorySlotUI.NameOf(data);
+        statsText.text = InventorySlotUI.StatsOf(data);
 
+        // Địa chỉ ví có thể khác nhau về chữ hoa/thường
+        bool isMine = string.Equals(seller.Trim(), ShowWalletAddress.CurrentWallet, System.StringComparison.OrdinalIgnoreCase);
         actionButton.onClick.RemoveAllListeners();
+        if (isMine) actionButton.onClick.AddListener(OnReturnClick);
+        else actionButton.onClick.AddListener(OnBuyClick);
+        SetReady(isMine ? "Thu hồi" : "Mua");
+    }
 
-        if (sellerAddress == myWallet)
-        {
-            buttonText.text = "HOÀN";
-            actionButton.onClick.AddListener(() => StartCoroutine(ReturnItem()));
-        }
-        else
-        {
-            buttonText.text = "MUA";
-            actionButton.onClick.AddListener(OnBuyClick);
-        }
+    private void SetReady(string text)
+    {
+        if (this == null) return;
+        actionButton.interactable = true;
+        buttonText.text = text;
     }
 
     public async void OnBuyClick()
     {
+        string wallet = ShowWalletAddress.CurrentWallet;
+        if (wallet == "")
+        {
+            Toast.Show("Cần kết nối ví để mua bằng ETH", Toast.Bad);
+            return;
+        }
+
         actionButton.interactable = false;
-        buttonText.text = "WAIT...";
+        buttonText.text = "Đang mua...";
         string result = await Web3Manager.Instance.BuyNFT(tokenId, priceETH);
 
-        if (result == "success")
-        {
-            Debug.Log("Mua thành công trên Blockchain! Đang cập nhật Firebase...");
-            StartCoroutine(TransferOwnership());
-        }
-        else
-        {
-            actionButton.interactable = true;
-            buttonText.text = "MUA";
-        }
+        if (result == "success") MoveToInventory(wallet, "Nhận");
+        else SetReady("Mua");
     }
 
-    IEnumerator TransferOwnership()
+    private void OnReturnClick()
     {
-        string urlDel = $"https://firestore.googleapis.com/v1/projects/gamelord1-49c71/databases/(default)/documents/Marketplace/{marketDocId}";
-        using (UnityWebRequest delReq = UnityWebRequest.Delete(urlDel))
-        {
-            yield return delReq.SendWebRequest();
-        }
+        string wallet = ShowWalletAddress.CurrentWallet;
+        if (wallet == "") return;
 
-        string urlAdd = $"https://firestore.googleapis.com/v1/projects/gamelord1-49c71/databases/(default)/documents/Users/{Wallet}/Inventory";
-        string jsonAdd = "{" +
-        "\"fields\": {" +
-                "\"itemId\": {\"stringValue\": \"" + itemData.itemId + "\"}," +
-                "\"itemName\": {\"stringValue\": \"" + itemData.itemName + "\"}," +
-                "\"metadataUri\": {\"stringValue\": \"" + (itemData.metadataUri ?? "") + "\"}," +
-                "\"basePrice\": {\"stringValue\": \"" + itemData.basePrice + "\"}," +
-                "\"armor\": {\"stringValue\": \"" + itemData.armor + "\"}," +
-                "\"attack\": {\"stringValue\": \"" + itemData.attack + "\"}," +
-                "\"hp\": {\"stringValue\": \"" + itemData.hp + "\"}," +
-                "\"mana\": {\"stringValue\": \"" + itemData.mana + "\"}," +
-                "\"isMinted\": {\"booleanValue\": true}" +
-            "}" +
-        "}";
-
-        using (UnityWebRequest addReq = new UnityWebRequest(urlAdd, "POST"))
-        {
-            byte[] bodyRaw = Encoding.UTF8.GetBytes(jsonAdd);
-            addReq.uploadHandler = new UploadHandlerRaw(bodyRaw);
-            addReq.downloadHandler = new DownloadHandlerBuffer();
-            addReq.SetRequestHeader("Content-Type", "application/json");
-            yield return addReq.SendWebRequest();
-
-            if (addReq.result == UnityWebRequest.Result.Success)
-            {
-                //InventoryManager.Instance?.OpenInventory();
-                Destroy(gameObject);
-            }
-        }
+        actionButton.interactable = false;
+        MoveToInventory(wallet, "Thu hồi");
     }
 
-    IEnumerator ReturnItem()
+    // Thêm vào inventory trước rồi mới xóa khỏi chợ, để lỗi mạng giữa chừng không làm mất vật phẩm
+    private void MoveToInventory(string wallet, string retryText)
     {
-        string urlAdd = $"https://firestore.googleapis.com/v1/projects/gamelord1-49c71/databases/(default)/documents/Users/{Wallet}/Inventory";
-        string jsonAdd = "{" +
-        "\"fields\": {" +
-                "\"itemId\": {\"stringValue\": \"" + itemData.itemId + "\"}," +
-                "\"itemName\": {\"stringValue\": \"" + itemData.itemName + "\"}," +
-                "\"metadataUri\": {\"stringValue\": \"" + (itemData.metadataUri ?? "") + "\"}," +
-                "\"basePrice\": {\"stringValue\": \"" + itemData.basePrice + "\"}," +
-                "\"armor\": {\"stringValue\": \"" + itemData.armor + "\"}," +
-                "\"attack\": {\"stringValue\": \"" + itemData.attack + "\"}," +
-                "\"hp\": {\"stringValue\": \"" + itemData.hp + "\"}," +
-                "\"mana\": {\"stringValue\": \"" + itemData.mana + "\"}," +
-                "\"isMinted\": {\"booleanValue\": false}" +
-            "}" +
-        "}";
-
-        using (UnityWebRequest addReq = new UnityWebRequest(urlAdd, "POST"))
+        FirestoreManager.Instance.AddNftToInventory(wallet, itemData, tokenId, added =>
         {
-            byte[] bodyRaw = Encoding.UTF8.GetBytes(jsonAdd);
-            addReq.uploadHandler = new UploadHandlerRaw(bodyRaw);
-            addReq.downloadHandler = new DownloadHandlerBuffer();
-            addReq.SetRequestHeader("Content-Type", "application/json");
-            yield return addReq.SendWebRequest();
-
-            if (addReq.result == UnityWebRequest.Result.Success)
+            if (!added)
             {
-                string urlDel = $"https://firestore.googleapis.com/v1/projects/gamelord1-49c71/databases/(default)/documents/Marketplace/{marketDocId}";
-                using (UnityWebRequest delReq = UnityWebRequest.Delete(urlDel))
+                if (this == null) return;
+                // Đã trả tiền rồi thì chỉ gửi lại bước này, không được mua lần nữa
+                actionButton.onClick.RemoveAllListeners();
+                actionButton.onClick.AddListener(() =>
                 {
-                    yield return delReq.SendWebRequest();
-                    yield return new WaitForSeconds(1.0f);
-                    //InventoryManager.Instance?.OpenInventory();
-                    Destroy(gameObject);
-                }
+                    actionButton.interactable = false;
+                    MoveToInventory(wallet, retryText);
+                });
+                SetReady(retryText);
+                return;
             }
-        }
-    }
 
-    public void ShowDataItem()
-    {
-        GameObject instance = Instantiate(showData);
-        DataItemUI dataUI = instance.GetComponent<DataItemUI>();
-        if (dataUI != null)
-        {
-            dataUI.SetValueData(itemData); // truyền thẳng item vào
-        }
+            FirestoreManager.Instance.DeleteFromMarketplace(marketDocId, _ =>
+            {
+                if (this != null) Destroy(gameObject);
+            });
+        });
     }
 }

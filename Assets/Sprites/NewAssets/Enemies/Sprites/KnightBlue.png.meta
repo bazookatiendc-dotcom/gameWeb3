@@ -1,0 +1,1244 @@
+fileFormatVersion: 2
+guid: 12821be0820e8e24dbae5608caa44709
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4990247263512480757
+    second: KnightBlue_0
+  - first:
+      213: 5449553121457967687
+    second: KnightBlue_1
+  - first:
+      213: -7176556770904846169
+    second: KnightBlue_2
+  - first:
+      213: 9158838532706773650
+    second: KnightBlue_3
+  - first:
+      213: -4973682432851272390
+    second: KnightBlue_4
+  - first:
+      213: -4857922842149754578
+    second: KnightBlue_5
+  - first:
+      213: -4417597960924784892
+    second: KnightBlue_6
+  - first:
+      213: -7052146479771586177
+    second: KnightBlue_7
+  - first:
+      213: -5147712674732444283
+    second: KnightBlue_8
+  - first:
+      213: 5372915770102222386
+    second: KnightBlue_9
+  - first:
+      213: -5099782630233068361
+    second: KnightBlue_10
+  - first:
+      213: 7029150732087361615
+    second: KnightBlue_11
+  - first:
+      213: 872394714097101689
+    second: KnightBlue_12
+  - first:
+      213: 5687849266149196159
+    second: KnightBlue_13
+  - first:
+      213: -2655973588738203134
+    second: KnightBlue_14
+  - first:
+      213: 1697597647967631690
+    second: KnightBlue_15
+  - first:
+      213: 267353465420265520
+    second: KnightBlue_16
+  - first:
+      213: -7614726073511659406
+    second: KnightBlue_17
+  - first:
+      213: -8972783790961302228
+    second: KnightBlue_18
+  - first:
+      213: -8602090031443511270
+    second: KnightBlue_19
+  - first:
+      213: 2327083126675572999
+    second: KnightBlue_20
+  - first:
+      213: 448739049011246114
+    second: KnightBlue_21
+  - first:
+      213: -2641392316538341915
+    second: KnightBlue_22
+  - first:
+      213: -5893936932248506739
+    second: KnightBlue_23
+  - first:
+      213: -2962543591840251846
+    second: KnightBlue_24
+  - first:
+      213: 1275525873685770020
+    second: KnightBlue_25
+  - first:
+      213: -122036273886221851
+    second: KnightBlue_26
+  - first:
+      213: -2354414527750115725
+    second: KnightBlue_27
+  - first:
+      213: -4778565179223468185
+    second: KnightBlue_28
+  - first:
+      213: -1734595517853034251
+    second: KnightBlue_29
+  - first:
+      213: -7439441415984273163
+    second: KnightBlue_30
+  - first:
+      213: 4154046485805391205
+    second: KnightBlue_31
+  - first:
+      213: 8813367540318948319
+    second: KnightBlue_32
+  - first:
+      213: 3836763294439605483
+    second: KnightBlue_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 26
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: KnightBlue_10
+      rect:
+        serializedVersion: 2
+        x: 1421
+        y: 199
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bc2045b7bee939b0800000000000000
+      internalID: -5099782630233068361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlue_11
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 133
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f408eba495f8c8160800000000000000
+      internalID: 7029150732087361615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlue_12
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 133
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97bafadce5e5b1c00800000000000000
+      internalID: 872394714097101689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlue_13
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 133
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f710ac4a5cc4fee40800000000000000
+      internalID: 5687849266149196159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlue_14
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 133
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 202a07ec716142bd0800000000000000
+      internalID: -2655973588738203134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlue_15
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 133
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4936aa01141f8710800000000000000
+      internalID: 1697597647967631690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlue_16
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 133
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03838df6f84d5b300800000000000000
+      internalID: 267353465420265520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlue_17
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 133
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 278be6e0bfe035690800000000000000
+      internalID: -7614726073511659406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlue_18
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 133
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c256e559ea44a7380800000000000000
+      internalID: -8972783790961302228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlue_19
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 133
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1871e531bc3f9880800000000000000
+      internalID: -8602090031443511270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlue_20
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 133
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7098d4836c57b4020800000000000000
+      internalID: 2327083126675572999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlue_21
+      rect:
+        serializedVersion: 2
+        x: 1421
+        y: 133
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 224792d99cd3a3600800000000000000
+      internalID: 448739049011246114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlue_22
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 67
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e5394ccea3e75bd0800000000000000
+      internalID: -2641392316538341915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlue_23
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 67
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8ea5c86697843ea0800000000000000
+      internalID: -5893936932248506739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlue_24
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 67
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3080c8ac4ee2e6d0800000000000000
+      internalID: -2962543591840251846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlue_25
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 67
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42f2cda260493b110800000000000000
+      internalID: 1275525873685770020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlue_26
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 67
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e9ac4dc7a07e4ef0800000000000000
+      internalID: -122036273886221851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlue_27
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 67
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37e6f631670735fd0800000000000000
+      internalID: -2354414527750115725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlue_28
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 67
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 767955499402fadb0800000000000000
+      internalID: -4778565179223468185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlue_29
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 67
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f89269119a7de7e0800000000000000
+      internalID: -1734595517853034251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlue_30
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 67
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f8ade0b27bc1c890800000000000000
+      internalID: -7439441415984273163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlue_31
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 67
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56dd3ee054326a930800000000000000
+      internalID: 4154046485805391205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlue_32
+      rect:
+        serializedVersion: 2
+        x: 1421
+        y: 67
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdb4bab251f5f4a70800000000000000
+      internalID: 8813367540318948319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlue_33
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be4845463ebee3530800000000000000
+      internalID: 3836763294439605483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlue_00
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 199
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 545b119fc6989d745b507ca48d1f53f6
+      internalID: -404248748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlue_01
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 199
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 272d05ab1216c9641a3acd3445e6fbb9
+      internalID: 343247138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlue_02
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 199
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 625c38d0608fbbc4eb1bbcee90434f70
+      internalID: 1434394103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlue_03
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 199
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b9cda7f08905db49b2321a7fcca7a0a
+      internalID: -2064310214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlue_04
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 199
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: adbeddd0029d39d45817c55538d82d02
+      internalID: 615446208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlue_05
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 199
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b28c0818eb04da8469cb293fd7ce8184
+      internalID: 2110346930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlue_06
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 199
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ea63f18270658d488095fb40358ec95
+      internalID: 1330176386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlue_07
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 199
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e51a115a27d31143877f580ea1e4e38
+      internalID: -308556967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlue_08
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 199
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0929fad21a42174c943c6432c89c167
+      internalID: -382693277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlue_09
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 199
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 398bfe3253f5b3141bfa35e6f2c7627e
+      internalID: -1874185024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlue_34
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 1
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5aa6b89be89cac488cd5dc3c38c8d13
+      internalID: 183641329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlue_35
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 1
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55df37f5743679b4399de5c21b8ef3f7
+      internalID: -1328544104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlue_36
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 1
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c53303499111ebe40bb3003befcaffa2
+      internalID: -703303565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlue_37
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 1
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76dc7976bc70e474aa35f19e35d91a4b
+      internalID: 1734734337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlue_38
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 1
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cdf29171713f2bd47bc2221c2039087a
+      internalID: 1753749290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlue_39
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 1
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9397393eabb072e478581bf501df7e2b
+      internalID: 1279414612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlue_40
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 1
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 855e5d58f751d4148adf84d657d43979
+      internalID: 439741474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlue_41
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 1
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c0a46ce0da88e5428eebc453671f19a
+      internalID: -201167504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlue_42
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 1
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cecb45fe4c0351947917bf1ad5b4acf2
+      internalID: -1453987874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlue_43
+      rect:
+        serializedVersion: 2
+        x: 1421
+        y: 1
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72f545aa0f8b9a0448ed2cc0f7d620d9
+      internalID: -17911696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c43870f40e431ff4885db2f8b32bd616
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      KnightBlue_00: -404248748
+      KnightBlue_01: 343247138
+      KnightBlue_02: 1434394103
+      KnightBlue_03: -2064310214
+      KnightBlue_04: 615446208
+      KnightBlue_05: 2110346930
+      KnightBlue_06: 1330176386
+      KnightBlue_07: -308556967
+      KnightBlue_08: -382693277
+      KnightBlue_09: -1874185024
+      KnightBlue_10: -5099782630233068361
+      KnightBlue_11: 7029150732087361615
+      KnightBlue_12: 872394714097101689
+      KnightBlue_13: 5687849266149196159
+      KnightBlue_14: -2655973588738203134
+      KnightBlue_15: 1697597647967631690
+      KnightBlue_16: 267353465420265520
+      KnightBlue_17: -7614726073511659406
+      KnightBlue_18: -8972783790961302228
+      KnightBlue_19: -8602090031443511270
+      KnightBlue_20: 2327083126675572999
+      KnightBlue_21: 448739049011246114
+      KnightBlue_22: -2641392316538341915
+      KnightBlue_23: -5893936932248506739
+      KnightBlue_24: -2962543591840251846
+      KnightBlue_25: 1275525873685770020
+      KnightBlue_26: -122036273886221851
+      KnightBlue_27: -2354414527750115725
+      KnightBlue_28: -4778565179223468185
+      KnightBlue_29: -1734595517853034251
+      KnightBlue_30: -7439441415984273163
+      KnightBlue_31: 4154046485805391205
+      KnightBlue_32: 8813367540318948319
+      KnightBlue_33: 3836763294439605483
+      KnightBlue_34: 183641329
+      KnightBlue_35: -1328544104
+      KnightBlue_36: -703303565
+      KnightBlue_37: 1734734337
+      KnightBlue_38: 1753749290
+      KnightBlue_39: 1279414612
+      KnightBlue_40: 439741474
+      KnightBlue_41: -201167504
+      KnightBlue_42: -1453987874
+      KnightBlue_43: -17911696
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

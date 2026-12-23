@@ -14,11 +14,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
   lines:
   - speaker: {fileID: 11400000, guid: 609fcc2495842074f85ce9b502e7f988, type: 2}
-    text: "C\u1EE9u v\u1EDBi!!!!"
-  - speaker: {fileID: 11400000, guid: 74ff79ffe05808b42b97eed64edc1a63, type: 2}
-    text: "C\xF3 chuy\u1EC7n g\xEC v\u1EADy?"
+    text: "C\u1EE9u v\u1EDBi! Goblin c\u01B0\u1EDBp s\u1EA1ch chuy\u1EBFn h\xE0ng
+      c\u1EE7a t\xF4i r\u1ED3i!"
   - speaker: {fileID: 11400000, guid: 609fcc2495842074f85ce9b502e7f988, type: 2}
-    text: "Ph\xEDa tr\u01B0\u1EDBc c\xF3 qu\xE1i v\u1EADt, n\xF3 c\u01B0\u1EDBp xe
-      h\xE0ng h\xF3a c\u1EE7a t\xF4i. May m\u1EAFn t\xF4i \u0111\xE3 tho\xE1t n\u1EA1n."
+    text: "T\xEAn \u0111\u1EA7u l\u0129nh mang h\xE0ng n\u1ED9p cho m\u1ED9t hi\u1EC7p
+      s\u0129 \xE1o lam. H\u1EAFn nhanh t\u1EDBi m\u1EE9c t\xF4i ch\u1EC9 th\u1EA5y
+      \xE1nh ki\u1EBFm."
+  - speaker: {fileID: 11400000, guid: b98ef66264c37f74a9afd116c4a03bb2, type: 2}
+    text: "Sao Mai. \u0110\xE2y l\xE0 l\xFAc anh n\xEAn quay v\u1EC1 v\u1EDBi \u0111\u1ED1ng
+      n\u1ED3i c\u1EE7a m\xECnh."
   - speaker: {fileID: 11400000, guid: 74ff79ffe05808b42b97eed64edc1a63, type: 2}
-    text: "\u0110\u1EC3 t\xF4i."
+    text: "N\u1ED3i th\xEC \u0111\u1EE3i \u0111\u01B0\u1EE3c. Ch\u1ECB c\xF4 th\xEC
+      kh\xF4ng."

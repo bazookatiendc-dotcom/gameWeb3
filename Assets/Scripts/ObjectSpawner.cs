@@ -1,4 +1,4 @@
-﻿using UnityEngine;
+using UnityEngine;
 
 public class ObjectSpawner : MonoBehaviour
 {
@@ -32,7 +32,7 @@ public class ObjectSpawner : MonoBehaviour
             wasSpawned = false;
         }
 
-        if (!Input.GetKeyDown(KeyCode.F)) return;
+        if (!Input.GetKeyDown(KeyCode.F) || UIWindow.InputBlocked) return;
         if (player == null || prefab == null) return;
 
         float dist = Vector3.Distance(player.position, transform.position);
@@ -50,7 +50,8 @@ public class ObjectSpawner : MonoBehaviour
         }
         if (PlayerStats.Instance.currentMana < 40)
         {
-            Debug.Log("Không đủ mana!");
+            Toast.Show("Cần 40 mana để gọi boss, uống bình mana (phím 2)", Toast.Bad);
+            AudioManager.Instance?.PlaySFX(Sfx.NoMana);
             return;
         }
         // Spawn
@@ -59,7 +60,6 @@ public class ObjectSpawner : MonoBehaviour
 
         PlayerStats.Instance.currentMana -= 40;
         PlayerStats.Instance.SaveData();
-        PlayerHealth.instance.UpdateUI();
         spawnedObject = Instantiate(prefab, pos, Quaternion.identity);
         wasSpawned = true;
         Debug.Log($"[ObjectSpawner] Spawn {prefab.name} tại {pos}");

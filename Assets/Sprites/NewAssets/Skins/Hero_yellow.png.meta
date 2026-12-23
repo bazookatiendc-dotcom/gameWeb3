@@ -1,0 +1,1676 @@
+fileFormatVersion: 2
+guid: c919f5c4392b3c740924a09e708d3e04
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2223051474103380198
+    second: Hero_yellow_0
+  - first:
+      213: 4419860791401310914
+    second: Hero_yellow_1
+  - first:
+      213: -3383439712091326257
+    second: Hero_yellow_2
+  - first:
+      213: -5190168516534878845
+    second: Hero_yellow_3
+  - first:
+      213: -6655875361659913057
+    second: Hero_yellow_4
+  - first:
+      213: 4416417824922394784
+    second: Hero_yellow_5
+  - first:
+      213: 7795969704537582445
+    second: Hero_yellow_6
+  - first:
+      213: 2428789378979906521
+    second: Hero_yellow_7
+  - first:
+      213: 6092213986086142579
+    second: Hero_yellow_8
+  - first:
+      213: 7614173480631613156
+    second: Hero_yellow_9
+  - first:
+      213: -2869234751102828928
+    second: Hero_yellow_10
+  - first:
+      213: -3915248110546875546
+    second: Hero_yellow_11
+  - first:
+      213: -2849805782412786114
+    second: Hero_yellow_12
+  - first:
+      213: 3432819257499540619
+    second: Hero_yellow_13
+  - first:
+      213: -8502276946160880043
+    second: Hero_yellow_14
+  - first:
+      213: 3397761068924373890
+    second: Hero_yellow_15
+  - first:
+      213: -3513383319150437492
+    second: Hero_yellow_16
+  - first:
+      213: -4929000689169309372
+    second: Hero_yellow_17
+  - first:
+      213: -6679043957855807470
+    second: Hero_yellow_18
+  - first:
+      213: -223611849622226680
+    second: Hero_yellow_19
+  - first:
+      213: 1549914427257108310
+    second: Hero_yellow_20
+  - first:
+      213: 5885187794789107408
+    second: Hero_yellow_21
+  - first:
+      213: -7110581180306953920
+    second: Hero_yellow_22
+  - first:
+      213: 6574518415802784986
+    second: Hero_yellow_23
+  - first:
+      213: 8248385952943522653
+    second: Hero_yellow_24
+  - first:
+      213: -8467889998271041023
+    second: Hero_yellow_25
+  - first:
+      213: -7458019580743307259
+    second: Hero_yellow_26
+  - first:
+      213: 1458669628114684208
+    second: Hero_yellow_27
+  - first:
+      213: -288870384130218616
+    second: Hero_yellow_28
+  - first:
+      213: -330469203441575423
+    second: Hero_yellow_29
+  - first:
+      213: 4538537711814162815
+    second: Hero_yellow_30
+  - first:
+      213: -2656518602061999146
+    second: Hero_yellow_31
+  - first:
+      213: -8212190988681017573
+    second: Hero_yellow_32
+  - first:
+      213: -4547532126597424806
+    second: Hero_yellow_33
+  - first:
+      213: -5165491446288810989
+    second: Hero_yellow_34
+  - first:
+      213: -6483857473889392427
+    second: Hero_yellow_35
+  - first:
+      213: -763835454589793262
+    second: Hero_yellow_36
+  - first:
+      213: 5526767062957900376
+    second: Hero_yellow_37
+  - first:
+      213: 3648382191700010858
+    second: Hero_yellow_38
+  - first:
+      213: -2089481517146535254
+    second: Hero_yellow_39
+  - first:
+      213: -2496479009166864442
+    second: Hero_yellow_40
+  - first:
+      213: -2247019780003439851
+    second: Hero_yellow_41
+  - first:
+      213: -6678640255438223277
+    second: Hero_yellow_42
+  - first:
+      213: -7792381932503683983
+    second: Hero_yellow_43
+  - first:
+      213: 8051879337184519356
+    second: Hero_yellow_44
+  - first:
+      213: 8357663441215405385
+    second: Hero_yellow_45
+  - first:
+      213: -8128320934612942319
+    second: Hero_yellow_46
+  - first:
+      213: -2094187134372959404
+    second: Hero_yellow_47
+  - first:
+      213: -5545817910045021421
+    second: Hero_yellow_48
+  - first:
+      213: 788878861741617849
+    second: Hero_yellow_49
+  - first:
+      213: -4948009496446352978
+    second: Hero_yellow_50
+  - first:
+      213: 4050437135037162234
+    second: Hero_yellow_51
+  - first:
+      213: 5066968681664488814
+    second: Hero_yellow_52
+  - first:
+      213: -3995108403466831753
+    second: Hero_yellow_53
+  - first:
+      213: -7825008519753110814
+    second: Hero_yellow_54
+  - first:
+      213: -763065141167184916
+    second: Hero_yellow_55
+  - first:
+      213: -8719308229080727719
+    second: Hero_yellow_56
+  - first:
+      213: 7867957204154680632
+    second: Hero_yellow_57
+  - first:
+      213: 6813836383464704361
+    second: Hero_yellow_58
+  - first:
+      213: -4934095086268621956
+    second: Hero_yellow_59
+  - first:
+      213: 2173746678240761734
+    second: Hero_yellow_60
+  - first:
+      213: 7485255495447103176
+    second: Hero_yellow_61
+  - first:
+      213: -5277170760245770601
+    second: Hero_yellow_62
+  - first:
+      213: 7992366384624518581
+    second: Hero_yellow_63
+  - first:
+      213: -2404959401631408867
+    second: Hero_yellow_64
+  - first:
+      213: 4761206508276686635
+    second: Hero_yellow_65
+  - first:
+      213: 2744904219099390455
+    second: Hero_yellow_66
+  - first:
+      213: -2992484239894882652
+    second: Hero_yellow_67
+  - first:
+      213: -4640377704595595453
+    second: Hero_yellow_68
+  - first:
+      213: 2513143530308900325
+    second: Hero_yellow_69
+  - first:
+      213: 817522095203605407
+    second: Hero_yellow_70
+  - first:
+      213: 8980869127784036311
+    second: Hero_yellow_71
+  - first:
+      213: -4632371800494707391
+    second: Hero_yellow_72
+  - first:
+      213: 1245677119306087154
+    second: Hero_yellow_73
+  - first:
+      213: -4569812350735600584
+    second: Hero_yellow_74
+  - first:
+      213: -8931614953656115035
+    second: Hero_yellow_75
+  - first:
+      213: -3605941655028804390
+    second: Hero_yellow_76
+  - first:
+      213: -832801385327942728
+    second: Hero_yellow_77
+  - first:
+      213: 8104784441653408812
+    second: Hero_yellow_78
+  - first:
+      213: 7243910346030776314
+    second: Hero_yellow_79
+  - first:
+      213: -2747568392261772216
+    second: Hero_yellow_80
+  - first:
+      213: 9182426084139796752
+    second: Hero_yellow_81
+  - first:
+      213: 215708085192072402
+    second: Hero_yellow_82
+  - first:
+      213: -6544537716408136752
+    second: Hero_yellow_83
+  - first:
+      213: 1731475323952110844
+    second: Hero_yellow_84
+  - first:
+      213: 6840872604188517740
+    second: Hero_yellow_85
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Hero_yellow_00
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 104
+        width: 39
+        height: 45
+      alignment: 9
+      pivot: {x: 0.34615386, y: 0.47555557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e05244a4f17a1643b481b1e613f3928
+      internalID: -296804515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_01
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 104
+        width: 37
+        height: 45
+      alignment: 9
+      pivot: {x: 0.3108108, y: 0.47555557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a254388bc95296408bf2a089734295c
+      internalID: -190492139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_02
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 104
+        width: 34
+        height: 45
+      alignment: 9
+      pivot: {x: 0.25, y: 0.47555557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84b95fffc71a3434baa8d261dce8db3f
+      internalID: 337778670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_03
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 106
+        width: 33
+        height: 43
+      alignment: 9
+      pivot: {x: 0.22727273, y: 0.4976744}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec29e435ca32a514ea94f4a844d5acda
+      internalID: 23151048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_04
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 106
+        width: 34
+        height: 43
+      alignment: 9
+      pivot: {x: 0.22058824, y: 0.4976744}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14b038a195ae2ed40953fbd6143d7593
+      internalID: -415964859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_05
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 54
+        width: 37
+        height: 43
+      alignment: 9
+      pivot: {x: 0.2837838, y: 0.4976744}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f176ddb67eeab254abc5aadd67792436
+      internalID: 877675568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_06
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 105
+        width: 39
+        height: 44
+      alignment: 9
+      pivot: {x: 0.32051283, y: 0.48636365}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce57eadeaca9b164380782f074d76120
+      internalID: -1900129058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_07
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 105
+        width: 39
+        height: 44
+      alignment: 9
+      pivot: {x: 0.32051283, y: 0.48636365}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44595162c1604be42aa065053ad469d0
+      internalID: 197126209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_08
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 104
+        width: 40
+        height: 45
+      alignment: 9
+      pivot: {x: 0.3375, y: 0.47555557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fe34bc29677a90409f181be85bc3f45
+      internalID: -178375235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_09
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 104
+        width: 39
+        height: 45
+      alignment: 9
+      pivot: {x: 0.34615386, y: 0.47555557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 554ef540188df6042bc82fd9d0132097
+      internalID: 270852919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_10
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 56
+        width: 52
+        height: 41
+      alignment: 9
+      pivot: {x: 0.52884614, y: 0.5219512}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e64543a14f277d41bf859a49e2479b9
+      internalID: -2869234751102828928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_11
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 15
+        width: 53
+        height: 37
+      alignment: 9
+      pivot: {x: 0.5377358, y: 0.55135137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b98151b9ed12ddc49a6c422c67d733d9
+      internalID: -3915248110546875546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_12
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 15
+        width: 51
+        height: 37
+      alignment: 9
+      pivot: {x: 0.5392157, y: 0.5783784}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f073506650b63141bb8205a84febebc
+      internalID: -2849805782412786114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_13
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 12
+        width: 53
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5566038, y: 0.535}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2777e91865026264f97120f7bac39e2c
+      internalID: 3432819257499540619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_14
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 56
+        width: 57
+        height: 41
+      alignment: 9
+      pivot: {x: 0.51754385, y: 0.5219512}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: edbd4b0aac477b14fa6807c0ab35685c
+      internalID: -8502276946160880043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_15
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 12
+        width: 58
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5086207, y: 0.535}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b58ce65b7123b74fa07d18e1ee93c58
+      internalID: 3397761068924373890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_16
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 16
+        width: 55
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02adb7c9e4be0a54296c3796d4f7ae06
+      internalID: -3513383319150437492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_17
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 13
+        width: 54
+        height: 39
+      alignment: 9
+      pivot: {x: 0.5092593, y: 0.548718}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 894fd6b7deb649a4fb973b7678d721e2
+      internalID: -4929000689169309372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_18
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 104
+        width: 33
+        height: 45
+      alignment: 9
+      pivot: {x: 0.43939394, y: 0.47555557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3dc4c4d56fd33b242bf7fede2e1aa4d1
+      internalID: -6679043957855807470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_19
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 54
+        width: 69
+        height: 43
+      alignment: 9
+      pivot: {x: 0.8768116, y: 0.4976744}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d073d99275405794fb02229d8e88dbd6
+      internalID: -223611849622226680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_20
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 54
+        width: 64
+        height: 43
+      alignment: 9
+      pivot: {x: 0.9296875, y: 0.4976744}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f496dcac50865e46a576d8682d8408e
+      internalID: 1549914427257108310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_21
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 54
+        width: 60
+        height: 43
+      alignment: 9
+      pivot: {x: 0.90833336, y: 0.4976744}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: baaef3c823b87414f84e2c4d4ad691f5
+      internalID: 5885187794789107408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_22
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 161
+        width: 72
+        height: 52
+      alignment: 9
+      pivot: {x: 0.25694445, y: 0.41153845}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0eb17bf82a4d714687ed6d6cb8dee95
+      internalID: -7110581180306953920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_23
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 102
+        width: 69
+        height: 47
+      alignment: 9
+      pivot: {x: 0.557971, y: 0.45531914}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fabdbbb0d4a28c4d807c51229265198
+      internalID: 6574518415802784986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_24
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 154
+        width: 66
+        height: 59
+      alignment: 9
+      pivot: {x: 0.18939394, y: 0.36271188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38052dee57106c74fa1feae3a5b4d7d4
+      internalID: 8248385952943522653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_25
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 102
+        width: 43
+        height: 47
+      alignment: 9
+      pivot: {x: 0.5232558, y: 0.45531914}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd68d9283ae19c741bc557792622763f
+      internalID: -8467889998271041023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_26
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 158
+        width: 41
+        height: 55
+      alignment: 9
+      pivot: {x: 0.47560975, y: 0.3890909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d51cdb91f53b78b438ef37863439d9f4
+      internalID: -7458019580743307259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_27
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 151
+        width: 114
+        height: 62
+      alignment: 9
+      pivot: {x: 0.50438595, y: 0.36129034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cee095d7b8604f744913c4286ef97dc7
+      internalID: 1458669628114684208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_28
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 152
+        width: 58
+        height: 61
+      alignment: 9
+      pivot: {x: 0.92241377, y: 0.35081968}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f885d47b36e16604589486afed88802c
+      internalID: -288870384130218616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_29
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 245
+        width: 119
+        height: 70
+      alignment: 9
+      pivot: {x: 0.5588235, y: 0.30571428}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 876f5dad0410abe47adb2b9192765e9c
+      internalID: -330469203441575423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_30
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 152
+        width: 63
+        height: 61
+      alignment: 9
+      pivot: {x: 0.8174603, y: 0.35081968}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82a286b42a8b92a4e8ca9f248c66479a
+      internalID: 4538537711814162815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_31
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 238
+        width: 119
+        height: 77
+      alignment: 9
+      pivot: {x: 0.6344538, y: 0.27792206}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9109391ae251f5b449f05a5210c3cdc5
+      internalID: -2656518602061999146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_32
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 152
+        width: 56
+        height: 61
+      alignment: 9
+      pivot: {x: 0.91964287, y: 0.35081968}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b6b9d76b38c28041ac958d41617418d
+      internalID: -8212190988681017573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_33
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 241
+        width: 38
+        height: 74
+      alignment: 9
+      pivot: {x: 0.8815789, y: 0.2891892}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1545d322859875f4e91e6b6eab412919
+      internalID: -4547532126597424806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_34
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 240
+        width: 35
+        height: 75
+      alignment: 9
+      pivot: {x: 0.87142855, y: 0.28533334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3717ca96f052ae14fa0e8f9698bcf1a8
+      internalID: -5165491446288810989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_35
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 158
+        width: 57
+        height: 55
+      alignment: 9
+      pivot: {x: 0.92105263, y: 0.3890909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be65ab7226060124db9cc89f5d9aed44
+      internalID: -6483857473889392427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_36
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 217
+        width: 129
+        height: 98
+      alignment: 9
+      pivot: {x: 0.44573644, y: 0.21836735}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 895f1b52916c61c4db3ef9c4e3e76734
+      internalID: -763835454589793262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_37
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 99
+        width: 80
+        height: 50
+      alignment: 9
+      pivot: {x: 0.29375, y: 0.428}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10b0d95a1b5d0a846884f1fa146ab121
+      internalID: 5526767062957900376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_38
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 215
+        width: 127
+        height: 100
+      alignment: 9
+      pivot: {x: 0.39763778, y: 0.214}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a9a551674d197b40b80ff133f7fa000
+      internalID: 3648382191700010858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_39
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 17
+        width: 67
+        height: 35
+      alignment: 9
+      pivot: {x: 0.15671642, y: 0.61142856}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5043ec67625928e498d38c328c2627a7
+      internalID: -2089481517146535254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_40
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 56
+        width: 33
+        height: 41
+      alignment: 9
+      pivot: {x: 0.4090909, y: 0.5219512}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b6eccf1745e13e478c3ebfbdf8937dd
+      internalID: -2496479009166864442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_41
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 56
+        width: 36
+        height: 41
+      alignment: 9
+      pivot: {x: 0.43055555, y: 0.5219512}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a0baa586d39f8641a1c14703d1b5ae2
+      internalID: -2247019780003439851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_42
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 11
+        width: 43
+        height: 41
+      alignment: 9
+      pivot: {x: 0.45348838, y: 0.5219512}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e11ea45b942864d4d91f2fa443cbf009
+      internalID: -6678640255438223277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_43
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 11
+        width: 43
+        height: 41
+      alignment: 9
+      pivot: {x: 0.45348838, y: 0.5219512}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 135ec989128edaf48bfe854ec9b46abb
+      internalID: -7792381932503683983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_44
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 54
+        width: 39
+        height: 43
+      alignment: 9
+      pivot: {x: 0.3974359, y: 0.4976744}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3003b53a78bead445ba786f2416be368
+      internalID: 8051879337184519356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_45
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 54
+        width: 38
+        height: 43
+      alignment: 9
+      pivot: {x: 0.38157895, y: 0.4976744}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33b0976dfc1b4704982af3006da61afb
+      internalID: 8357663441215405385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_46
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 55
+        width: 34
+        height: 42
+      alignment: 9
+      pivot: {x: 0.3382353, y: 0.5095238}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17b723eb7c39b9443bf48f645f2f918e
+      internalID: -8128320934612942319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_47
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 27
+        width: 41
+        height: 25
+      alignment: 9
+      pivot: {x: 0.25609756, y: 0.856}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9106b66f4c91aa48a5cfdbfc4f91ff5
+      internalID: -2094187134372959404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_48
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 29
+        width: 57
+        height: 23
+      alignment: 9
+      pivot: {x: 0.18421052, y: 0.93043476}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4ae53680a2250c4ab56f0860a8824e0
+      internalID: -5545817910045021421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_49
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 2
+        width: 56
+        height: 7
+      alignment: 9
+      pivot: {x: 0.1875, y: 3.057143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bb496b185ec9ad41b55ce52aef19242
+      internalID: 788878861741617849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_50
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 105
+        width: 40
+        height: 44
+      alignment: 9
+      pivot: {x: 0.3875, y: 0.55454546}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53bd9c4d5b6a2b145836c69940cef638
+      internalID: -4948009496446352978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_51
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 54
+        width: 36
+        height: 43
+      alignment: 9
+      pivot: {x: 0.31944445, y: 0.54418606}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a0a2b0f54be4284d8e030ccd6d2ca4a
+      internalID: 4050437135037162234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_52
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 54
+        width: 38
+        height: 43
+      alignment: 9
+      pivot: {x: 0.35526314, y: 0.54418606}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20c2adcede2889e40a0eabeca7776a21
+      internalID: 5066968681664488814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_53
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 249
+        width: 45
+        height: 66
+      alignment: 9
+      pivot: {x: 0.45555556, y: 0.3242424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 915f44c013694c0479487284d483af74
+      internalID: -3995108403466831753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_54
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 151
+        width: 45
+        height: 62
+      alignment: 9
+      pivot: {x: 0.45555556, y: 0.3451613}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b17c934494123d547b1b4673a96e2e42
+      internalID: -7825008519753110814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_yellow_55
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 151
+        width: 47
+        height: 62
+      alignment: 9
+      pivot: {x: 0.4787234, y: 0.3451613}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ae1900e391129f48a33d44e6f36875f
+      internalID: -763065141167184916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 7e3a69918509f1642bb69bac3f22040e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Hero_yellow_00: -296804515
+      Hero_yellow_01: -190492139
+      Hero_yellow_02: 337778670
+      Hero_yellow_03: 23151048
+      Hero_yellow_04: -415964859
+      Hero_yellow_05: 877675568
+      Hero_yellow_06: -1900129058
+      Hero_yellow_07: 197126209
+      Hero_yellow_08: -178375235
+      Hero_yellow_09: 270852919
+      Hero_yellow_10: -2869234751102828928
+      Hero_yellow_11: -3915248110546875546
+      Hero_yellow_12: -2849805782412786114
+      Hero_yellow_13: 3432819257499540619
+      Hero_yellow_14: -8502276946160880043
+      Hero_yellow_15: 3397761068924373890
+      Hero_yellow_16: -3513383319150437492
+      Hero_yellow_17: -4929000689169309372
+      Hero_yellow_18: -6679043957855807470
+      Hero_yellow_19: -223611849622226680
+      Hero_yellow_20: 1549914427257108310
+      Hero_yellow_21: 5885187794789107408
+      Hero_yellow_22: -7110581180306953920
+      Hero_yellow_23: 6574518415802784986
+      Hero_yellow_24: 8248385952943522653
+      Hero_yellow_25: -8467889998271041023
+      Hero_yellow_26: -7458019580743307259
+      Hero_yellow_27: 1458669628114684208
+      Hero_yellow_28: -288870384130218616
+      Hero_yellow_29: -330469203441575423
+      Hero_yellow_30: 4538537711814162815
+      Hero_yellow_31: -2656518602061999146
+      Hero_yellow_32: -8212190988681017573
+      Hero_yellow_33: -4547532126597424806
+      Hero_yellow_34: -5165491446288810989
+      Hero_yellow_35: -6483857473889392427
+      Hero_yellow_36: -763835454589793262
+      Hero_yellow_37: 5526767062957900376
+      Hero_yellow_38: 3648382191700010858
+      Hero_yellow_39: -2089481517146535254
+      Hero_yellow_40: -2496479009166864442
+      Hero_yellow_41: -2247019780003439851
+      Hero_yellow_42: -6678640255438223277
+      Hero_yellow_43: -7792381932503683983
+      Hero_yellow_44: 8051879337184519356
+      Hero_yellow_45: 8357663441215405385
+      Hero_yellow_46: -8128320934612942319
+      Hero_yellow_47: -2094187134372959404
+      Hero_yellow_48: -5545817910045021421
+      Hero_yellow_49: 788878861741617849
+      Hero_yellow_50: -4948009496446352978
+      Hero_yellow_51: 4050437135037162234
+      Hero_yellow_52: 5066968681664488814
+      Hero_yellow_53: -3995108403466831753
+      Hero_yellow_54: -7825008519753110814
+      Hero_yellow_55: -763065141167184916
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

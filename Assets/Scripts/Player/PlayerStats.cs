@@ -1,7 +1,5 @@
-﻿using UnityEngine;
-using System.Threading.Tasks;
-using System.Collections;
 using DG.Tweening;
+using UnityEngine;
 
 public class PlayerStats : MonoBehaviour
 {
@@ -13,7 +11,7 @@ public class PlayerStats : MonoBehaviour
     public int level = 1;
     public int currentExp = 0;
 
-    [Header("Stats CSV")]
+    [Header("Chỉ số gốc theo cấp (chưa tính trang bị)")]
     public int requiredExp;
     public float maxHp;
     public float maxMana;
@@ -23,15 +21,39 @@ public class PlayerStats : MonoBehaviour
     [Header("Current Status")]
     public float currentHp;
     public float currentMana;
-    public float currentSTR;
-    public float currentDEF;
+
+    // Chỉ số thật dùng khi chơi = gốc + trang bị + thuốc. Chỉ lưu chỉ số gốc.
+    /// <summary>Hút máu từ đòn đánh. Đã ngã xuống thì không hồi lại được.</summary>
+    public void Leech(float amount)
+    {
+        if (amount > 0f && currentHp > 0f) currentHp = Mathf.Min(MaxHp, currentHp + amount);
+    }
+
+    public float MaxHp => Mathf.Round((maxHp + Gear(g => g.Hp)) * (1f + Talents.Bonus(Talents.Kind.Health)));
+    public float MaxMana => maxMana + Gear(g => g.Mana);
+    public float Attack => (strength + Gear(g => g.Attack)) * (1f + Gear(g => g.BuffAttack) / 100f + Talents.Bonus(Talents.Kind.Attack));
+    public float Defense => (defense + Gear(g => g.Defense)) * (1f + Gear(g => g.BuffDefense) / 100f);
+    public float MoveSpeed => 1f + Gear(g => g.Speed + g.BuffSpeed) / 100f;
+
+    private static float Gear(System.Func<PlayerGear, float> pick) => PlayerGear.Instance != null ? pick(PlayerGear.Instance) : 0f;
 
     [Header("Currency")]
     public int coin = 0;
 
-    [SerializeField] private RespawnManager respawnManager;
+    [Header("Lưu tự động")]
+    [SerializeField, Tooltip("Gom các thay đổi (exp, coin...) rồi lưu một lần sau ngần này giây")]
+    private float saveDelay = 5f;
+    [SerializeField, Tooltip("Lưu vị trí định kỳ, vì trình duyệt không báo khi người chơi đóng tab")]
+    private float autoSaveInterval = 30f;
 
-   
+    [SerializeField] private RespawnManager respawnManager;
+    [SerializeField] private SpriteFx levelUpFx;
+
+    /// <summary>Chỉ được lưu sau khi đã tải xong, nếu không sẽ ghi đè tiến trình cũ bằng chỉ số mặc định.</summary>
+    public bool IsLoaded { get; private set; }
+
+    private float saveAt = float.PositiveInfinity;
+
     private void Awake()
     {
         if (Instance == null)
@@ -47,134 +69,210 @@ public class PlayerStats : MonoBehaviour
 
     private async void Start()
     {
-        var address = await ThirdwebManager.Instance.SDK.wallet.GetAddress();
-        walletAddress = address;
-        LoadPlayerData();
         if (levelup != null) levelup.SetActive(false);
+
+        Apply(new PlayerSaveData()); // chỉ số tạm cho tới khi tải xong, cũng dùng khi chạy thử không có ví
+
+        try
+        {
+            string address = await ThirdwebManager.Instance.SDK.wallet.GetAddress();
+            if (this == null || string.IsNullOrEmpty(address)) return;
+            walletAddress = address.Trim();
+            LoadPlayerData();
+        }
+        catch (System.Exception e)
+        {
+            Debug.LogError("Không lấy được ví, tiến trình sẽ không được lưu: " + e.Message);
+        }
     }
 
     private void Update()
     {
-        
+        if (Time.unscaledTime >= saveAt) SaveNow();
     }
+
     public void LoadPlayerData()
     {
-        FirestoreManager db = FindObjectOfType<FirestoreManager>();
-        if (db != null)
+        FirestoreManager.Instance.LoadPlayer(walletAddress, OnPlayerLoaded, () =>
         {
-            db.LoadPlayerStats(walletAddress, (lv,exp, hp, mana, str, def,maxHP, maxMana, pos) =>
-            {
-                this.level = lv;
-                this.currentExp = exp;
-                StartCoroutine(WaitAndUpdateStats(lv, pos));
-                this.currentHp = hp;
-                this.currentMana = mana;
-                this.strength = str;
-                this.defense = def;
-                this.maxHp = maxHP;
-                this.maxMana = maxMana;
-            });
-
-            db.LoadCoin(walletAddress, (c) => { this.coin = c; CoinUI.Instance.UpdateUI(); });
-        }
+            Debug.LogError("Không tải được nhân vật, thử lại sau 5 giây.");
+            if (this != null) Invoke(nameof(LoadPlayerData), 5f);
+        });
     }
 
-    private IEnumerator WaitAndUpdateStats(int lv, Vector3 pos)
-    { 
-        while (StatManager.Instance == null) yield return null;
-        UpdateStatsFromCSV(lv);
-        if (pos != Vector3.zero) transform.position = pos;
-        Debug.Log(">>> Đã nạp chỉ số từ CSV thành công!");
-    }
-    private void UpdateStatsFromCSV(int lv)
+    private void OnPlayerLoaded(PlayerSaveData d)
     {
-        var data = StatManager.Instance.GetDataByLevel(lv);
+        if (this == null) return;
+        if (d.position != Vector3.zero) transform.position = d.position;
+        Apply(d);
+        IsLoaded = true;
+        SaveLater(autoSaveInterval);
+    }
 
-        if (data != null)
-        {
-            this.level = data.Level;
-            this.maxHp += data.HP;
-            this.maxMana += data.MANA;
-            this.strength += data.STR;
-            this.defense += data.DEF;
-            this.requiredExp = data.EXP;
+    private void Apply(PlayerSaveData d)
+    {
+        level = d.level;
+        currentExp = d.exp;
+        maxHp = d.maxHp;
+        maxMana = d.maxMana;
+        strength = d.strength;
+        defense = d.defense;
+        coin = d.coin;
+        PlayerGear.Instance?.Load(d.rpg); // trước máu, vì máu tối đa tính cả trang bị
+        currentHp = d.hp > 0 ? Mathf.Min(d.hp, MaxHp) : MaxHp; // thoát game lúc đang chết thì vào lại với đầy máu
+        currentMana = d.mana;
 
-            this.currentHp = this.maxHp;
-            this.currentMana = this.maxMana;
-            /*this.currentSTR = this.strength;
-            this.currentDEF = this.defense;*/
-        }
+        var row = StatManager.Instance != null ? StatManager.Instance.GetDataByLevel(level) : null;
+        requiredExp = row != null ? row.EXP : 0;
+        RefreshUI();
     }
 
     public void AddExp(int amount)
     {
         currentExp += amount;
-        while (currentExp >= requiredExp)
+        bool leveledUp = false;
+
+        // requiredExp = 0 nghĩa là chưa có bảng chỉ số hoặc đã max cấp, không được lặp
+        while (requiredExp > 0 && currentExp >= requiredExp)
         {
+            var next = StatManager.Instance.GetDataByLevel(level + 1);
+            if (next == null)
+            {
+                currentExp = requiredExp;
+                break;
+            }
+
             currentExp -= requiredExp;
-            level++;
-            UpdateStatsFromCSV(level);
-            AudioManager.Instance.PlaySFX(3);
-            Debug.Log("Level Up: " + level);
-            TriggerLevelUpAnimation();
+            level = next.Level;
+            maxHp += next.HP;
+            maxMana += next.MANA;
+            strength += next.STR;
+            defense += next.DEF;
+            requiredExp = next.EXP;
+            currentHp = MaxHp;
+            currentMana = Mathf.Max(currentMana, MaxMana);
+            leveledUp = true;
         }
-        SaveData();
+
+        if (leveledUp)
+        {
+            AudioManager.Instance?.PlaySFX(Sfx.LevelUp);
+            TriggerLevelUpAnimation();
+            Toast.Show($"Lên cấp {level}!", Toast.Good);
+        }
+        MarkDirty();
     }
 
     private void TriggerLevelUpAnimation()
     {
         if (levelup == null) return;
 
-        levelup.transform.DOKill();
+        Transform t = levelup.transform;
+        t.DOKill();
         levelup.SetActive(true);
+        SpriteFxPlayer.Play(levelUpFx, transform.position, 0f, 1f, transform);
 
-        // Luôn giữ scale dương để không bị flip
-        levelup.transform.localScale = Vector3.zero;
-
-        Vector3 targetScale = new Vector3(0.5f, 0.5f, 0.5f);
-
-        levelup.transform
-            .DOScale(targetScale, 0.5f)
-            .SetEase(Ease.OutBack)
-            .OnComplete(() =>
-            {
-                DOVirtual.DelayedCall(0.7f, () =>
-                {
-                    levelup.transform
-                        .DOScale(Vector3.zero, 0.2f)
-                        .SetEase(Ease.InBack)
-                        .OnComplete(() => levelup.SetActive(false));
-                });
-            });
+        // Nhân vật quay trái bằng scale âm nên phải đảo lại để chữ không bị ngược
+        void SetSize(float size) => t.localScale = new Vector3(size * Mathf.Sign(transform.localScale.x), size, size);
+        SetSize(0f);
+        DOTween.Sequence()
+            .Append(DOVirtual.Float(0f, 0.5f, 0.5f, SetSize).SetEase(Ease.OutBack))
+            .Append(DOVirtual.Float(0.5f, 0.5f, 0.7f, SetSize))
+            .Append(DOVirtual.Float(0.5f, 0f, 0.2f, SetSize).SetEase(Ease.InBack))
+            .OnComplete(() => levelup.SetActive(false))
+            .SetTarget(t)
+            .SetLink(levelup);
     }
+
     public void AddCoin(int amount)
     {
         coin += amount;
-        CoinUI.Instance.UpdateUI();
-        SaveData();
+        MarkDirty();
     }
+
+    /// <summary>Trừ xu nếu đủ. Không đủ thì báo cho người chơi và trả về false.</summary>
+    public bool TrySpend(int amount)
+    {
+        if (coin < amount)
+        {
+            Toast.Show($"Không đủ xu, còn thiếu {amount - coin}", Toast.Bad);
+            AudioManager.Instance?.PlaySFX(Sfx.NoMana);
+            return false;
+        }
+        coin -= amount;
+        SaveSoon();
+        return true;
+    }
+
+    /// <summary>Trang bị hoặc thuốc vừa đổi, máu hiện tại không được vượt mức tối đa mới.</summary>
+    public void OnGearChanged()
+    {
+        currentHp = Mathf.Min(currentHp, MaxHp);
+        RefreshUI();
+    }
+
+    /// <summary>Lưu sau 1 giây, dùng khi mua bán và đổi trang bị để bấm liên tục chỉ tốn một request.</summary>
+    public void SaveSoon()
+    {
+        RefreshUI();
+        SaveLater(1f);
+    }
+
+    /// <summary>Cập nhật UI ngay và hẹn lưu, để giết nhiều quái liên tục chỉ tốn một request.</summary>
+    public void MarkDirty()
+    {
+        RefreshUI();
+        SaveLater(saveDelay);
+    }
+
+    /// <summary>Lưu ngay, dùng trước khi rời game.</summary>
     public void SaveData()
     {
-        FirestoreManager db = FindObjectOfType<FirestoreManager>();
-        if (db != null)
+        RefreshUI();
+        SaveNow();
+    }
+
+    public void SaveNow()
+    {
+        saveAt = float.PositiveInfinity;
+        if (!IsLoaded || FirestoreManager.Instance == null) return;
+
+        FirestoreManager.Instance.SavePlayer(walletAddress, new PlayerSaveData
         {
-            db.SavePlayerStats(walletAddress, level, currentExp, currentHp, currentMana, strength, defense, maxHp, maxMana, transform.position);
-            LoadStatsPlayer.instance.Information();
-            PlayerHealth.instance.UplevelInformationUI();
-            db.SaveCoin(walletAddress, coin);
-        }
+            level = level,
+            exp = currentExp,
+            hp = Mathf.Max(0f, currentHp),
+            mana = currentMana,
+            strength = strength,
+            defense = defense,
+            maxHp = maxHp,
+            maxMana = maxMana,
+            coin = coin,
+            position = transform.position,
+            rpg = PlayerGear.Instance != null ? PlayerGear.Instance.ToJson() : ""
+        });
+        SaveLater(autoSaveInterval);
+    }
+
+    private void SaveLater(float delay) => saveAt = Mathf.Min(saveAt, Time.unscaledTime + delay);
+
+    private void RefreshUI()
+    {
+        HudUI.Instance?.Refresh();
     }
 
     public void PlayerDead()
     {
-        if(currentHp <= 0)
-        {
-            respawnManager.Respawn();
-        }
+        // Gục ngã thì đồ đang mặc sứt mẻ thêm
+        PlayerGear.Instance?.WearDown(true, 6);
+        PlayerGear.Instance?.WearDown(false, 6);
+        respawnManager.Respawn();
     }
 
-    private void OnApplicationQuit()
+    private void OnApplicationFocus(bool hasFocus)
     {
-        SaveData();
+        if (!hasFocus) SaveNow();
     }
+
+    private void OnApplicationQuit() => SaveNow();
 }

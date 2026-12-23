@@ -1,41 +1,23 @@
-﻿using UnityEngine;
-using DG.Tweening;
+using Unity.Cinemachine;
+using UnityEngine;
 
 public class RespawnManager : MonoBehaviour
 {
-    [Header("UI")]
-    public CanvasGroup blackPanel; // Panel màu đen, alpha = 1
-
     [Header("Respawn")]
     public Transform[] respawnPoints;
     public Transform player;
 
-    [SerializeField] private float fadeDuration = 1f;
-
-    public void Respawn()
-    {
-        blackPanel.alpha = 1f;
-        blackPanel.gameObject.SetActive(true);
-        MovePlayerToNearestRespawn();
-
-        blackPanel.DOFade(0.5f, fadeDuration)
-            .SetEase(Ease.InOutQuad)
-            .OnComplete(() =>
-            {
-                blackPanel.gameObject.SetActive(false);
-                PlayerStats.Instance.currentHp = PlayerStats.Instance.maxHp;
-            });
-    }
+    public void Respawn() =>
+        LoadingScreen.Transition("Bạn đã gục ngã...", MovePlayerToNearestRespawn, () => PlayerHealth.instance.Revive());
 
     private void MovePlayerToNearestRespawn()
     {
-        if (respawnPoints == null || respawnPoints.Length == 0) return;
-
-        Transform nearest = respawnPoints[0];
-        float minDist = Vector3.Distance(player.position, nearest.position);
+        Transform nearest = null;
+        float minDist = float.PositiveInfinity;
 
         foreach (Transform point in respawnPoints)
         {
+            if (!Story.IsOpen(Story.AreaAt(point.position))) continue; // không hồi sinh vào khu còn bị kết giới chặn
             float dist = Vector3.Distance(player.position, point.position);
             if (dist < minDist)
             {
@@ -44,6 +26,9 @@ public class RespawnManager : MonoBehaviour
             }
         }
 
+        if (nearest == null) return;
+        Vector3 moved = nearest.position - player.position;
         player.position = nearest.position;
+        CinemachineCore.OnTargetObjectWarped(player, moved); // camera nhảy theo luôn, không lướt qua cả map
     }
 }

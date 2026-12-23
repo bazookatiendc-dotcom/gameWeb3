@@ -1,0 +1,310 @@
+{
+ "items": [
+  {
+   "name": "Slime",
+   "w": 64,
+   "h": 35,
+   "cols": 10,
+   "ppu": 22,
+   "pivotX": 0.5,
+   "pivotY": 0.3286,
+   "bodyW": 0.818,
+   "bodyH": 1.045,
+   "bodyX": 0.0,
+   "clips": [
+    {
+     "name": "idle",
+     "count": 6,
+     "fps": 8
+    },
+    {
+     "name": "Walk",
+     "count": 8,
+     "fps": 12
+    },
+    {
+     "name": "Attack",
+     "count": 10,
+     "fps": 14
+    },
+    {
+     "name": "Die",
+     "count": 10,
+     "fps": 12
+    }
+   ]
+  },
+  {
+   "name": "Mushroom",
+   "w": 80,
+   "h": 45,
+   "cols": 8,
+   "ppu": 25,
+   "pivotX": 0.5,
+   "pivotY": 0.4111,
+   "bodyW": 0.92,
+   "bodyH": 1.48,
+   "bodyX": 0.02,
+   "clips": [
+    {
+     "name": "idle",
+     "count": 4,
+     "fps": 7
+    },
+    {
+     "name": "Walk",
+     "count": 8,
+     "fps": 12
+    },
+    {
+     "name": "Attack",
+     "count": 8,
+     "fps": 11
+    },
+    {
+     "name": "Die",
+     "count": 4,
+     "fps": 7
+    }
+   ]
+  },
+  {
+   "name": "FlyingEye",
+   "w": 62,
+   "h": 41,
+   "cols": 8,
+   "ppu": 26,
+   "pivotX": 0.5,
+   "pivotY": 0.5976,
+   "bodyW": 1.577,
+   "bodyH": 1.192,
+   "bodyX": 0.096,
+   "clips": [
+    {
+     "name": "idle",
+     "count": 8,
+     "fps": 10
+    },
+    {
+     "name": "Walk",
+     "count": 8,
+     "fps": 14
+    },
+    {
+     "name": "Attack",
+     "count": 8,
+     "fps": 12
+    },
+    {
+     "name": "Die",
+     "count": 4,
+     "fps": 8
+    }
+   ]
+  },
+  {
+   "name": "TntGoblin",
+   "w": 98,
+   "h": 85,
+   "cols": 14,
+   "ppu": 64,
+   "pivotX": 0.5,
+   "pivotY": 0.4471,
+   "bodyW": 1.344,
+   "bodyH": 1.062,
+   "bodyX": 0.078,
+   "clips": [
+    {
+     "name": "idle",
+     "count": 6,
+     "fps": 8
+    },
+    {
+     "name": "Walk",
+     "count": 6,
+     "fps": 10
+    },
+    {
+     "name": "Attack",
+     "count": 7,
+     "fps": 12
+    },
+    {
+     "name": "Die",
+     "count": 14,
+     "fps": 12
+    }
+   ]
+  },
+  {
+   "name": "BarrelGoblin",
+   "w": 58,
+   "h": 95,
+   "cols": 9,
+   "ppu": 64,
+   "pivotX": 0.5,
+   "pivotY": 0.3684,
+   "bodyW": 0.906,
+   "bodyH": 0.969,
+   "bodyX": 0.0,
+   "clips": [
+    {
+     "name": "idle",
+     "count": 6,
+     "fps": 6
+    },
+    {
+     "name": "Walk",
+     "count": 6,
+     "fps": 12
+    },
+    {
+     "name": "Attack",
+     "count": 9,
+     "fps": 10
+    },
+    {
+     "name": "Die",
+     "count": 1,
+     "fps": 1
+    }
+   ]
+  },
+  {
+   "name": "KnightBlue",
+   "w": 140,
+   "h": 64,
+   "cols": 11,
+   "ppu": 26,
+   "pivotX": 0.5,
+   "pivotY": 0.3125,
+   "bodyW": 0.8,
+   "bodyH": 1.4,
+   "bodyX": 0.0,
+   "clips": [
+    {
+     "name": "idle",
+     "count": 11,
+     "fps": 10
+    },
+    {
+     "name": "Walk",
+     "count": 8,
+     "fps": 12
+    },
+    {
+     "name": "Attack",
+     "count": 6,
+     "fps": 12
+    },
+    {
+     "name": "Die",
+     "count": 9,
+     "fps": 12
+    }
+   ]
+  },
+  {
+   "name": "KnightGold",
+   "w": 140,
+   "h": 64,
+   "cols": 11,
+   "ppu": 26,
+   "pivotX": 0.5,
+   "pivotY": 0.3125,
+   "bodyW": 0.8,
+   "bodyH": 1.4,
+   "bodyX": 0.0,
+   "clips": [
+    {
+     "name": "idle",
+     "count": 11,
+     "fps": 10
+    },
+    {
+     "name": "Walk",
+     "count": 8,
+     "fps": 12
+    },
+    {
+     "name": "Attack",
+     "count": 6,
+     "fps": 12
+    },
+    {
+     "name": "Die",
+     "count": 9,
+     "fps": 12
+    }
+   ]
+  },
+  {
+   "name": "KnightPurple",
+   "w": 140,
+   "h": 64,
+   "cols": 11,
+   "ppu": 26,
+   "pivotX": 0.5,
+   "pivotY": 0.3125,
+   "bodyW": 0.8,
+   "bodyH": 1.4,
+   "bodyX": 0.0,
+   "clips": [
+    {
+     "name": "idle",
+     "count": 11,
+     "fps": 10
+    },
+    {
+     "name": "Walk",
+     "count": 8,
+     "fps": 12
+    },
+    {
+     "name": "Attack",
+     "count": 6,
+     "fps": 12
+    },
+    {
+     "name": "Die",
+     "count": 9,
+     "fps": 12
+    }
+   ]
+  },
+  {
+   "name": "KnightBlack",
+   "w": 140,
+   "h": 64,
+   "cols": 11,
+   "ppu": 26,
+   "pivotX": 0.5,
+   "pivotY": 0.3125,
+   "bodyW": 0.8,
+   "bodyH": 1.4,
+   "bodyX": 0.0,
+   "clips": [
+    {
+     "name": "idle",
+     "count": 11,
+     "fps": 10
+    },
+    {
+     "name": "Walk",
+     "count": 8,
+     "fps": 12
+    },
+    {
+     "name": "Attack",
+     "count": 6,
+     "fps": 12
+    },
+    {
+     "name": "Die",
+     "count": 9,
+     "fps": 12
+    }
+   ]
+  }
+ ]
+}

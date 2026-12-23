@@ -14,4 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
   lines:
   - speaker: {fileID: 11400000, guid: 609fcc2495842074f85ce9b502e7f988, type: 2}
-    text: "C\u1EA3m \u01A1n \u0111\xE3 gi\xFAp \u0111\u1EE1!"
+    text: "Ch\u1EE7 Guild \u1EDF th\u1ECB tr\u1EA5n ph\xEDa t\xE2y s\u1EBD mu\u1ED1n
+      nghe chuy\u1EC7n n\xE0y. Hai ng\u01B0\u1EDDi qua \u0111\xF3 \u0111i!"

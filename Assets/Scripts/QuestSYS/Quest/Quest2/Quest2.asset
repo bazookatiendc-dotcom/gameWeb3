@@ -13,17 +13,28 @@ MonoBehaviour:
   m_Name: Quest2
   m_EditorClassIdentifier: Assembly-CSharp::QuestSO
   questID: quest2
-  title: "\u0110\xE1nh b\u1EA1i qu\xE1i v\u1EADt v\xE0 l\u1EA5y l\u1EA1i h\xE0ng
-    h\xF3a."
-  description: "\u0110\xE1nh b\u1EA1i qu\xE1i v\u1EADt v\xE0 l\u1EA5y l\u1EA1i h\xE0ng
-    h\xF3a."
+  title: "K\u1EF5 S\u0129 Sao Mai"
+  description: "Goblin c\u01B0\u1EDBp chuy\u1EBFn h\xE0ng c\u1EE7a HiuTao r\u1ED3i
+    n\u1ED9p cho m\u1ED9t hi\u1EC7p s\u0129 \xE1o lam. Hi\u1EC7p s\u0129 \u0111\u1EA7u
+    ti\xEAn canh \u0111\u01B0\u1EDDng \u0111ang ch\u1EDD b\xEAn kia c\xE2y c\u1EA7u."
   objectives:
   - {fileID: 11400000, guid: b4b5da6a1d9e930479280d9888e38935, type: 2}
+  - {fileID: 11400000, guid: 84e1581e0b91fc647aca5a1843f29ae8, type: 2}
   - {fileID: 11400000, guid: b924eb10db12a4940beef88a52d01699, type: 2}
+  - {fileID: 11400000, guid: e1351d089102c094cbe872794612e99d, type: 2}
   - {fileID: 11400000, guid: a7f6a0046b7db4446a3503ee39ce9974, type: 2}
   reward:
-    gold: 100
-    exp: 100
-  prerequisiteQuest: {fileID: 11400000, guid: 8365286a2a09af646a4bea94656697a5, type: 2}
+    gold: 250
+    exp: 80
+    items:
+    - id: oak_shield
+      count: 1
+    - id: potion_hp
+      count: 3
+    - id: mat_fang
+      count: 4
+    - id: charm_guard
+      count: 1
+  prerequisiteQuest: {fileID: 11400000, guid: 2cd9558bfb25f474e89f0bd7bb6afa84, type: 2}
   isRepeatable: 0
   dialogueAfterCompleted: {fileID: 11400000, guid: afbef703c9b436246b77a27eeeb151f2, type: 2}

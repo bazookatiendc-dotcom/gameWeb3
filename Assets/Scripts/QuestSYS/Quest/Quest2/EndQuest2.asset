@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: EndQuest2
   m_EditorClassIdentifier: Assembly-CSharp::TalkObjective
   description: "N\xF3i chuy\u1EC7n sau khi \u0111\xE1nh qu\xE1i"
+  displayText: "Mang h\xE0ng v\u1EC1 cho HiuTao"
   isCompleted: 0
   npcID: npc2
   dialogueToPlay:

@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: StartQuest2
   m_EditorClassIdentifier: Assembly-CSharp::TalkObjective
   description: "N\xF3i chuy\u1EC7n v\u1EDBi HiuTao"
+  displayText: "G\u1EB7p HiuTao trong L\xE0ng Gi\xF3"
   isCompleted: 0
   npcID: npc2
   dialogueToPlay:

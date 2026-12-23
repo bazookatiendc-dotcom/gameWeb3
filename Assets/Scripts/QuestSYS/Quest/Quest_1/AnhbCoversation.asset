@@ -14,10 +14,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
   lines:
   - speaker: {fileID: 11400000, guid: e16e4dc24771dd84a864600aafd1ce26, type: 2}
-    text: "Ch\xE0o k\u1ECB s\u0129 \u0111\u1ECF!"
-  - speaker: {fileID: 11400000, guid: e16e4dc24771dd84a864600aafd1ce26, type: 2}
-    text: "Ch\xE0o m\u1EEBng ng\xE0i \u0111\u1EBFn v\u1EDBi ng\xF4i l\xE0ng!"
-  - speaker: {fileID: 11400000, guid: e16e4dc24771dd84a864600aafd1ce26, type: 2}
-    text: "\u0110\u1EC3 t\xF4i d\u1EABn \u0111\u01B0\u1EDDng cho ng\xE0i!"
+    text: "Ng\u01B0\u1EDDi c\u1EE7a Guild t\u1EDBi r\u1ED3i! Ng\xE0i l\xE0 k\u1EF5
+      s\u0129... \u1EE7a, sao \xE1o ng\xE0i d\xEDnh \u0111\u1EA7y b\u1ED9t m\xEC
+      v\u1EADy?"
   - speaker: {fileID: 11400000, guid: 74ff79ffe05808b42b97eed64edc1a63, type: 2}
-    text: "C\u1EA3m \u01A1n nha!"
+    text: "T\xF4i l\xE0m \u1EDF nh\xE0 b\u1EBFp. Nh\u01B0ng t\xF4i \u0111\xE3 xin
+      nh\u1EADn chuy\u1EBFn n\xE0y."
+  - speaker: {fileID: 11400000, guid: b98ef66264c37f74a9afd116c4a03bb2, type: 2}
+    text: "T\xF4i xin m\u1ED9t k\u1EF5 s\u0129 \u0111\u1EC3 c\u1EE9u ch\u1ECB t\xF4i.
+      H\u1ECD \u0111\u01B0a cho t\xF4i m\u1ED9t t\xEAn ph\u1EE5 b\u1EBFp!"
+  - speaker: {fileID: 11400000, guid: 74ff79ffe05808b42b97eed64edc1a63, type: 2}
+    text: "C\xF4 c\u1EE9 n\xF3i g\xEC c\u0169ng \u0111\u01B0\u1EE3c. T\xF4i v\u1EABn
+      s\u1EBD \u0111i t\u1EDBi c\xF9ng."
+  - speaker: {fileID: 11400000, guid: e16e4dc24771dd84a864600aafd1ce26, type: 2}
+    text: "Th\xF4i n\xE0o hai ng\u01B0\u1EDDi. V\xE0o l\xE0ng \u0111\xE3, ngo\xE0i
+      n\xE0y kh\xF4ng an to\xE0n."

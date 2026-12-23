@@ -1,4 +1,4 @@
-﻿using System.Linq;
+using System.Collections;
 using UnityEngine;
 
 public class NPC : MonoBehaviour
@@ -10,12 +10,12 @@ public class NPC : MonoBehaviour
     public Animator animator;
     public string npcID = "npc1";
 
-    private Vector3 defaultPosition;
+    private bool isEscorting;
     private NPC_QuestGiver questGiver;
+    private bool playerNear;
 
     void Start()
     {
-        defaultPosition = transform.position;
         questGiver = GetComponent<NPC_QuestGiver>();
 
         if (patrol != null) patrol.enabled = true;
@@ -24,46 +24,34 @@ public class NPC : MonoBehaviour
         if (rb != null)
             rb.bodyType = RigidbodyType2D.Kinematic;
 
-        Debug.Log($"[NPC] {npcID} START - Position: {transform.position}");
-
-        LoadSavedPosition();
+        StartCoroutine(LoadSavedPosition());
+        QuestManager.Changed += OnQuestChanged;
     }
 
-    private void LoadSavedPosition()
-    {
-        string wallet = ShowWalletAddress.Instance?.walletText?.text ?? "";
-        if (string.IsNullOrEmpty(wallet))
-        {
-            Debug.LogWarning("[NPC] Wallet rỗng → không load position");
-            return;
-        }
+    private void OnDestroy() => QuestManager.Changed -= OnQuestChanged;
 
-        FirestoreManager.Instance.LoadNPCPosition(wallet, npcID, OnPositionLoaded);
+    // Vừa đứng cạnh vừa mở được quest mới thì hiện nút nói chuyện luôn, không bắt đi ra rồi vào lại
+    private void OnQuestChanged()
+    {
+        if (playerNear && !isEscorting && interaction != null && !interaction.activeSelf && HasPendingTalkObjective()) interaction.SetActive(true);
     }
 
-    private void OnPositionLoaded(Vector3 savedPos)
+    // Địa chỉ ví được lấy bất đồng bộ nên lúc Start thường chưa có, phải đợi
+    private IEnumerator LoadSavedPosition()
     {
-        if (savedPos != Vector3.zero)
+        yield return new WaitUntil(() => ShowWalletAddress.CurrentWallet != "" && FirestoreManager.Instance != null);
+        FirestoreManager.Instance.LoadNPCPosition(ShowWalletAddress.CurrentWallet, npcID, savedPos =>
         {
-            transform.position = savedPos;
-            Debug.Log($"[NPC] Load vị trí từ Firebase: {savedPos}");
-        }
-        else
-        {
-            transform.position = defaultPosition;
-            Debug.Log($"[NPC] Dùng default position");
-        }
+            if (this != null && !isEscorting && savedPos != Vector3.zero) transform.position = savedPos;
+        });
     }
 
     private void OnTriggerEnter2D(Collider2D other)
     {
         if (!other.CompareTag("Player")) return;
 
-        Debug.Log($"🟡 Player vào vùng NPC {npcID}");
-
-        bool hasTalk = HasPendingTalkObjective();
-
-        if (hasTalk)
+        playerNear = true;
+        if (HasPendingTalkObjective())
         {
             if (patrol != null) patrol.enabled = false;
 
@@ -72,12 +60,6 @@ public class NPC : MonoBehaviour
 
             rb.bodyType = RigidbodyType2D.Kinematic;
             rb.linearVelocity = Vector2.zero;
-
-            Debug.Log($"🟢 Có TalkObjective → bật interaction");
-        }
-        else
-        {
-            Debug.Log($"🔴 KHÔNG có TalkObjective → không bật interaction");
         }
     }
 
@@ -85,103 +67,18 @@ public class NPC : MonoBehaviour
     {
         if (!other.CompareTag("Player")) return;
 
+        playerNear = false;
         if (patrol != null) patrol.enabled = true;
 
         if (interaction != null)
             interaction.SetActive(false);
-
-        Debug.Log($"[NPC] Player rời NPC {npcID}");
     }
 
-    // ====================== FIX LOGIC + DEBUG ======================
-    private bool HasPendingTalkObjective()
-    {
-        if (QuestManager.Instance == null)
-        {
-            Debug.LogError("❌ QuestManager NULL");
-            return false;
-        }
-
-        string questID = (questGiver != null && questGiver.questsToGive.Length > 0)
-            ? questGiver.questsToGive[0].questID : "";
-
-        Debug.Log($"[NPC] Check quest: {questID}");
-
-        // ====================== CHƯA NHẬN QUEST ======================
-        if (!IsQuestActive(questID))
-        {
-            Debug.Log("[NPC] Quest chưa active → check Element 0");
-
-            var questSO = questGiver.questsToGive[0];
-
-            if (questSO.objectives.Count > 0)
-            {
-                var first = questSO.objectives[0];
-
-                Debug.Log($"[NPC] Element 0: {first.description} - {first.GetType().Name}");
-
-                if (first is TalkObjective t)
-                {
-                    Debug.Log($"[NPC] Talk npcID={t.npcID} | NPC hiện tại={npcID}");
-                    return t.npcID == npcID;
-                }
-            }
-
-            return false;
-        }
-
-        // ====================== QUEST ĐANG CHẠY ======================
-        var activeQuest = QuestManager.Instance.activeQuests.Find(q => q.questID == questID);
-
-        if (activeQuest == null)
-        {
-            Debug.LogError("❌ activeQuest NULL");
-            return false;
-        }
-
-        Debug.Log($"[NPC] Quest active có {activeQuest.objectives.Count} objectives");
-
-        for (int i = 0; i < activeQuest.objectives.Count; i++)
-        {
-            var obj = activeQuest.objectives[i];
-
-            Debug.Log($"   [{i}] {obj.description} | {obj.GetType().Name} | Completed={obj.isCompleted}");
-
-            if (!obj.isCompleted)
-            {
-                Debug.Log($"👉 Objective hiện tại là index {i}");
-
-                if (obj is TalkObjective t)
-                {
-                    Debug.Log($"👉 Đây là TalkObjective | npcID={t.npcID} | NPC={npcID}");
-
-                    bool match = t.npcID == npcID;
-
-                    if (!match)
-                        Debug.LogWarning("❌ npcID không khớp");
-
-                    return match;
-                }
-                else
-                {
-                    Debug.Log("❌ Objective hiện tại KHÔNG phải Talk → chưa đến lượt nói");
-                    return false;
-                }
-            }
-        }
-
-        Debug.Log("❌ Không tìm thấy objective chưa hoàn thành");
-        return false;
-    }
-
-    private bool IsQuestActive(string questID)
-    {
-        return QuestManager.Instance.activeQuests.Any(q => q.questID == questID);
-    }
+    private bool HasPendingTalkObjective() => questGiver != null && questGiver.CanTalk();
 
     public void BeginEscort()
     {
-        Debug.Log($"🚀 BeginEscort NPC {npcID}");
+        isEscorting = true;
 
         if (patrol != null) patrol.enabled = false;
         if (interaction != null) interaction.SetActive(false);
@@ -194,7 +91,7 @@ public class NPC : MonoBehaviour
 
     public void EndEscort()
     {
-        Debug.Log($"🏁 EndEscort NPC {npcID}");
+        isEscorting = false;
 
         rb.bodyType = RigidbodyType2D.Kinematic;
 

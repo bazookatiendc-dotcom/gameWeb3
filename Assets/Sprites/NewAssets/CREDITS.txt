@@ -1,0 +1,35 @@
+NGUỒN ASSET TRONG THƯ MỤC NÀY
+
+BẮT BUỘC GHI TÊN TRONG GAME (màn hình Credits):
+- Slime: "Top-Down RPG Slime Creatures Pixel Art" - CraftPix.net 2D Game Assets, OGA-BY 3.0 (đã cắt lại sheet)
+  https://opengameart.org/content/top-down-rpg-slime-creatures-pixel-art
+
+Không bắt buộc ghi tên (CC0):
+- Mushroom, FlyingEye và đạn của chúng: "Monsters Creatures Fantasy" - LuizMelo
+  https://luizmelo.itch.io/monsters-creatures-fantasy
+- TntGoblin, BarrelGoblin, Dynamite, TntExplosion, toàn bộ Map, nút và ruy băng trong UI/Sprites: "Tiny Swords (Update 010)" - Pixel Frog, bản CC0
+  https://pixelfrog-assets.itch.io/tiny-swords
+
+- Items (vũ khí, giáp, thuốc, nguyên liệu): "496 pixel art icons for medieval/fantasy RPG" - 7Soul1, CC0
+  https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg
+- Skins/Hero_* (nhân vật chính) và ảnh Items/skin_*: "Fantasy Warrior" - LuizMelo, tô lại màu cho từng trang phục
+  https://luizmelo.itch.io/fantasy-warrior
+- KnightBlue, KnightGold, KnightPurple, KnightBlack (bốn hiệp sĩ) và chân dung của họ: "Hero Knight 2" - LuizMelo, tô lại màu
+  https://luizmelo.itch.io/hero-knight-2
+- Npc: tô lại màu từ Tiny Swords (CC0) ở trên
+
+Hiệu ứng chiêu thức (CC0, không bắt buộc ghi tên):
+- https://opengameart.org/content/free-pixel-effects-pack
+- https://opengameart.org/content/pixel-art-spells
+- https://opengameart.org/content/free-vfx-asset-pack
+
+Tự làm cho game này: SwordWave, SlashArc, Shockwave, ImpactStar, Thunder, FirePillar, GroundCrack, Orb, Spark, Lane, Bone, Telegraph, các Icon, toàn bộ Audio, các khung còn lại trong UI/Sprites, UI/WorldMap.png (chụp từ map trong game).
+
+Font VT323: The VT323 Project Authors, giấy phép SIL OFL 1.1 (kèm file UI/Font/VT323-OFL.txt)
+  https://fonts.google.com/specimen/VT323
+
+CỐT TRUYỆN
+Phỏng theo "Gareth and Lynette" trong "Idylls of the King" của Alfred Tennyson (1872) và quyển VII của "Le Morte d'Arthur" (Thomas Malory),
+cả hai đã hết hạn bản quyền. Lời thoại, tên nhân vật và diễn biến trong game là viết mới.
+  https://www.gutenberg.org/ebooks/610
+  https://sacred-texts.com/neu/mart/book06.htm

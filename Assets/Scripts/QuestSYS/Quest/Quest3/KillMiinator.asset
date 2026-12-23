@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: KillMiinator
   m_EditorClassIdentifier: Assembly-CSharp::KillObjective
   description: "H\u1EA1 g\u1EE5c Minator"
+  displayText: "H\u1EA1 Minotaur \u1EDF \u0111\u1EA5u tr\u01B0\u1EDDng"
   isCompleted: 0
   targetEnemyInstanceID: monster_quest3_1
   requiredAmount: 1

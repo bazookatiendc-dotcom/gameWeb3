@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: "NPC_1 \u0111\u1EBFn v\u1ECB tr\xED ch\u1EC9 \u0111\u1ECBnh"
   m_EditorClassIdentifier: Assembly-CSharp::ReachLocationObjective
   description: "\u0110i theo Anhb"
+  displayText: "\u0110i theo Anhb v\xE0o l\xE0ng"
   isCompleted: 0
   targetPosition: {x: -16, y: 1, z: 0}
   radius: 4

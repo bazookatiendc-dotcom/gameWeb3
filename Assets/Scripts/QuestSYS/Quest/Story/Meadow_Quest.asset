@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7b8e74b4d34b94b4a9b9f0ed5695e416, type: 3}
+  m_Name: Meadow_Quest
+  m_EditorClassIdentifier: Assembly-CSharp::QuestSO
+  questID: Story_Meadow
+  title: "M\xF9i h\xE0nh tr\xEAn \u0111\u1ED3ng c\u1ECF"
+  description: "Slime tr\xE0n xu\u1ED1ng \u0111\u1ED3ng c\u1ECF. Linh kh\xF4ng tin
+    m\u1ED9t ng\u01B0\u1EDDi ph\u1EE5 b\u1EBFp bi\u1EBFt c\u1EA7m ki\u1EBFm, c\xF2n
+    d\xE2n l\xE0ng th\xEC kh\xF4ng c\xF3 ai kh\xE1c \u0111\u1EC3 nh\u1EDD."
+  objectives:
+  - {fileID: 11400000, guid: 9ee96fe12abbd6844b7b9ce2c11700f7, type: 2}
+  - {fileID: 11400000, guid: f6c2ada653f1cf44184e1a52c0860251, type: 2}
+  - {fileID: 11400000, guid: 8dd0ef78e40cca443a0b7ee0bb3a9293, type: 2}
+  - {fileID: 11400000, guid: e4f6094c9e77dc247b2912778d2be9d1, type: 2}
+  reward:
+    gold: 150
+    exp: 30
+    items:
+    - id: cloth
+      count: 1
+    - id: leather_cap
+      count: 1
+    - id: potion_hp
+      count: 3
+    - id: mat_slime
+      count: 4
+  prerequisiteQuest: {fileID: 11400000, guid: 8365286a2a09af646a4bea94656697a5, type: 2}
+  isRepeatable: 0
+  dialogueAfterCompleted: {fileID: 11400000, guid: 4c4b1c5a453abee4f9820b1aa5a4e3f2, type: 2}

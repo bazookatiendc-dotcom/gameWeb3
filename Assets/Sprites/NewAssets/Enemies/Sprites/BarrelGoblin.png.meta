@@ -1,0 +1,1069 @@
+fileFormatVersion: 2
+guid: e89b62f761be2494795580f3c6cb0267
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -233067556607861169
+    second: BarrelGoblin_0
+  - first:
+      213: -2733481764803687974
+    second: BarrelGoblin_1
+  - first:
+      213: -5634194043854518067
+    second: BarrelGoblin_2
+  - first:
+      213: 5177472879185672116
+    second: BarrelGoblin_3
+  - first:
+      213: -8125839680021675534
+    second: BarrelGoblin_4
+  - first:
+      213: -4961873922031253995
+    second: BarrelGoblin_5
+  - first:
+      213: 7210357565106562016
+    second: BarrelGoblin_6
+  - first:
+      213: 5992229606202180899
+    second: BarrelGoblin_7
+  - first:
+      213: 4480441092526048869
+    second: BarrelGoblin_8
+  - first:
+      213: 7370898781215646971
+    second: BarrelGoblin_9
+  - first:
+      213: -2405170527582959656
+    second: BarrelGoblin_10
+  - first:
+      213: 447176925763763711
+    second: BarrelGoblin_11
+  - first:
+      213: -6389496603075925316
+    second: BarrelGoblin_12
+  - first:
+      213: -7006411591261762464
+    second: BarrelGoblin_13
+  - first:
+      213: -4341064216191661704
+    second: BarrelGoblin_14
+  - first:
+      213: 2647881621714268394
+    second: BarrelGoblin_15
+  - first:
+      213: -4725215078530403715
+    second: BarrelGoblin_16
+  - first:
+      213: -6940876037643969132
+    second: BarrelGoblin_17
+  - first:
+      213: 5875443415381491844
+    second: BarrelGoblin_18
+  - first:
+      213: -1659539938562518447
+    second: BarrelGoblin_19
+  - first:
+      213: -380979733434023296
+    second: BarrelGoblin_20
+  - first:
+      213: 7832493537678940663
+    second: BarrelGoblin_21
+  - first:
+      213: 8090485017862771825
+    second: BarrelGoblin_22
+  - first:
+      213: 2063014443309494052
+    second: BarrelGoblin_23
+  - first:
+      213: -6096584864370055919
+    second: BarrelGoblin_24
+  - first:
+      213: -1587976372328036340
+    second: BarrelGoblin_25
+  - first:
+      213: -5670257487645800439
+    second: BarrelGoblin_26
+  - first:
+      213: 7507398911079819389
+    second: BarrelGoblin_27
+  - first:
+      213: 709447036897369873
+    second: BarrelGoblin_28
+  - first:
+      213: 2374107592302921135
+    second: BarrelGoblin_29
+  - first:
+      213: 2385058204761335752
+    second: BarrelGoblin_30
+  - first:
+      213: -4672614876034116628
+    second: BarrelGoblin_31
+  - first:
+      213: 8720908241399733573
+    second: BarrelGoblin_32
+  - first:
+      213: -7264899748224271608
+    second: BarrelGoblin_33
+  - first:
+      213: -3350844218943792729
+    second: BarrelGoblin_34
+  - first:
+      213: -6054570911644239896
+    second: BarrelGoblin_35
+  - first:
+      213: -1289350375356082391
+    second: BarrelGoblin_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BarrelGoblin_10
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 195
+        width: 58
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d7cd27f52e1f9ed0800000000000000
+      internalID: -2405170527582959656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelGoblin_11
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 195
+        width: 58
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffd76e37b01b43600800000000000000
+      internalID: 447176925763763711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelGoblin_12
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 195
+        width: 58
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cba281841b2f357a0800000000000000
+      internalID: -6389496603075925316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelGoblin_13
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 195
+        width: 58
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06cc9a087c934ce90800000000000000
+      internalID: -7006411591261762464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelGoblin_14
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 195
+        width: 58
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8798cb6681171c3c0800000000000000
+      internalID: -4341064216191661704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelGoblin_15
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 195
+        width: 58
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae0709d4e4a2fb420800000000000000
+      internalID: 2647881621714268394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelGoblin_16
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 195
+        width: 58
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7230ecdbe9ac6eb0800000000000000
+      internalID: -4725215078530403715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelGoblin_17
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 195
+        width: 58
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49dd532a40e0daf90800000000000000
+      internalID: -6940876037643969132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelGoblin_18
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 98
+        width: 58
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 480c8b728a4c98150800000000000000
+      internalID: 5875443415381491844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelGoblin_19
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 98
+        width: 58
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 152586fe73128f8e0800000000000000
+      internalID: -1659539938562518447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelGoblin_20
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 98
+        width: 58
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 082ca0273fc76baf0800000000000000
+      internalID: -380979733434023296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelGoblin_21
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 98
+        width: 58
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f955eacf5b92bc60800000000000000
+      internalID: 7832493537678940663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelGoblin_22
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 98
+        width: 58
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 174945e224d274070800000000000000
+      internalID: 8090485017862771825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelGoblin_23
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 98
+        width: 58
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42f66f3b4bc41ac10800000000000000
+      internalID: 2063014443309494052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelGoblin_24
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 98
+        width: 58
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1152330fd54946ba0800000000000000
+      internalID: -6096584864370055919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelGoblin_25
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 98
+        width: 58
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c088caf17ef56f9e0800000000000000
+      internalID: -1587976372328036340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelGoblin_26
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 98
+        width: 58
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9088fd77bd23f41b0800000000000000
+      internalID: -5670257487645800439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelGoblin_27
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 58
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d782112a883af2860800000000000000
+      internalID: 7507398911079819389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelGoblin_28
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 1
+        width: 58
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11f983d325678d900800000000000000
+      internalID: 709447036897369873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelGoblin_29
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 1
+        width: 58
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa506c1d64682f020800000000000000
+      internalID: 2374107592302921135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelGoblin_30
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 1
+        width: 58
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c72e67fccd691120800000000000000
+      internalID: 2385058204761335752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelGoblin_31
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 1
+        width: 58
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce3d7cdd689872fb0800000000000000
+      internalID: -4672614876034116628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelGoblin_32
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 1
+        width: 58
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54d586717d3e60970800000000000000
+      internalID: 8720908241399733573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelGoblin_33
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 1
+        width: 58
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80b744a8b24ed2b90800000000000000
+      internalID: -7264899748224271608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelGoblin_34
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 1
+        width: 58
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a91f28bfe86f71d0800000000000000
+      internalID: -3350844218943792729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelGoblin_35
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 1
+        width: 58
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e7380895d7d9fba0800000000000000
+      internalID: -6054570911644239896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelGoblin_00
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 292
+        width: 58
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09dfe25619755194d947012fc33d00d2
+      internalID: -1748047956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelGoblin_01
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 292
+        width: 58
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 424e1b4ce2ea73643adc1f568e174215
+      internalID: -358146379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelGoblin_02
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 292
+        width: 58
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 150b28665741b034687fed3d6d47abc3
+      internalID: -426327264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelGoblin_03
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 292
+        width: 58
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b20ee8fb17b6d4f4e869123273e35065
+      internalID: 979413791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelGoblin_04
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 292
+        width: 58
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a351514d836ad2a41b0305ee91d677e7
+      internalID: 1126610126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelGoblin_05
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 292
+        width: 58
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c967d849c23eea4aaeac7b7ecfa10af
+      internalID: 1092712782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelGoblin_06
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 292
+        width: 58
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 731136a1ac703a94db5bd344804ffa73
+      internalID: 2136774904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelGoblin_07
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 292
+        width: 58
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 989e87205a8846c46b03e1b5f2ace2f4
+      internalID: -1749628991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelGoblin_08
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 292
+        width: 58
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c4bf61868f415a4c9f715cad65666f1
+      internalID: 1957941366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelGoblin_09
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 195
+        width: 58
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0acd787954672d24897aab552d804ca0
+      internalID: -689517129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b3980cc9313a97446b5b4793b7cda9da
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BarrelGoblin_00: -1748047956
+      BarrelGoblin_01: -358146379
+      BarrelGoblin_02: -426327264
+      BarrelGoblin_03: 979413791
+      BarrelGoblin_04: 1126610126
+      BarrelGoblin_05: 1092712782
+      BarrelGoblin_06: 2136774904
+      BarrelGoblin_07: -1749628991
+      BarrelGoblin_08: 1957941366
+      BarrelGoblin_09: -689517129
+      BarrelGoblin_10: -2405170527582959656
+      BarrelGoblin_11: 447176925763763711
+      BarrelGoblin_12: -6389496603075925316
+      BarrelGoblin_13: -7006411591261762464
+      BarrelGoblin_14: -4341064216191661704
+      BarrelGoblin_15: 2647881621714268394
+      BarrelGoblin_16: -4725215078530403715
+      BarrelGoblin_17: -6940876037643969132
+      BarrelGoblin_18: 5875443415381491844
+      BarrelGoblin_19: -1659539938562518447
+      BarrelGoblin_20: -380979733434023296
+      BarrelGoblin_21: 7832493537678940663
+      BarrelGoblin_22: 8090485017862771825
+      BarrelGoblin_23: 2063014443309494052
+      BarrelGoblin_24: -6096584864370055919
+      BarrelGoblin_25: -1587976372328036340
+      BarrelGoblin_26: -5670257487645800439
+      BarrelGoblin_27: 7507398911079819389
+      BarrelGoblin_28: 709447036897369873
+      BarrelGoblin_29: 2374107592302921135
+      BarrelGoblin_30: 2385058204761335752
+      BarrelGoblin_31: -4672614876034116628
+      BarrelGoblin_32: 8720908241399733573
+      BarrelGoblin_33: -7264899748224271608
+      BarrelGoblin_34: -3350844218943792729
+      BarrelGoblin_35: -6054570911644239896
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

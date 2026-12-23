@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: TestTalk
   m_EditorClassIdentifier: Assembly-CSharp::TalkObjective
   description: "N\xF3i chuy\u1EC7n ti\u1EBFp v\u1EDBi Anhb"
+  displayText: "H\u1ECFi Anhb v\u1EC1 ng\xF4i l\xE0ng"
   isCompleted: 0
   npcID: npc1
   dialogueToPlay:

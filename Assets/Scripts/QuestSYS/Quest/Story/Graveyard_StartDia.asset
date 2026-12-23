@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 882732a6e728f554e9774f962e7efa63, type: 3}
+  m_Name: Graveyard_StartDia
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
+  lines:
+  - speaker: {fileID: 11400000, guid: 1d95eb2cb98893f4aac48af4a001c2e5, type: 2}
+    text: "C\u1EADu nghe th\u1EA5y kh\xF4ng? X\u01B0\u01A1ng \u0111ang g\xF5 v\xE0o
+      nhau d\u01B0\u1EDBi \u0111\u1EA5t."
+  - speaker: {fileID: 11400000, guid: 1d95eb2cb98893f4aac48af4a001c2e5, type: 2}
+    text: "T\xF4i canh ngh\u0129a \u0111\u1ECBa n\xE0y ba m\u01B0\u01A1i n\u0103m
+      v\xE0 nh\u1EDB h\u1EBFt t\xEAn t\u1EEBng ng\u01B0\u1EDDi. Ph\xE1p S\u01B0 \u0111\u1ED1t
+      t\xEAn h\u1ECD, n\xEAn h\u1ECD qu\xEAn m\u1EA5t m\xECnh \u0111\xE3 ch\u1EBFt."
+  - speaker: {fileID: 11400000, guid: b98ef66264c37f74a9afd116c4a03bb2, type: 2}
+    text: "Ch\u1ECB t\xF4i... c\xF3 \u1EDF trong s\u1ED1 n\xE0y kh\xF4ng?"
+  - speaker: {fileID: 11400000, guid: 1d95eb2cb98893f4aac48af4a001c2e5, type: 2}
+    text: "Kh\xF4ng. Ch\u1ECB c\xF4 c\xF2n s\u1ED1ng, trong \u0111i\u1EC7n kia. Cho
+      nh\u1EEFng ng\u01B0\u1EDDi n\xE0y y\xEAn ngh\u1EC9 \u0111i, \u0111\u01B0\u1EDDng
+      s\u1EBD m\u1EDF."

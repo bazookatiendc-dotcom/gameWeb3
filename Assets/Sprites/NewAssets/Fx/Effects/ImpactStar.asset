@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6d5eeb25456668648a54ed160c0bb1cf, type: 3}
+  m_Name: ImpactStar
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteFx
+  frames:
+  - {fileID: 1116920945, guid: 8ea8cca38cb34ff49b6ffbdc8336b2b6, type: 3}
+  - {fileID: 1925079600, guid: 8ea8cca38cb34ff49b6ffbdc8336b2b6, type: 3}
+  - {fileID: 456315667, guid: 8ea8cca38cb34ff49b6ffbdc8336b2b6, type: 3}
+  - {fileID: -1476902348, guid: 8ea8cca38cb34ff49b6ffbdc8336b2b6, type: 3}
+  - {fileID: -1511030212, guid: 8ea8cca38cb34ff49b6ffbdc8336b2b6, type: 3}
+  - {fileID: -830272862, guid: 8ea8cca38cb34ff49b6ffbdc8336b2b6, type: 3}
+  - {fileID: 298301629, guid: 8ea8cca38cb34ff49b6ffbdc8336b2b6, type: 3}
+  fps: 30
+  tint: {r: 1, g: 1, b: 1, a: 1}
+  scale: 1
+  sortingOrder: 22
+  spin: 0
+  glow: 1

@@ -14,4 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
   lines:
   - speaker: {fileID: 11400000, guid: fb66434008672824fa208edb7640cc6e, type: 2}
-    text: "Ch\xFAc may m\u1EAFn!"
+    text: "Th\u1EE3 s\u0103n L\xE2m \u0111ang \u1EDF \u0111\u1EA7u c\u1EA7u ph\xEDa
+      \u0111\xF4ng \u0110\u1ED3ng C\u1ECF. Anh ta bi\u1EBFt \u0111\u01B0\u1EDDng
+      v\xE0o r\u1EEBng."

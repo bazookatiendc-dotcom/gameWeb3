@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d15d3c7ae26ac7c4883128fb298fe4b1, type: 3}
   m_Name: Red Knight
   m_EditorClassIdentifier: Assembly-CSharp::ActorSO
-  actorName: Red Knight
-  portrait: {fileID: 4809932544684580446, guid: cfc8bc657b517334f9e1ae735759e367, type: 3}
+  actorName: "\u0110\u1ECF"
+  portrait: {fileID: 21300000, guid: d266fb09ec581f04aa6cac10a7535a8d, type: 3}

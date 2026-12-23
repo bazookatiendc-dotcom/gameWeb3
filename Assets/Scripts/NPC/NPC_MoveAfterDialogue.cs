@@ -1,4 +1,5 @@
-﻿using UnityEngine;
+using System.Collections;
+using UnityEngine;
 
 public class NPC_MoveAfterDialogue : MonoBehaviour
 {
@@ -13,7 +14,6 @@ public class NPC_MoveAfterDialogue : MonoBehaviour
     public GameObject interaction;
     public GameObject talkRange;
 
-    private Animator animator;
     private NPC npcComponent;
     private Rigidbody2D rb;
 
@@ -23,7 +23,6 @@ public class NPC_MoveAfterDialogue : MonoBehaviour
 
     private void Awake()
     {
-        animator = GetComponent<Animator>();
         npcComponent = GetComponent<NPC>();
         rb = GetComponent<Rigidbody2D>();
 
@@ -35,6 +34,15 @@ public class NPC_MoveAfterDialogue : MonoBehaviour
             Debug.LogWarning("⚠️ NPC đang dùng Rigidbody2D Static. Đổi sang Kinematic để di chuyển.");
             rb.bodyType = RigidbodyType2D.Kinematic;
         }
+    }
+
+    // Thoát game khi NPC đang đi dở thì vào lại phải đi tiếp, nếu không quest kẹt vĩnh viễn
+    private IEnumerator Start()
+    {
+        yield return new WaitUntil(() => QuestManager.Instance != null && QuestManager.Instance.IsLoaded);
+        var quest = QuestManager.Instance.activeQuests.Find(q => q.questID == questID);
+        if (!isMoving && quest?.objectives.Find(o => !o.isCompleted) is ReachLocationObjective)
+            StartEscortImmediately();
     }
 
     public void StartEscortImmediately()
@@ -80,9 +88,6 @@ public class NPC_MoveAfterDialogue : MonoBehaviour
 
         if (npcComponent != null)
             npcComponent.BeginEscort();
-
-        if (animator != null)
-            animator.SetBool("isWalking", true);
 
         if (interaction != null)
             interaction.SetActive(false);
@@ -140,9 +145,6 @@ public class NPC_MoveAfterDialogue : MonoBehaviour
         if (npcComponent != null)
             npcComponent.EndEscort();
 
-        if (animator != null)
-            animator.SetBool("isWalking", false);
-
         SaveNPCPosition();
 
         if (currentReachObjective != null)
@@ -162,7 +164,7 @@ public class NPC_MoveAfterDialogue : MonoBehaviour
 
     private void SaveNPCPosition()
     {
-        string wallet = ShowWalletAddress.Instance?.walletText?.text ?? "";
+        string wallet = ShowWalletAddress.CurrentWallet;
 
         if (string.IsNullOrEmpty(wallet))
             return;
@@ -208,17 +210,11 @@ public class NPC_MoveAfterDialogue : MonoBehaviour
             if (talkRange != null)
                 talkRange.SetActive(true);
 
-            if (interaction != null)
+            // Chỉ hiện nút nói chuyện khi nhân vật đang đứng gần, nếu không bấm F ở đâu cũng nói chuyện được
+            bool playerNear = PlayerStats.Instance != null
+                && Vector2.Distance(PlayerStats.Instance.transform.position, transform.position) < 2f;
+            if (interaction != null && playerNear)
                 interaction.SetActive(true);
-
-            Collider2D player = Physics2D.OverlapCircle(transform.position, 2f, LayerMask.GetMask("Player"));
-
-            if (player != null)
-            {
-                Debug.Log("⚡ Player đang đứng sẵn → bật interaction ngay");
-                if (interaction != null)
-                    interaction.SetActive(true);
-            }
         }
     }
 }

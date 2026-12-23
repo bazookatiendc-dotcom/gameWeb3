@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: Talk_Anhb_end
   m_EditorClassIdentifier: Assembly-CSharp::TalkObjective
   description: "N\xF3i chuy\u1EC7n sau khi di chuy\u1EC3n \u0111\u1EBFn l\xE0ng"
+  displayText: "Nh\u1EADn qu\xE0 c\u1EE7a Anhb"
   isCompleted: 0
   npcID: npc1
   dialogueToPlay:

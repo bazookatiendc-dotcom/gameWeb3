@@ -1,0 +1,950 @@
+fileFormatVersion: 2
+guid: fea12bd27e8863443a610c91f6eacd08
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2825973505105441508
+    second: FlyingEye_0
+  - first:
+      213: 2309186002392217120
+    second: FlyingEye_1
+  - first:
+      213: -86968059246986945
+    second: FlyingEye_2
+  - first:
+      213: 8750790382669993265
+    second: FlyingEye_3
+  - first:
+      213: 8889661733111734130
+    second: FlyingEye_4
+  - first:
+      213: 8636686326026875837
+    second: FlyingEye_5
+  - first:
+      213: 5920921645218236373
+    second: FlyingEye_6
+  - first:
+      213: 5526736585294660169
+    second: FlyingEye_7
+  - first:
+      213: -7115749402656455377
+    second: FlyingEye_8
+  - first:
+      213: -7925005934044306387
+    second: FlyingEye_9
+  - first:
+      213: 8746690092752732992
+    second: FlyingEye_10
+  - first:
+      213: -488166015988259212
+    second: FlyingEye_11
+  - first:
+      213: 5229266474052973637
+    second: FlyingEye_12
+  - first:
+      213: -2702713205066335699
+    second: FlyingEye_13
+  - first:
+      213: 5648156575167879575
+    second: FlyingEye_14
+  - first:
+      213: -4674479669662616529
+    second: FlyingEye_15
+  - first:
+      213: -5848901439430289082
+    second: FlyingEye_16
+  - first:
+      213: 1488196085905990011
+    second: FlyingEye_17
+  - first:
+      213: 5193767163829107002
+    second: FlyingEye_18
+  - first:
+      213: -7338483078028966179
+    second: FlyingEye_19
+  - first:
+      213: -4376154582224355406
+    second: FlyingEye_20
+  - first:
+      213: 789794973987533876
+    second: FlyingEye_21
+  - first:
+      213: -3537051391336503477
+    second: FlyingEye_22
+  - first:
+      213: 7666607066241982640
+    second: FlyingEye_23
+  - first:
+      213: 7736156571916567674
+    second: FlyingEye_24
+  - first:
+      213: -1067294119607255912
+    second: FlyingEye_25
+  - first:
+      213: 2313062582836412196
+    second: FlyingEye_26
+  - first:
+      213: -3002813848469031078
+    second: FlyingEye_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 26
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FlyingEye_10
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 87
+        width: 62
+        height: 41
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5976}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04384f22c4c726970800000000000000
+      internalID: 8746690092752732992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingEye_11
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 87
+        width: 62
+        height: 41
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5976}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4762a99489fa939f0800000000000000
+      internalID: -488166015988259212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingEye_12
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 87
+        width: 62
+        height: 41
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5976}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54479cdf626129840800000000000000
+      internalID: 5229266474052973637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingEye_13
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 87
+        width: 62
+        height: 41
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5976}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2a734ad8a80e7ad0800000000000000
+      internalID: -2702713205066335699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingEye_14
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 87
+        width: 62
+        height: 41
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5976}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7991baada78426e40800000000000000
+      internalID: 5648156575167879575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingEye_15
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 87
+        width: 62
+        height: 41
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5976}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2479f3c189e02fb0800000000000000
+      internalID: -4674479669662616529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingEye_16
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 44
+        width: 62
+        height: 41
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5976}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6499c70312784dea0800000000000000
+      internalID: -5848901439430289082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingEye_17
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 44
+        width: 62
+        height: 41
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5976}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b71ad80947227a410800000000000000
+      internalID: 1488196085905990011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingEye_18
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 44
+        width: 62
+        height: 41
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5976}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a393f1eb7b7f31840800000000000000
+      internalID: 5193767163829107002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingEye_19
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 44
+        width: 62
+        height: 41
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5976}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd64edf7588782a90800000000000000
+      internalID: -7338483078028966179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingEye_20
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 44
+        width: 62
+        height: 41
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5976}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bfb154e796c443c0800000000000000
+      internalID: -4376154582224355406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingEye_21
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 44
+        width: 62
+        height: 41
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5976}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4347ae5285ae5fa00800000000000000
+      internalID: 789794973987533876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingEye_22
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 44
+        width: 62
+        height: 41
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5976}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b47261bef7ed9eec0800000000000000
+      internalID: -3537051391336503477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingEye_23
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 44
+        width: 62
+        height: 41
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5976}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b06adfd182456a60800000000000000
+      internalID: 7666607066241982640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingEye_24
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 62
+        height: 41
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5976}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7404eb0a695c5b60800000000000000
+      internalID: 7736156571916567674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingEye_25
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 1
+        width: 62
+        height: 41
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5976}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89c32f927a53031f0800000000000000
+      internalID: -1067294119607255912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingEye_26
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 1
+        width: 62
+        height: 41
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5976}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42f3639f926a91020800000000000000
+      internalID: 2313062582836412196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingEye_27
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 1
+        width: 62
+        height: 41
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5976}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a573163e6bcd356d0800000000000000
+      internalID: -3002813848469031078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingEye_00
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 130
+        width: 62
+        height: 41
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5976}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a979222323cbf28429c71c270f6cafdd
+      internalID: -1597738566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingEye_01
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 130
+        width: 62
+        height: 41
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5976}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 055f698e30494a64cb2695599f7cb12d
+      internalID: -1502339786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingEye_02
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 130
+        width: 62
+        height: 41
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5976}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: caa8c1fcaf576c64fb8f81993a1f2346
+      internalID: 850940254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingEye_03
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 130
+        width: 62
+        height: 41
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5976}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c5197f8591e3514c89a5cc41697d549
+      internalID: 760340627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingEye_04
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 130
+        width: 62
+        height: 41
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5976}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5b9d001188fdcf4f885312718ee11d8
+      internalID: 1784018181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingEye_05
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 130
+        width: 62
+        height: 41
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5976}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f4e83ca21d9aec4282ca5eaadf53db8
+      internalID: -1931720600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingEye_06
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 130
+        width: 62
+        height: 41
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5976}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4493bd1f4b4213b43b9c290ed84bbf8c
+      internalID: 923678938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingEye_07
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 130
+        width: 62
+        height: 41
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5976}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6b8cbf3e55e0d54c90e62e287c279cb
+      internalID: -1957530731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingEye_08
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 87
+        width: 62
+        height: 41
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5976}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fdfaa999460b4d5478afe942b8f0d60d
+      internalID: 1318572375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingEye_09
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 87
+        width: 62
+        height: 41
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5976}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2fbad6f80111a240ae7e13b42dae771
+      internalID: -1283871984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingEye_28
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 1
+        width: 62
+        height: 41
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5976}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f9c4e9ee97cb244f9d958e943eb893d
+      internalID: 408091576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingEye_29
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 1
+        width: 62
+        height: 41
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5976}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9f92beb5b88d7f4981ced8fd17a61da
+      internalID: -490027444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingEye_30
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 1
+        width: 62
+        height: 41
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5976}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7215b0e7ba6d5db428ecbe90233b9ec5
+      internalID: 1276893656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingEye_31
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 1
+        width: 62
+        height: 41
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5976}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50197a62c68e2aa4fb266d195383ac83
+      internalID: 1645905739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4679cef129eb9104c9f97cc8f09474c0
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FlyingEye_00: -1597738566
+      FlyingEye_01: -1502339786
+      FlyingEye_02: 850940254
+      FlyingEye_03: 760340627
+      FlyingEye_04: 1784018181
+      FlyingEye_05: -1931720600
+      FlyingEye_06: 923678938
+      FlyingEye_07: -1957530731
+      FlyingEye_08: 1318572375
+      FlyingEye_09: -1283871984
+      FlyingEye_10: 8746690092752732992
+      FlyingEye_11: -488166015988259212
+      FlyingEye_12: 5229266474052973637
+      FlyingEye_13: -2702713205066335699
+      FlyingEye_14: 5648156575167879575
+      FlyingEye_15: -4674479669662616529
+      FlyingEye_16: -5848901439430289082
+      FlyingEye_17: 1488196085905990011
+      FlyingEye_18: 5193767163829107002
+      FlyingEye_19: -7338483078028966179
+      FlyingEye_20: -4376154582224355406
+      FlyingEye_21: 789794973987533876
+      FlyingEye_22: -3537051391336503477
+      FlyingEye_23: 7666607066241982640
+      FlyingEye_24: 7736156571916567674
+      FlyingEye_25: -1067294119607255912
+      FlyingEye_26: 2313062582836412196
+      FlyingEye_27: -3002813848469031078
+      FlyingEye_28: 408091576
+      FlyingEye_29: -490027444
+      FlyingEye_30: 1276893656
+      FlyingEye_31: 1645905739
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

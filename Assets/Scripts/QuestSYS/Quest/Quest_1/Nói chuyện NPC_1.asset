@@ -13,7 +13,8 @@ MonoBehaviour:
   m_Name: "N\xF3i chuy\u1EC7n NPC_1"
   m_EditorClassIdentifier: Assembly-CSharp::TalkObjective
   description: "N\xF3i chuy\u1EC7n v\u1EDBi Anhb"
-  isCompleted: 1
+  displayText: "G\u1EB7p Anhb b\xEAn b\u1EDD \u0111\u1EA3o"
+  isCompleted: 0
   npcID: npc1
   dialogueToPlay:
   - {fileID: 11400000, guid: 0e9ce92365883ef4dae00f46b252f74d, type: 2}

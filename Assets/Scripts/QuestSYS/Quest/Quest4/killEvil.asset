@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: killEvil
   m_EditorClassIdentifier: Assembly-CSharp::KillObjective
   description: Kill Evil
+  displayText: "H\u1EA1 Ph\xE1p S\u01B0 L\u1EEDa"
   isCompleted: 0
   targetEnemyInstanceID: monster_quest4_1
   requiredAmount: 1

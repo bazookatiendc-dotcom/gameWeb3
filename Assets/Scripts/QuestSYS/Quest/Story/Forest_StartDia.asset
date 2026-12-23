@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 882732a6e728f554e9774f962e7efa63, type: 3}
+  m_Name: Forest_StartDia
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
+  lines:
+  - speaker: {fileID: 11400000, guid: 9e5264adc7d5f6747b3403615c9a853c, type: 2}
+    text: "\u0110\u1EE9ng l\u1EA1i! \xC0, ng\u01B0\u1EDDi c\u1EE7a Guild. \u0110i
+      r\u1EEBng nh\u1EDB b\u1ECBt tai v\xE0o."
+  - speaker: {fileID: 11400000, guid: b98ef66264c37f74a9afd116c4a03bb2, type: 2}
+    text: "T\xF4i v\u1EEBa nghe ti\u1EBFng ch\u1ECB t\xF4i. Trong kia. Ch\u1ECB \u1EA5y
+      g\u1ECDi t\xEAn t\xF4i!"
+  - speaker: {fileID: 11400000, guid: 9e5264adc7d5f6747b3403615c9a853c, type: 2}
+    text: "Kh\xF4ng ph\u1EA3i ch\u1ECB c\xF4 \u0111\xE2u. B\xE0o t\u1EED n\u1EA5m
+      \u0111\u1EA5y. Bao nhi\xEAu ng\u01B0\u1EDDi \u0111\xE3 \u0111i theo gi\u1ECDng
+      n\xF3i \u0111\xF3 r\u1ED3i."
+  - speaker: {fileID: 11400000, guid: b98ef66264c37f74a9afd116c4a03bb2, type: 2}
+    text: "...N\xE0y, ph\u1EE5 b\u1EBFp. D\u1ECDn ch\xFAng \u0111i gi\xF9m t\xF4i.
+      L\xE0m \u01A1n."

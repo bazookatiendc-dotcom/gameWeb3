@@ -1,4 +1,4 @@
-﻿using System.Collections;
+using System.Collections;
 using UnityEngine;
 
 /// <summary>
@@ -33,11 +33,10 @@ public class QuestEnemy : BaseEnemy
     // ── Khi chết: thông báo quest ────────────────────────────
     protected override void OnDeath()
     {
-        Debug.Log($"☠️ QuestEnemy chết: {enemyID}");
         QuestManager.Instance?.NotifyEnemyKilled(enemyID);
     }
     public void SlashSFX()
     {
-        AudioManager.Instance.PlaySFX(2);
+        AudioManager.Instance?.PlaySFX(Sfx.EnemyAttack);
     }
 }

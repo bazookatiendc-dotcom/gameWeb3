@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ea15ee5b7073d442b1bdc6e758a2388, type: 3}
+  m_Name: CombatFx
+  m_EditorClassIdentifier: Assembly-CSharp::CombatFx
+  glow: {fileID: 2100000, guid: de4ba3ea815521045b90b876398b9230, type: 2}
+  slash: {fileID: 11400000, guid: fb6f4279472cfd844ab11b18748f9af4, type: 2}
+  impact: {fileID: 11400000, guid: fd78894c351e1af4c8c9d0f7ad6538d6, type: 2}
+  shockwave: {fileID: 11400000, guid: 9d23f341ce023004f89ef650882f80be, type: 2}
+  thunder: {fileID: 11400000, guid: 29d02843fa2cda345842b69272c48f7f, type: 2}
+  firePillar: {fileID: 11400000, guid: db7d1f019939b9e4badf29d08c77a9d8, type: 2}
+  crack: {fileID: 11400000, guid: 6cd1b368dd4f4d948a3284ed1ff1fd1c, type: 2}
+  puff: {fileID: 11400000, guid: f928d20bbcd96854999c584834cade0a, type: 2}
+  orb: {fileID: 11400000, guid: 20197f97f8ad83544b1e21caa4f110c1, type: 2}
+  telegraph: {fileID: 11400000, guid: 1e371bf5c2653c943aef522cc6644cc9, type: 2}
+  lane: {fileID: 11400000, guid: c70ba36841196c5498dd02f371fd977d, type: 2}

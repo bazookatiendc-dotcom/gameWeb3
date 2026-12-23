@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7b8e74b4d34b94b4a9b9f0ed5695e416, type: 3}
+  m_Name: Forest_Quest
+  m_EditorClassIdentifier: Assembly-CSharp::QuestSO
+  questID: Story_Forest
+  title: "R\u1EEBng Th\xEC Th\u1EA7m"
+  description: "B\xE0o t\u1EED n\u1EA5m l\xE0m ng\u01B0\u1EDDi \u0111i r\u1EEBng
+    nghe th\u1EA5y gi\u1ECDng c\u1EE7a ng\u01B0\u1EDDi th\xE2n. Linh nghe ti\u1EBFng
+    ch\u1ECB g\u1ECDi, v\xE0 l\u1EA7n \u0111\u1EA7u ti\xEAn c\xF4 nh\u1EDD b\u1EA1n
+    gi\xFAp."
+  objectives:
+  - {fileID: 11400000, guid: d8e06fafb8a1dcf499a97448fab7af76, type: 2}
+  - {fileID: 11400000, guid: fed6409372446294d8d699aafac81ab8, type: 2}
+  - {fileID: 11400000, guid: e2b2bddb882663d4da0b54edc0f6673f, type: 2}
+  - {fileID: 11400000, guid: f0c91dd0868def74295f56f5e4dc68de, type: 2}
+  reward:
+    gold: 700
+    exp: 180
+    items:
+    - id: iron_helm
+      count: 1
+    - id: potion_mana
+      count: 3
+    - id: mat_crystal
+      count: 4
+    - id: charm_guard
+      count: 1
+  prerequisiteQuest: {fileID: 11400000, guid: ed8b52461b5e0fe47b9598f4622d7aa9, type: 2}
+  isRepeatable: 0
+  dialogueAfterCompleted: {fileID: 11400000, guid: 40668d5a1415322448612dd599baf52a, type: 2}

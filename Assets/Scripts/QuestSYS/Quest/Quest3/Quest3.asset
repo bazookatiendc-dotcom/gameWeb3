@@ -13,15 +13,29 @@ MonoBehaviour:
   m_Name: Quest3
   m_EditorClassIdentifier: Assembly-CSharp::QuestSO
   questID: Quest3
-  title: "\u0110\xE1nh b\u1EA1i Minator"
-  description: "\u0110\xE1nh b\u1EA1i Minator"
+  title: "K\u1EF5 S\u0129 M\u1EB7t Tr\u1EDDi"
+  description: "Hi\u1EC7p s\u0129 th\u1EE9 hai canh con \u0111\u01B0\u1EDDng t\u1EDBi
+    \u0111\u1EA5u tr\u01B0\u1EDDng Minotaur, n\u01A1i gi\u1EEF c\u1EEDa v\xE0o mi\u1EC1n
+    \u0111\xF4ng. Gi\u1EEFa tr\u01B0a \u1EDF hoang m\u1EA1c, kh\xF4ng ai th\u1EAFng
+    \u0111\u01B0\u1EE3c anh ta."
   objectives:
   - {fileID: 11400000, guid: d62abcac069fc9f4ea18bb3c06272cea, type: 2}
+  - {fileID: 11400000, guid: a925a70c1f274934083a383f9e559270, type: 2}
+  - {fileID: 11400000, guid: 1e7ffe111a66af7499f9f847cb766e7d, type: 2}
   - {fileID: 11400000, guid: b9675cadbd5b5f943b86de5136985bb7, type: 2}
   - {fileID: 11400000, guid: 193de8565edfc5848a6b366df877d9e9, type: 2}
   reward:
-    gold: 100
-    exp: 200
-  prerequisiteQuest: {fileID: 11400000, guid: 8365286a2a09af646a4bea94656697a5, type: 2}
+    gold: 450
+    exp: 120
+    items:
+    - id: knight_sword
+      count: 1
+    - id: potion_hp_big
+      count: 2
+    - id: mat_crystal
+      count: 2
+    - id: stone_luck
+      count: 2
+  prerequisiteQuest: {fileID: 11400000, guid: 4134791cf89196344b2c008cb33ccdab, type: 2}
   isRepeatable: 0
   dialogueAfterCompleted: {fileID: 11400000, guid: 8eef136c798106949acea4bb08860058, type: 2}

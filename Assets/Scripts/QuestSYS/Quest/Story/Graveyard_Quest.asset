@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7b8e74b4d34b94b4a9b9f0ed5695e416, type: 3}
+  m_Name: Graveyard_Quest
+  m_EditorClassIdentifier: Assembly-CSharp::QuestSO
+  questID: Story_Graveyard
+  title: "Nh\u1EEFng ng\u01B0\u1EDDi kh\xF4ng ai g\u1ECDi t\xEAn"
+  description: "L\xEDnh g\xE1c c\u1EE7a Ph\xE1p S\u01B0 l\xE0 c\xE1c hi\u1EC7p s\u0129
+    \u0111\xE3 ch\u1EBFt m\xE0 t\xEAn h\u1ECD \u0111\xE3 b\u1ECB \u0111\u1ED1t. Dien
+    gi\u1EEF cu\u1ED1n s\u1ED5 ghi l\u1EA1i t\u1EEBng c\xE1i t\xEAn. H\xE3y cho h\u1ECD
+    \u0111\u01B0\u1EE3c y\xEAn ngh\u1EC9."
+  objectives:
+  - {fileID: 11400000, guid: a959116d752a4b641b7a415b8c6a3473, type: 2}
+  - {fileID: 11400000, guid: 9c8d0739b99821544b50a05a87abba98, type: 2}
+  - {fileID: 11400000, guid: 2f2bb60f30fe1a54580608ff35243af4, type: 2}
+  reward:
+    gold: 1500
+    exp: 350
+    items:
+    - id: sapphire_armor
+      count: 1
+    - id: potion_hp_big
+      count: 4
+    - id: mat_bone
+      count: 4
+    - id: stone_luck
+      count: 2
+    - id: charm_guard
+      count: 2
+  prerequisiteQuest: {fileID: 11400000, guid: 4579407482c43e3428e24d7fa5feceac, type: 2}
+  isRepeatable: 0
+  dialogueAfterCompleted: {fileID: 11400000, guid: 942ec39a45d2f944194ad954e0aa345f, type: 2}

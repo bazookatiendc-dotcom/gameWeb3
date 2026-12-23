@@ -1,0 +1,1676 @@
+fileFormatVersion: 2
+guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8376677969069010212
+    second: Hero_red_0
+  - first:
+      213: -8980159010120553317
+    second: Hero_red_1
+  - first:
+      213: -8305913820491653258
+    second: Hero_red_2
+  - first:
+      213: 6211641333207631095
+    second: Hero_red_3
+  - first:
+      213: 1665354528048583591
+    second: Hero_red_4
+  - first:
+      213: 2066844216194012456
+    second: Hero_red_5
+  - first:
+      213: -6759691755320834107
+    second: Hero_red_6
+  - first:
+      213: -8383437331162566290
+    second: Hero_red_7
+  - first:
+      213: 2007299857909412137
+    second: Hero_red_8
+  - first:
+      213: -4054427165399567364
+    second: Hero_red_9
+  - first:
+      213: 7510027743094058658
+    second: Hero_red_10
+  - first:
+      213: -5049496960051042213
+    second: Hero_red_11
+  - first:
+      213: -2551098314080840859
+    second: Hero_red_12
+  - first:
+      213: -6242164376606552362
+    second: Hero_red_13
+  - first:
+      213: -8369292476395106991
+    second: Hero_red_14
+  - first:
+      213: 1924225290559997061
+    second: Hero_red_15
+  - first:
+      213: 3217807003629156241
+    second: Hero_red_16
+  - first:
+      213: 2322436442770731874
+    second: Hero_red_17
+  - first:
+      213: 4025950838232403271
+    second: Hero_red_18
+  - first:
+      213: 381368400643499555
+    second: Hero_red_19
+  - first:
+      213: -1717638455237881810
+    second: Hero_red_20
+  - first:
+      213: 8416188848154742691
+    second: Hero_red_21
+  - first:
+      213: -2838670598628749093
+    second: Hero_red_22
+  - first:
+      213: -736085951737203066
+    second: Hero_red_23
+  - first:
+      213: 874730000360117759
+    second: Hero_red_24
+  - first:
+      213: 917759979441637335
+    second: Hero_red_25
+  - first:
+      213: -1252355834960764210
+    second: Hero_red_26
+  - first:
+      213: -1100770951140091456
+    second: Hero_red_27
+  - first:
+      213: 263708802948221888
+    second: Hero_red_28
+  - first:
+      213: 917589617110516534
+    second: Hero_red_29
+  - first:
+      213: 357447177685919837
+    second: Hero_red_30
+  - first:
+      213: -6315855612008810014
+    second: Hero_red_31
+  - first:
+      213: 6798330278508136398
+    second: Hero_red_32
+  - first:
+      213: -8086673980299973100
+    second: Hero_red_33
+  - first:
+      213: -7874292044655507329
+    second: Hero_red_34
+  - first:
+      213: 5208131444195354427
+    second: Hero_red_35
+  - first:
+      213: -6987794219301479810
+    second: Hero_red_36
+  - first:
+      213: -20203981865763721
+    second: Hero_red_37
+  - first:
+      213: -1467618699315559060
+    second: Hero_red_38
+  - first:
+      213: -8362348726013967261
+    second: Hero_red_39
+  - first:
+      213: 7867429675002638017
+    second: Hero_red_40
+  - first:
+      213: 1528111450303863106
+    second: Hero_red_41
+  - first:
+      213: -184321882672866626
+    second: Hero_red_42
+  - first:
+      213: 5282580344714913394
+    second: Hero_red_43
+  - first:
+      213: -5542791883880368963
+    second: Hero_red_44
+  - first:
+      213: -1323909596465522971
+    second: Hero_red_45
+  - first:
+      213: -4264642519569569506
+    second: Hero_red_46
+  - first:
+      213: 6991682273327262166
+    second: Hero_red_47
+  - first:
+      213: -7722428766660582579
+    second: Hero_red_48
+  - first:
+      213: 5874374501656079563
+    second: Hero_red_49
+  - first:
+      213: 8385772769283865049
+    second: Hero_red_50
+  - first:
+      213: -3504657124631731127
+    second: Hero_red_51
+  - first:
+      213: -206348822805768985
+    second: Hero_red_52
+  - first:
+      213: 2599390245111221111
+    second: Hero_red_53
+  - first:
+      213: -3751654382509973649
+    second: Hero_red_54
+  - first:
+      213: 4766200910837961934
+    second: Hero_red_55
+  - first:
+      213: -4222484448941669806
+    second: Hero_red_56
+  - first:
+      213: -8226055836841231428
+    second: Hero_red_57
+  - first:
+      213: -6032070483081502297
+    second: Hero_red_58
+  - first:
+      213: 5160104367474591620
+    second: Hero_red_59
+  - first:
+      213: 8377741174618239887
+    second: Hero_red_60
+  - first:
+      213: 8709678889320258066
+    second: Hero_red_61
+  - first:
+      213: -8850025365907527671
+    second: Hero_red_62
+  - first:
+      213: -1197397137020897481
+    second: Hero_red_63
+  - first:
+      213: 5314957845965709360
+    second: Hero_red_64
+  - first:
+      213: -2650016938948527494
+    second: Hero_red_65
+  - first:
+      213: 1715797438320445710
+    second: Hero_red_66
+  - first:
+      213: -7542033437583849140
+    second: Hero_red_67
+  - first:
+      213: 8865876320360970546
+    second: Hero_red_68
+  - first:
+      213: -3745242546951804976
+    second: Hero_red_69
+  - first:
+      213: -1143709015485344728
+    second: Hero_red_70
+  - first:
+      213: -3323365043312231741
+    second: Hero_red_71
+  - first:
+      213: 7788185712178674983
+    second: Hero_red_72
+  - first:
+      213: 7764177085672164305
+    second: Hero_red_73
+  - first:
+      213: 1587407225412374852
+    second: Hero_red_74
+  - first:
+      213: -179561843182599824
+    second: Hero_red_75
+  - first:
+      213: 5685361783025634345
+    second: Hero_red_76
+  - first:
+      213: 3681879909610774608
+    second: Hero_red_77
+  - first:
+      213: 6804859867059510877
+    second: Hero_red_78
+  - first:
+      213: 8839389008974712792
+    second: Hero_red_79
+  - first:
+      213: -1040206642230924130
+    second: Hero_red_80
+  - first:
+      213: 1311781709219957237
+    second: Hero_red_81
+  - first:
+      213: -8117949358057543395
+    second: Hero_red_82
+  - first:
+      213: 7973741475948071356
+    second: Hero_red_83
+  - first:
+      213: 2764482119805366425
+    second: Hero_red_84
+  - first:
+      213: 464391948637257475
+    second: Hero_red_85
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Hero_red_00
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 104
+        width: 39
+        height: 45
+      alignment: 9
+      pivot: {x: 0.34615386, y: 0.47555557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be86ebc9d73a3ec4abb124d27131e689
+      internalID: -817289721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_01
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 104
+        width: 37
+        height: 45
+      alignment: 9
+      pivot: {x: 0.3108108, y: 0.47555557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 021f3f36352df4142bc8b308696abf8a
+      internalID: 1237885495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_02
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 104
+        width: 34
+        height: 45
+      alignment: 9
+      pivot: {x: 0.25, y: 0.47555557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e674da8d51857d47bb9186865c2e6c9
+      internalID: 1305549824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_03
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 106
+        width: 33
+        height: 43
+      alignment: 9
+      pivot: {x: 0.22727273, y: 0.4976744}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ec4190520facf54e886a22bcf459914
+      internalID: -2060497793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_04
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 106
+        width: 34
+        height: 43
+      alignment: 9
+      pivot: {x: 0.22058824, y: 0.4976744}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2181164f1d7f584a98251875d22069e
+      internalID: -1553774666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_05
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 54
+        width: 37
+        height: 43
+      alignment: 9
+      pivot: {x: 0.2837838, y: 0.4976744}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af636efd87fdd6442a6b7214cac0d24b
+      internalID: -64365364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_06
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 105
+        width: 39
+        height: 44
+      alignment: 9
+      pivot: {x: 0.32051283, y: 0.48636365}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46447ef603aae2c4f920cee6669d3160
+      internalID: -490987735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_07
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 105
+        width: 39
+        height: 44
+      alignment: 9
+      pivot: {x: 0.32051283, y: 0.48636365}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a5df47e867f1bf4ba79cdeb46fcb436
+      internalID: 1767166569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_08
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 104
+        width: 40
+        height: 45
+      alignment: 9
+      pivot: {x: 0.3375, y: 0.47555557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d259b3bf7c1b1144daf06e4bb6f83af5
+      internalID: -1549929548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_09
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 104
+        width: 39
+        height: 45
+      alignment: 9
+      pivot: {x: 0.34615386, y: 0.47555557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15352ccf271f1f0458b5a3cc77eeb20e
+      internalID: 2133929113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_10
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 56
+        width: 52
+        height: 41
+      alignment: 9
+      pivot: {x: 0.52884614, y: 0.5219512}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f26bdb1e789af954ba3dc27778bb6577
+      internalID: 7510027743094058658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_11
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 15
+        width: 53
+        height: 37
+      alignment: 9
+      pivot: {x: 0.5377358, y: 0.55135137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de2b02420526bde42b414ac23052d341
+      internalID: -5049496960051042213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_12
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 15
+        width: 51
+        height: 37
+      alignment: 9
+      pivot: {x: 0.5392157, y: 0.5783784}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2752bb6186b0e3419287831d5980c11
+      internalID: -2551098314080840859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_13
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 12
+        width: 53
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5566038, y: 0.535}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ae3f8e8a34518a49ad165bfbf52b040
+      internalID: -6242164376606552362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_14
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 56
+        width: 57
+        height: 41
+      alignment: 9
+      pivot: {x: 0.51754385, y: 0.5219512}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 736c8d1feb327cb429808c4ff1be3a19
+      internalID: -8369292476395106991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_15
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 12
+        width: 58
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5086207, y: 0.535}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 512bb1d7aeaffb34fab77a8a5904f159
+      internalID: 1924225290559997061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_16
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 16
+        width: 55
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4152a3057b895444bbff3e848f87ebd
+      internalID: 3217807003629156241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_17
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 13
+        width: 54
+        height: 39
+      alignment: 9
+      pivot: {x: 0.5092593, y: 0.548718}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f5ad42397bfa8f43a8ff0bd3eb82212
+      internalID: 2322436442770731874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_18
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 104
+        width: 33
+        height: 45
+      alignment: 9
+      pivot: {x: 0.43939394, y: 0.47555557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed27486c2918219428ae4956587375c2
+      internalID: 4025950838232403271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_19
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 54
+        width: 69
+        height: 43
+      alignment: 9
+      pivot: {x: 0.8768116, y: 0.4976744}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f353df6289bf79840b235f4472bbb32a
+      internalID: 381368400643499555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_20
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 54
+        width: 64
+        height: 43
+      alignment: 9
+      pivot: {x: 0.9296875, y: 0.4976744}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0beea9f4eba082f4299c61f01c6ca2f5
+      internalID: -1717638455237881810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_21
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 54
+        width: 60
+        height: 43
+      alignment: 9
+      pivot: {x: 0.90833336, y: 0.4976744}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b8e47021570e3b4fa42a32d6d260540
+      internalID: 8416188848154742691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_22
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 161
+        width: 72
+        height: 52
+      alignment: 9
+      pivot: {x: 0.25694445, y: 0.41153845}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f231cbf246d90d4f909754ab693e2d0
+      internalID: -2838670598628749093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_23
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 102
+        width: 69
+        height: 47
+      alignment: 9
+      pivot: {x: 0.557971, y: 0.45531914}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f34d9893e86e2c40a93cb77ad762869
+      internalID: -736085951737203066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_24
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 154
+        width: 66
+        height: 59
+      alignment: 9
+      pivot: {x: 0.18939394, y: 0.36271188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71fd34937e1f7384cbaefb71c95844bb
+      internalID: 874730000360117759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_25
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 102
+        width: 43
+        height: 47
+      alignment: 9
+      pivot: {x: 0.5232558, y: 0.45531914}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7c512ec5a102b14691544de1a606803
+      internalID: 917759979441637335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_26
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 158
+        width: 41
+        height: 55
+      alignment: 9
+      pivot: {x: 0.47560975, y: 0.3890909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71bdcec50992a744cb802603e670eadc
+      internalID: -1252355834960764210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_27
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 151
+        width: 114
+        height: 62
+      alignment: 9
+      pivot: {x: 0.50438595, y: 0.36129034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7d393399356aa54abb24105d1c34b94
+      internalID: -1100770951140091456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_28
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 152
+        width: 58
+        height: 61
+      alignment: 9
+      pivot: {x: 0.92241377, y: 0.35081968}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1947980114b53a4899722cf68199eb0
+      internalID: 263708802948221888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_29
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 245
+        width: 119
+        height: 70
+      alignment: 9
+      pivot: {x: 0.5588235, y: 0.30571428}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c69913ed89afbfb4f92cc65228f73672
+      internalID: 917589617110516534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_30
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 152
+        width: 63
+        height: 61
+      alignment: 9
+      pivot: {x: 0.8174603, y: 0.35081968}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7e6252386af50245aba701765b23ab8
+      internalID: 357447177685919837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_31
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 238
+        width: 119
+        height: 77
+      alignment: 9
+      pivot: {x: 0.6344538, y: 0.27792206}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9a64c029ce56714a8837ba7ec0f377c
+      internalID: -6315855612008810014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_32
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 152
+        width: 56
+        height: 61
+      alignment: 9
+      pivot: {x: 0.91964287, y: 0.35081968}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b122dbbeebc4c3346936e69278a1b6bc
+      internalID: 6798330278508136398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_33
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 241
+        width: 38
+        height: 74
+      alignment: 9
+      pivot: {x: 0.8815789, y: 0.2891892}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df4e50a466d37924bbb882148e6c0c44
+      internalID: -8086673980299973100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_34
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 240
+        width: 35
+        height: 75
+      alignment: 9
+      pivot: {x: 0.87142855, y: 0.28533334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ca5abe70f956164eaa79f66f7fce472
+      internalID: -7874292044655507329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_35
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 158
+        width: 57
+        height: 55
+      alignment: 9
+      pivot: {x: 0.92105263, y: 0.3890909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a4fc29a4d6b1574983da3ef5afd83c1
+      internalID: 5208131444195354427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_36
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 217
+        width: 129
+        height: 98
+      alignment: 9
+      pivot: {x: 0.44573644, y: 0.21836735}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2c59b361b758a8459e5d18943b47274
+      internalID: -6987794219301479810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_37
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 99
+        width: 80
+        height: 50
+      alignment: 9
+      pivot: {x: 0.29375, y: 0.428}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c023c79234f0cfc44bdbd6488157db3f
+      internalID: -20203981865763721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_38
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 215
+        width: 127
+        height: 100
+      alignment: 9
+      pivot: {x: 0.39763778, y: 0.214}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85c7843127d8d584f81fb1e2e51dbe8b
+      internalID: -1467618699315559060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_39
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 17
+        width: 67
+        height: 35
+      alignment: 9
+      pivot: {x: 0.15671642, y: 0.61142856}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d138f502790c12b4cb374828611da4d3
+      internalID: -8362348726013967261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_40
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 56
+        width: 33
+        height: 41
+      alignment: 9
+      pivot: {x: 0.4090909, y: 0.5219512}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 663da7201f58394428956e540c44d97b
+      internalID: 7867429675002638017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_41
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 56
+        width: 36
+        height: 41
+      alignment: 9
+      pivot: {x: 0.43055555, y: 0.5219512}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10eeea94033e69e459ca56ce122616fe
+      internalID: 1528111450303863106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_42
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 11
+        width: 43
+        height: 41
+      alignment: 9
+      pivot: {x: 0.45348838, y: 0.5219512}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41132c73866577f45ba232850f2524b8
+      internalID: -184321882672866626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_43
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 11
+        width: 43
+        height: 41
+      alignment: 9
+      pivot: {x: 0.45348838, y: 0.5219512}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 821feb8ad9d1f424ab6dd09ba6db1134
+      internalID: 5282580344714913394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_44
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 54
+        width: 39
+        height: 43
+      alignment: 9
+      pivot: {x: 0.3974359, y: 0.4976744}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ef263f8c73bf9e4ba7dde52ad9c5f4b
+      internalID: -5542791883880368963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_45
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 54
+        width: 38
+        height: 43
+      alignment: 9
+      pivot: {x: 0.38157895, y: 0.4976744}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 789a96fb7f8a7784ebb110e10e02fdab
+      internalID: -1323909596465522971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_46
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 55
+        width: 34
+        height: 42
+      alignment: 9
+      pivot: {x: 0.3382353, y: 0.5095238}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83c7ce47e392cc6499a777c4ba5c9f5a
+      internalID: -4264642519569569506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_47
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 27
+        width: 41
+        height: 25
+      alignment: 9
+      pivot: {x: 0.25609756, y: 0.856}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a8de107a1441b04f972acfc75daeac2
+      internalID: 6991682273327262166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_48
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 29
+        width: 57
+        height: 23
+      alignment: 9
+      pivot: {x: 0.18421052, y: 0.93043476}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 678da0ed5a260544a9ce42f206a06d8f
+      internalID: -7722428766660582579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_49
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 2
+        width: 56
+        height: 7
+      alignment: 9
+      pivot: {x: 0.1875, y: 3.057143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc9a5be9c50a7ce4897e918db40d03f0
+      internalID: 5874374501656079563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_50
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 105
+        width: 40
+        height: 44
+      alignment: 9
+      pivot: {x: 0.3875, y: 0.55454546}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55c108dfcea82f44ca12f4d2c11071e7
+      internalID: 8385772769283865049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_51
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 54
+        width: 36
+        height: 43
+      alignment: 9
+      pivot: {x: 0.31944445, y: 0.54418606}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f58143937cd0a34690018b255a3eb02
+      internalID: -3504657124631731127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_52
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 54
+        width: 38
+        height: 43
+      alignment: 9
+      pivot: {x: 0.35526314, y: 0.54418606}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e4bbd72096ecb544bbc2b90b5573283
+      internalID: -206348822805768985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_53
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 249
+        width: 45
+        height: 66
+      alignment: 9
+      pivot: {x: 0.45555556, y: 0.3242424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 527bcbd0e7fb30e47995c3934deb0725
+      internalID: 2599390245111221111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_54
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 151
+        width: 45
+        height: 62
+      alignment: 9
+      pivot: {x: 0.45555556, y: 0.3451613}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 797c032a316384f4098934fcf9ffa975
+      internalID: -3751654382509973649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_red_55
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 151
+        width: 47
+        height: 62
+      alignment: 9
+      pivot: {x: 0.4787234, y: 0.3451613}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c58a08863b240414991e975211fff8fd
+      internalID: 4766200910837961934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 8e7da783df2ee9a40a08d5c2b82c2ba4
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Hero_red_00: -817289721
+      Hero_red_01: 1237885495
+      Hero_red_02: 1305549824
+      Hero_red_03: -2060497793
+      Hero_red_04: -1553774666
+      Hero_red_05: -64365364
+      Hero_red_06: -490987735
+      Hero_red_07: 1767166569
+      Hero_red_08: -1549929548
+      Hero_red_09: 2133929113
+      Hero_red_10: 7510027743094058658
+      Hero_red_11: -5049496960051042213
+      Hero_red_12: -2551098314080840859
+      Hero_red_13: -6242164376606552362
+      Hero_red_14: -8369292476395106991
+      Hero_red_15: 1924225290559997061
+      Hero_red_16: 3217807003629156241
+      Hero_red_17: 2322436442770731874
+      Hero_red_18: 4025950838232403271
+      Hero_red_19: 381368400643499555
+      Hero_red_20: -1717638455237881810
+      Hero_red_21: 8416188848154742691
+      Hero_red_22: -2838670598628749093
+      Hero_red_23: -736085951737203066
+      Hero_red_24: 874730000360117759
+      Hero_red_25: 917759979441637335
+      Hero_red_26: -1252355834960764210
+      Hero_red_27: -1100770951140091456
+      Hero_red_28: 263708802948221888
+      Hero_red_29: 917589617110516534
+      Hero_red_30: 357447177685919837
+      Hero_red_31: -6315855612008810014
+      Hero_red_32: 6798330278508136398
+      Hero_red_33: -8086673980299973100
+      Hero_red_34: -7874292044655507329
+      Hero_red_35: 5208131444195354427
+      Hero_red_36: -6987794219301479810
+      Hero_red_37: -20203981865763721
+      Hero_red_38: -1467618699315559060
+      Hero_red_39: -8362348726013967261
+      Hero_red_40: 7867429675002638017
+      Hero_red_41: 1528111450303863106
+      Hero_red_42: -184321882672866626
+      Hero_red_43: 5282580344714913394
+      Hero_red_44: -5542791883880368963
+      Hero_red_45: -1323909596465522971
+      Hero_red_46: -4264642519569569506
+      Hero_red_47: 6991682273327262166
+      Hero_red_48: -7722428766660582579
+      Hero_red_49: 5874374501656079563
+      Hero_red_50: 8385772769283865049
+      Hero_red_51: -3504657124631731127
+      Hero_red_52: -206348822805768985
+      Hero_red_53: 2599390245111221111
+      Hero_red_54: -3751654382509973649
+      Hero_red_55: 4766200910837961934
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

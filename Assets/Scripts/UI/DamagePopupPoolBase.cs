@@ -1,6 +1,5 @@
-﻿using UnityEngine;
 using System.Collections.Generic;
-using System.Collections;
+using UnityEngine;
 
 public class DamagePopupPool : MonoBehaviour
 {
@@ -9,68 +8,34 @@ public class DamagePopupPool : MonoBehaviour
     [Header("Prefab Damage Popup")]
     public GameObject damagePopupPrefab;
 
-    private Queue<GameObject> poolQueue = new Queue<GameObject>();
+    private readonly Stack<DamagePopup> pool = new Stack<DamagePopup>();
 
     private void Awake()
     {
-        if (Instance == null)
-        {
-            Instance = this;
-        }
-        else
-        {
-            Destroy(gameObject);
-        }
+        if (Instance == null) Instance = this;
+        else Destroy(gameObject);
     }
 
     private void Start()
     {
         // Tạo sẵn một ít để tránh lag lúc đầu
-        for (int i = 0; i < 8; i++)
-        {
-            CreateNewPopup();
-        }
+        for (int i = 0; i < 8; i++) Return(Create());
     }
 
-    // Tạo mới một DamagePopup khi pool hết
-    private GameObject CreateNewPopup()
+    private DamagePopup Create() => Instantiate(damagePopupPrefab, transform).GetComponent<DamagePopup>();
+
+    private void Return(DamagePopup popup)
     {
-        GameObject obj = Instantiate(damagePopupPrefab, transform);
-        obj.SetActive(false);
-        poolQueue.Enqueue(obj);
-        return obj;
+        popup.gameObject.SetActive(false);
+        pool.Push(popup);
     }
 
-    public void ShowDamage(int damageAmount, Vector3 position)
+    public void ShowDamage(int damageAmount, Vector3 position, Color color) => ShowText(damageAmount.ToString(), position, color);
+
+    public void ShowText(string text, Vector3 position, Color color, float size = 1f)
     {
-        // Nếu pool hết thì tự động tạo thêm
-        if (poolQueue.Count == 0)
-        {
-            CreateNewPopup();
-        }
-
-        GameObject popup = poolQueue.Dequeue();
-        popup.SetActive(true);
-        popup.transform.position = position;
-
-        DamagePopup damageScript = popup.GetComponent<DamagePopup>();
-        if (damageScript != null)
-        {
-            damageScript.Setup(damageAmount, position);
-        }
-
-        // Trả lại pool sau khi animation xong
-        StartCoroutine(ReturnToPool(popup));
-    }
-
-    private IEnumerator ReturnToPool(GameObject obj)
-    {
-        yield return new WaitForSeconds(1.6f);
-
-        if (obj != null)
-        {
-            obj.SetActive(false);
-            poolQueue.Enqueue(obj);
-        }
+        DamagePopup popup = pool.Count > 0 ? pool.Pop() : Create();
+        popup.gameObject.SetActive(true);
+        popup.Setup(text, position, color, size, () => Return(popup));
     }
 }

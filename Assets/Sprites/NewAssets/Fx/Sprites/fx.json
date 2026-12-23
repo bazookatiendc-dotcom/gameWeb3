@@ -1,0 +1,136 @@
+{
+ "items": [
+  {
+   "name": "Whirlwind",
+   "w": 66,
+   "h": 66,
+   "cols": 15,
+   "rows": 1,
+   "count": 15,
+   "fps": 45.0,
+   "ppu": 66.0,
+   "order": 20,
+   "tint": "FFFFFF"
+  },
+  {
+   "name": "Puff",
+   "w": 114,
+   "h": 105,
+   "cols": 8,
+   "rows": 2,
+   "count": 14,
+   "fps": 30.0,
+   "ppu": 71.25,
+   "order": 20,
+   "tint": "FFFFFF"
+  },
+  {
+   "name": "HitSpark",
+   "w": 128,
+   "h": 128,
+   "cols": 7,
+   "rows": 1,
+   "count": 7,
+   "fps": 30.0,
+   "ppu": 58.18181818181818,
+   "order": 20,
+   "tint": "FFFFFF"
+  },
+  {
+   "name": "HitRing",
+   "w": 38,
+   "h": 42,
+   "cols": 15,
+   "rows": 1,
+   "count": 15,
+   "fps": 37.5,
+   "ppu": 29.23076923076923,
+   "order": 20,
+   "tint": "FFFFFF"
+  },
+  {
+   "name": "Explosion",
+   "w": 128,
+   "h": 129,
+   "cols": 7,
+   "rows": 2,
+   "count": 13,
+   "fps": 18.0,
+   "ppu": 102.4,
+   "order": 20,
+   "tint": "FFFFFF"
+  },
+  {
+   "name": "Magma",
+   "w": 95,
+   "h": 46,
+   "cols": 10,
+   "rows": 2,
+   "count": 13,
+   "fps": 18.0,
+   "ppu": 79.16666666666667,
+   "order": 20,
+   "tint": "FFFFFF"
+  },
+  {
+   "name": "LevelUp",
+   "w": 107,
+   "h": 107,
+   "cols": 9,
+   "rows": 2,
+   "count": 15,
+   "fps": 15.0,
+   "ppu": 41.15384615384615,
+   "order": 20,
+   "tint": "FFFFFF"
+  },
+  {
+   "name": "IceHit",
+   "w": 80,
+   "h": 80,
+   "cols": 7,
+   "rows": 1,
+   "count": 7,
+   "fps": 20.0,
+   "ppu": 44.44444444444444,
+   "order": 20,
+   "tint": "FFFFFF"
+  },
+  {
+   "name": "Fireball",
+   "w": 16,
+   "h": 10,
+   "cols": 6,
+   "rows": 1,
+   "count": 6,
+   "fps": 14.0,
+   "ppu": 14.545454545454545,
+   "order": 20,
+   "tint": "FFFFFF"
+  },
+  {
+   "name": "IceLance",
+   "w": 16,
+   "h": 6,
+   "cols": 4,
+   "rows": 1,
+   "count": 4,
+   "fps": 12.0,
+   "ppu": 13.333333333333334,
+   "order": 20,
+   "tint": "FFFFFF"
+  },
+  {
+   "name": "PoisonShot",
+   "w": 16,
+   "h": 14,
+   "cols": 6,
+   "rows": 1,
+   "count": 6,
+   "fps": 14.0,
+   "ppu": 17.77777777777778,
+   "order": 20,
+   "tint": "FFFFFF"
+  }
+ ]
+}

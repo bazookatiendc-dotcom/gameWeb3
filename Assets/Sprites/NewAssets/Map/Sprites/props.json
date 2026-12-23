@@ -1,0 +1,44 @@
+{
+ "items": [
+  {
+   "name": "Tree",
+   "w": 111,
+   "h": 174,
+   "split": 52,
+   "colliderW": 26,
+   "colliderH": 24
+  },
+  {
+   "name": "GoblinHouse",
+   "w": 113,
+   "h": 145,
+   "split": 60,
+   "colliderW": 92,
+   "colliderH": 50
+  },
+  {
+   "name": "GoblinRuin",
+   "w": 98,
+   "h": 102,
+   "split": 60,
+   "colliderW": 74,
+   "colliderH": 36
+  },
+  {
+   "name": "WoodTower",
+   "w": 130,
+   "h": 155,
+   "split": 62,
+   "colliderW": 96,
+   "colliderH": 44
+  },
+  {
+   "name": "GoldMine",
+   "w": 169,
+   "h": 121,
+   "split": 56,
+   "colliderW": 150,
+   "colliderH": 50
+  }
+ ]
+}

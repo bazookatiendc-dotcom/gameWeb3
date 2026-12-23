@@ -13,15 +13,16 @@ MonoBehaviour:
   m_Name: TalkStartDia
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
   lines:
-  - speaker: {fileID: 11400000, guid: 876c65a99d3eb344c95eb7ac37bf355d, type: 2}
-    text: "Xin ch\xE0o!"
-  - speaker: {fileID: 11400000, guid: 74ff79ffe05808b42b97eed64edc1a63, type: 2}
-    text: "Ch\xE0o!"
-  - speaker: {fileID: 11400000, guid: 876c65a99d3eb344c95eb7ac37bf355d, type: 2}
-    text: "T\xF4i l\xE0 Dien"
-  - speaker: {fileID: 11400000, guid: 74ff79ffe05808b42b97eed64edc1a63, type: 2}
-    text: "T\xF4i l\xE0 Red Knight! C\xF3 chuy\u1EC7n g\xEC v\u1EADy?"
   - speaker: {fileID: 11400000, guid: 1d95eb2cb98893f4aac48af4a001c2e5, type: 2}
-    text: "Gi\xFAp t\xF4i \u0111\xE1nh b\u1EA1i qu\u1EF7 x\u01B0\u01A1ng "
+    text: "Ch\u01B0a ai th\u1EAFng \u0111\u01B0\u1EE3c B\xF3ng \u0110\xEAm, v\xEC
+      ch\u01B0a ai d\xE1m t\u1EDBi g\u1EA7n \u0111\u1EE7 \u0111\u1EC3 nh\xECn v\xE0o
+      m\u1EB7t n\u1EA1."
+  - speaker: {fileID: 11400000, guid: b98ef66264c37f74a9afd116c4a03bb2, type: 2}
+    text: "N\u1EBFu anh thua th\xEC t\xF4i s\u1EBD m\u1EAFng anh c\u1EA3 \u0111\u1EDDi.
+      Nghe ch\u01B0a?"
   - speaker: {fileID: 11400000, guid: 74ff79ffe05808b42b97eed64edc1a63, type: 2}
-    text: OK
+    text: "V\u1EADy t\xF4i ph\u1EA3i th\u1EAFng th\xF4i."
+  - speaker: {fileID: 11400000, guid: 1d95eb2cb98893f4aac48af4a001c2e5, type: 2}
+    text: "Ph\xE1p S\u01B0 c\xE0ng y\u1EBFu c\xE0ng \u0111i\xEAn. Th\u1EA5y v\u1EA1ch
+      \u0111\u1ECF d\u01B0\u1EDBi ch\xE2n th\xEC n\xE9 ngay. \u0110\u1EC3 d\xE0nh
+      n\u1ED9 cho l\xFAc h\u1EAFn cu\u1ED3ng b\u1EA1o."

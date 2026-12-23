@@ -1,0 +1,1676 @@
+fileFormatVersion: 2
+guid: 73f0f48ea2739224c98285ef6a6667a9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9195694128695796345
+    second: Hero_purple_0
+  - first:
+      213: 8261738997986625255
+    second: Hero_purple_1
+  - first:
+      213: 6178499857613972304
+    second: Hero_purple_2
+  - first:
+      213: 5937012789425702275
+    second: Hero_purple_3
+  - first:
+      213: 438305669322079547
+    second: Hero_purple_4
+  - first:
+      213: -5602148521326408031
+    second: Hero_purple_5
+  - first:
+      213: 1828830585799782776
+    second: Hero_purple_6
+  - first:
+      213: 574150734232344947
+    second: Hero_purple_7
+  - first:
+      213: -7220268196449020938
+    second: Hero_purple_8
+  - first:
+      213: 2909443307102732357
+    second: Hero_purple_9
+  - first:
+      213: 2342903176433518072
+    second: Hero_purple_10
+  - first:
+      213: 7097294972472484966
+    second: Hero_purple_11
+  - first:
+      213: 5737316188180133801
+    second: Hero_purple_12
+  - first:
+      213: 8956697873545035647
+    second: Hero_purple_13
+  - first:
+      213: 4898818499233057156
+    second: Hero_purple_14
+  - first:
+      213: 3857773729894254628
+    second: Hero_purple_15
+  - first:
+      213: 2843854931556266763
+    second: Hero_purple_16
+  - first:
+      213: -7453296785905129199
+    second: Hero_purple_17
+  - first:
+      213: -8493866099748522755
+    second: Hero_purple_18
+  - first:
+      213: -1387982796750978337
+    second: Hero_purple_19
+  - first:
+      213: 5601819994144566047
+    second: Hero_purple_20
+  - first:
+      213: -5360572288276393902
+    second: Hero_purple_21
+  - first:
+      213: -8147796621374963965
+    second: Hero_purple_22
+  - first:
+      213: 1493340560050717187
+    second: Hero_purple_23
+  - first:
+      213: 3564937403336990693
+    second: Hero_purple_24
+  - first:
+      213: -5326077258287158523
+    second: Hero_purple_25
+  - first:
+      213: -4993295740896084853
+    second: Hero_purple_26
+  - first:
+      213: -1370742193290576117
+    second: Hero_purple_27
+  - first:
+      213: 6325703864897076729
+    second: Hero_purple_28
+  - first:
+      213: 6107800411760119439
+    second: Hero_purple_29
+  - first:
+      213: 4596510317729872211
+    second: Hero_purple_30
+  - first:
+      213: -2023246792629456733
+    second: Hero_purple_31
+  - first:
+      213: 7384249548154069958
+    second: Hero_purple_32
+  - first:
+      213: 1199189369664604748
+    second: Hero_purple_33
+  - first:
+      213: -1044596479778406301
+    second: Hero_purple_34
+  - first:
+      213: -6812264286834225308
+    second: Hero_purple_35
+  - first:
+      213: 834165290439041446
+    second: Hero_purple_36
+  - first:
+      213: 7338927199988601205
+    second: Hero_purple_37
+  - first:
+      213: 138605313394696064
+    second: Hero_purple_38
+  - first:
+      213: -611798630770601184
+    second: Hero_purple_39
+  - first:
+      213: 842417660645358158
+    second: Hero_purple_40
+  - first:
+      213: 5191246966003094427
+    second: Hero_purple_41
+  - first:
+      213: -1543662547646646012
+    second: Hero_purple_42
+  - first:
+      213: -1662970518004617256
+    second: Hero_purple_43
+  - first:
+      213: -4417712063491563563
+    second: Hero_purple_44
+  - first:
+      213: 8923038748051139501
+    second: Hero_purple_45
+  - first:
+      213: 33259354082952662
+    second: Hero_purple_46
+  - first:
+      213: -6035862325725106061
+    second: Hero_purple_47
+  - first:
+      213: 5055817063015212796
+    second: Hero_purple_48
+  - first:
+      213: 3051542915476425746
+    second: Hero_purple_49
+  - first:
+      213: -8096107430597416459
+    second: Hero_purple_50
+  - first:
+      213: -348040452335092452
+    second: Hero_purple_51
+  - first:
+      213: 5642194774132420903
+    second: Hero_purple_52
+  - first:
+      213: 9160468032092138411
+    second: Hero_purple_53
+  - first:
+      213: -8938656964733971090
+    second: Hero_purple_54
+  - first:
+      213: 1469262864897576395
+    second: Hero_purple_55
+  - first:
+      213: 7954806719495775766
+    second: Hero_purple_56
+  - first:
+      213: 6254864227943647731
+    second: Hero_purple_57
+  - first:
+      213: 3086227428554282871
+    second: Hero_purple_58
+  - first:
+      213: -7158974038023378832
+    second: Hero_purple_59
+  - first:
+      213: -611981413376320681
+    second: Hero_purple_60
+  - first:
+      213: 7521423933369961347
+    second: Hero_purple_61
+  - first:
+      213: 2199058510422087096
+    second: Hero_purple_62
+  - first:
+      213: -4474172715372854376
+    second: Hero_purple_63
+  - first:
+      213: -6870449577146546552
+    second: Hero_purple_64
+  - first:
+      213: -8285450582625465659
+    second: Hero_purple_65
+  - first:
+      213: -54140461280501274
+    second: Hero_purple_66
+  - first:
+      213: -620116052007386954
+    second: Hero_purple_67
+  - first:
+      213: 9085446860426577231
+    second: Hero_purple_68
+  - first:
+      213: 1506320892259005294
+    second: Hero_purple_69
+  - first:
+      213: -1565920516429178568
+    second: Hero_purple_70
+  - first:
+      213: -4375465644496615455
+    second: Hero_purple_71
+  - first:
+      213: 819037345258786178
+    second: Hero_purple_72
+  - first:
+      213: -6848703798984006013
+    second: Hero_purple_73
+  - first:
+      213: -2369004324419802793
+    second: Hero_purple_74
+  - first:
+      213: 4270752970858288031
+    second: Hero_purple_75
+  - first:
+      213: -4005172778764054408
+    second: Hero_purple_76
+  - first:
+      213: -8532051108292451340
+    second: Hero_purple_77
+  - first:
+      213: -1600846543550559630
+    second: Hero_purple_78
+  - first:
+      213: 1847132819028021298
+    second: Hero_purple_79
+  - first:
+      213: 7196823136687336602
+    second: Hero_purple_80
+  - first:
+      213: -8946213383282814492
+    second: Hero_purple_81
+  - first:
+      213: 6255485196080004123
+    second: Hero_purple_82
+  - first:
+      213: 7462079826191589189
+    second: Hero_purple_83
+  - first:
+      213: 3656027382415632116
+    second: Hero_purple_84
+  - first:
+      213: -1705715818703380213
+    second: Hero_purple_85
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Hero_purple_00
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 104
+        width: 39
+        height: 45
+      alignment: 9
+      pivot: {x: 0.34615386, y: 0.47555557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 601478d09ae61424fadefe70b34bec83
+      internalID: 943597759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_01
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 104
+        width: 37
+        height: 45
+      alignment: 9
+      pivot: {x: 0.3108108, y: 0.47555557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c102c1d0f50223249bfc078084bab13a
+      internalID: -1241980514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_02
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 104
+        width: 34
+        height: 45
+      alignment: 9
+      pivot: {x: 0.25, y: 0.47555557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f3aab0fd4c111b40a9c936049b4120b
+      internalID: -1309823957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_03
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 106
+        width: 33
+        height: 43
+      alignment: 9
+      pivot: {x: 0.22727273, y: 0.4976744}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7718d58411c41df4092fd05a25775f28
+      internalID: -1260637176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_04
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 106
+        width: 34
+        height: 43
+      alignment: 9
+      pivot: {x: 0.22058824, y: 0.4976744}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c61ecfc2480d204f834be0c4f8fb3a6
+      internalID: 487788860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_05
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 54
+        width: 37
+        height: 43
+      alignment: 9
+      pivot: {x: 0.2837838, y: 0.4976744}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a69bf27ce9fa544fb9797f36d019c79
+      internalID: -544232238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_06
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 105
+        width: 39
+        height: 44
+      alignment: 9
+      pivot: {x: 0.32051283, y: 0.48636365}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a7f52528436d34448f1eb4e8109a44b
+      internalID: -1784425916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_07
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 105
+        width: 39
+        height: 44
+      alignment: 9
+      pivot: {x: 0.32051283, y: 0.48636365}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91172642f9068c747b28abbd033cc19e
+      internalID: -735712687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_08
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 104
+        width: 40
+        height: 45
+      alignment: 9
+      pivot: {x: 0.3375, y: 0.47555557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ce77119afdd87d44b4f979833096c9f
+      internalID: -37105865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_09
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 104
+        width: 39
+        height: 45
+      alignment: 9
+      pivot: {x: 0.34615386, y: 0.47555557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c13bd9f1a9fdde4eb103aa35ca0ce1a
+      internalID: -128305611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_10
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 56
+        width: 52
+        height: 41
+      alignment: 9
+      pivot: {x: 0.52884614, y: 0.5219512}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54234da5763f07f44b3280fb5508fbc9
+      internalID: 2342903176433518072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_11
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 15
+        width: 53
+        height: 37
+      alignment: 9
+      pivot: {x: 0.5377358, y: 0.55135137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f24d6870a286d64ab8d328e7a2e6c08
+      internalID: 7097294972472484966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_12
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 15
+        width: 51
+        height: 37
+      alignment: 9
+      pivot: {x: 0.5392157, y: 0.5783784}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13461d5d8fae74941b6cd7fb44e35136
+      internalID: 5737316188180133801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_13
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 12
+        width: 53
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5566038, y: 0.535}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eeffceee0581df347a0ffbeb1513a640
+      internalID: 8956697873545035647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_14
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 56
+        width: 57
+        height: 41
+      alignment: 9
+      pivot: {x: 0.51754385, y: 0.5219512}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da3c3848ac05d9648a33630169beff18
+      internalID: 4898818499233057156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_15
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 12
+        width: 58
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5086207, y: 0.535}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd3f0bf91c38bac449cfacab3f50b7f2
+      internalID: 3857773729894254628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_16
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 16
+        width: 55
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b267bb2bd057c5840a295e4b602a9f81
+      internalID: 2843854931556266763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_17
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 13
+        width: 54
+        height: 39
+      alignment: 9
+      pivot: {x: 0.5092593, y: 0.548718}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 290bd8ba093247b4aae2cb5b5e8d35a1
+      internalID: -7453296785905129199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_18
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 104
+        width: 33
+        height: 45
+      alignment: 9
+      pivot: {x: 0.43939394, y: 0.47555557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 423a7ef8a1ebfef43b94abf0576f7400
+      internalID: -8493866099748522755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_19
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 54
+        width: 69
+        height: 43
+      alignment: 9
+      pivot: {x: 0.8768116, y: 0.4976744}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42a24c59934abd6448b32df786360415
+      internalID: -1387982796750978337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_20
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 54
+        width: 64
+        height: 43
+      alignment: 9
+      pivot: {x: 0.9296875, y: 0.4976744}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ae9da3d122c2654db769efe0d4db7af
+      internalID: 5601819994144566047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_21
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 54
+        width: 60
+        height: 43
+      alignment: 9
+      pivot: {x: 0.90833336, y: 0.4976744}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db9c7391c3ffef64a83d6942f3193b80
+      internalID: -5360572288276393902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_22
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 161
+        width: 72
+        height: 52
+      alignment: 9
+      pivot: {x: 0.25694445, y: 0.41153845}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4a9891ea5c61f749ad9df45ffab1048
+      internalID: -8147796621374963965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_23
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 102
+        width: 69
+        height: 47
+      alignment: 9
+      pivot: {x: 0.557971, y: 0.45531914}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45e9d35d73e89ce48af5f11b04637eac
+      internalID: 1493340560050717187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_24
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 154
+        width: 66
+        height: 59
+      alignment: 9
+      pivot: {x: 0.18939394, y: 0.36271188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d11dd042723ba104d85329040762656d
+      internalID: 3564937403336990693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_25
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 102
+        width: 43
+        height: 47
+      alignment: 9
+      pivot: {x: 0.5232558, y: 0.45531914}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59580feb642a17f47a4c377e8a201cbe
+      internalID: -5326077258287158523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_26
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 158
+        width: 41
+        height: 55
+      alignment: 9
+      pivot: {x: 0.47560975, y: 0.3890909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ce02388dcacfa548a79944c180c1d7d
+      internalID: -4993295740896084853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_27
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 151
+        width: 114
+        height: 62
+      alignment: 9
+      pivot: {x: 0.50438595, y: 0.36129034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a86be5c101e763e438b84bec2b3fa8b7
+      internalID: -1370742193290576117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_28
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 152
+        width: 58
+        height: 61
+      alignment: 9
+      pivot: {x: 0.92241377, y: 0.35081968}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74df1cb428eda804e8f1fa7dad63b121
+      internalID: 6325703864897076729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_29
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 245
+        width: 119
+        height: 70
+      alignment: 9
+      pivot: {x: 0.5588235, y: 0.30571428}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef1a69b18624713469d6841050de5909
+      internalID: 6107800411760119439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_30
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 152
+        width: 63
+        height: 61
+      alignment: 9
+      pivot: {x: 0.8174603, y: 0.35081968}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdb7bbf13da15504bb2adc4c75c10e80
+      internalID: 4596510317729872211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_31
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 238
+        width: 119
+        height: 77
+      alignment: 9
+      pivot: {x: 0.6344538, y: 0.27792206}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7d5114d6e83ef541b8904eedaf99fb0
+      internalID: -2023246792629456733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_32
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 152
+        width: 56
+        height: 61
+      alignment: 9
+      pivot: {x: 0.91964287, y: 0.35081968}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0c3a83a8769ba8419aafd4cb7ff3369
+      internalID: 7384249548154069958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_33
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 241
+        width: 38
+        height: 74
+      alignment: 9
+      pivot: {x: 0.8815789, y: 0.2891892}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4237d0f26ff64064f85354fc316b1322
+      internalID: 1199189369664604748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_34
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 240
+        width: 35
+        height: 75
+      alignment: 9
+      pivot: {x: 0.87142855, y: 0.28533334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd79d7273deb3bf4cbe1fdd6e9be45ed
+      internalID: -1044596479778406301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_35
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 158
+        width: 57
+        height: 55
+      alignment: 9
+      pivot: {x: 0.92105263, y: 0.3890909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec7ea25070584a543b1ba96f2c3db3ab
+      internalID: -6812264286834225308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_36
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 217
+        width: 129
+        height: 98
+      alignment: 9
+      pivot: {x: 0.44573644, y: 0.21836735}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0669117dbbc34240bedc91445586059
+      internalID: 834165290439041446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_37
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 99
+        width: 80
+        height: 50
+      alignment: 9
+      pivot: {x: 0.29375, y: 0.428}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61522286d0f99b248947da8c2604755b
+      internalID: 7338927199988601205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_38
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 215
+        width: 127
+        height: 100
+      alignment: 9
+      pivot: {x: 0.39763778, y: 0.214}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba49799b77008444695e79ef0ece5c55
+      internalID: 138605313394696064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_39
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 17
+        width: 67
+        height: 35
+      alignment: 9
+      pivot: {x: 0.15671642, y: 0.61142856}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52844ce0349e1de4392449a2ca9c4e12
+      internalID: -611798630770601184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_40
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 56
+        width: 33
+        height: 41
+      alignment: 9
+      pivot: {x: 0.4090909, y: 0.5219512}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa5a5a1a59231e740b517ad61bc7297c
+      internalID: 842417660645358158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_41
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 56
+        width: 36
+        height: 41
+      alignment: 9
+      pivot: {x: 0.43055555, y: 0.5219512}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 954afaa403677b140a7aa95a4b2184b8
+      internalID: 5191246966003094427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_42
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 11
+        width: 43
+        height: 41
+      alignment: 9
+      pivot: {x: 0.45348838, y: 0.5219512}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 026e318ddc8f0444c98bb43831b3018c
+      internalID: -1543662547646646012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_43
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 11
+        width: 43
+        height: 41
+      alignment: 9
+      pivot: {x: 0.45348838, y: 0.5219512}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd10022a54ab6d2409249c251eacee38
+      internalID: -1662970518004617256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_44
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 54
+        width: 39
+        height: 43
+      alignment: 9
+      pivot: {x: 0.3974359, y: 0.4976744}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e2474d0331db2145b75f49bf90bac81
+      internalID: -4417712063491563563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_45
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 54
+        width: 38
+        height: 43
+      alignment: 9
+      pivot: {x: 0.38157895, y: 0.4976744}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2c0e9a2d6d88e2469cb23b92bd21e23
+      internalID: 8923038748051139501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_46
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 55
+        width: 34
+        height: 42
+      alignment: 9
+      pivot: {x: 0.3382353, y: 0.5095238}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b11bf79bff4ed449895e7a4573256b6
+      internalID: 33259354082952662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_47
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 27
+        width: 41
+        height: 25
+      alignment: 9
+      pivot: {x: 0.25609756, y: 0.856}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 000550ac4c5c9294eb401510ea3af2b1
+      internalID: -6035862325725106061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_48
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 29
+        width: 57
+        height: 23
+      alignment: 9
+      pivot: {x: 0.18421052, y: 0.93043476}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d7119373b264ff43a8433f693a62d34
+      internalID: 5055817063015212796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_49
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 2
+        width: 56
+        height: 7
+      alignment: 9
+      pivot: {x: 0.1875, y: 3.057143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e2f39f0dcb014b4b8e36dc65d16b980
+      internalID: 3051542915476425746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_50
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 105
+        width: 40
+        height: 44
+      alignment: 9
+      pivot: {x: 0.3875, y: 0.55454546}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ece3213eb5b45a42991b92ee492e57d
+      internalID: -8096107430597416459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_51
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 54
+        width: 36
+        height: 43
+      alignment: 9
+      pivot: {x: 0.31944445, y: 0.54418606}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f18881ff5dcd93469c5a2c8cfb03764
+      internalID: -348040452335092452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_52
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 54
+        width: 38
+        height: 43
+      alignment: 9
+      pivot: {x: 0.35526314, y: 0.54418606}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2124ba45bc0ca11489c05057cc01e15f
+      internalID: 5642194774132420903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_53
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 249
+        width: 45
+        height: 66
+      alignment: 9
+      pivot: {x: 0.45555556, y: 0.3242424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49572a6949f9e7f45baff2125ca8378d
+      internalID: 9160468032092138411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_54
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 151
+        width: 45
+        height: 62
+      alignment: 9
+      pivot: {x: 0.45555556, y: 0.3451613}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e794542ff96177b419287d0266731416
+      internalID: -8938656964733971090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_purple_55
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 151
+        width: 47
+        height: 62
+      alignment: 9
+      pivot: {x: 0.4787234, y: 0.3451613}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3614644954bd4274a8f778f5382b119f
+      internalID: 1469262864897576395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: bfd5cf5b5f8f91d4d9b30c39fd74dc2d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Hero_purple_00: 943597759
+      Hero_purple_01: -1241980514
+      Hero_purple_02: -1309823957
+      Hero_purple_03: -1260637176
+      Hero_purple_04: 487788860
+      Hero_purple_05: -544232238
+      Hero_purple_06: -1784425916
+      Hero_purple_07: -735712687
+      Hero_purple_08: -37105865
+      Hero_purple_09: -128305611
+      Hero_purple_10: 2342903176433518072
+      Hero_purple_11: 7097294972472484966
+      Hero_purple_12: 5737316188180133801
+      Hero_purple_13: 8956697873545035647
+      Hero_purple_14: 4898818499233057156
+      Hero_purple_15: 3857773729894254628
+      Hero_purple_16: 2843854931556266763
+      Hero_purple_17: -7453296785905129199
+      Hero_purple_18: -8493866099748522755
+      Hero_purple_19: -1387982796750978337
+      Hero_purple_20: 5601819994144566047
+      Hero_purple_21: -5360572288276393902
+      Hero_purple_22: -8147796621374963965
+      Hero_purple_23: 1493340560050717187
+      Hero_purple_24: 3564937403336990693
+      Hero_purple_25: -5326077258287158523
+      Hero_purple_26: -4993295740896084853
+      Hero_purple_27: -1370742193290576117
+      Hero_purple_28: 6325703864897076729
+      Hero_purple_29: 6107800411760119439
+      Hero_purple_30: 4596510317729872211
+      Hero_purple_31: -2023246792629456733
+      Hero_purple_32: 7384249548154069958
+      Hero_purple_33: 1199189369664604748
+      Hero_purple_34: -1044596479778406301
+      Hero_purple_35: -6812264286834225308
+      Hero_purple_36: 834165290439041446
+      Hero_purple_37: 7338927199988601205
+      Hero_purple_38: 138605313394696064
+      Hero_purple_39: -611798630770601184
+      Hero_purple_40: 842417660645358158
+      Hero_purple_41: 5191246966003094427
+      Hero_purple_42: -1543662547646646012
+      Hero_purple_43: -1662970518004617256
+      Hero_purple_44: -4417712063491563563
+      Hero_purple_45: 8923038748051139501
+      Hero_purple_46: 33259354082952662
+      Hero_purple_47: -6035862325725106061
+      Hero_purple_48: 5055817063015212796
+      Hero_purple_49: 3051542915476425746
+      Hero_purple_50: -8096107430597416459
+      Hero_purple_51: -348040452335092452
+      Hero_purple_52: 5642194774132420903
+      Hero_purple_53: 9160468032092138411
+      Hero_purple_54: -8938656964733971090
+      Hero_purple_55: 1469262864897576395
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,9 +1,13 @@
-﻿using System.Collections.Generic;
+using System;
+using System.Collections.Generic;
 using UnityEngine;
 
 public class QuestManager : MonoBehaviour
 {
     public static QuestManager Instance;
+
+    /// <summary>Tiến độ quest vừa đổi: nhận, xong một mục tiêu, đếm thêm quái, hoàn thành hoặc tải xong.</summary>
+    public static event Action Changed;
 
     public List<ActiveQuest> activeQuests = new List<ActiveQuest>();
     public List<string> completedQuests = new List<string>();
@@ -13,7 +17,7 @@ public class QuestManager : MonoBehaviour
     [Header("=== Quest Database ===")]
     public List<QuestSO> allQuests; // kéo tất cả QuestSO vào đây trong Inspector
 
-    private Dictionary<string, QuestSO> questSOCache = new Dictionary<string, QuestSO>();
+    private readonly Dictionary<string, QuestSO> questSOCache = new Dictionary<string, QuestSO>();
 
     private void Awake()
     {
@@ -22,13 +26,25 @@ public class QuestManager : MonoBehaviour
             Instance = this;
             DontDestroyOnLoad(gameObject);
         }
-        else Destroy(gameObject);
+        else
+        {
+            Destroy(gameObject);
+            return;
+        }
 
-        // Build cache từ list kéo tay
         foreach (var q in allQuests)
             if (q != null && !questSOCache.ContainsKey(q.questID))
                 questSOCache[q.questID] = q;
+
+        PlayerGear.Changed += CheckGearObjectives;
     }
+
+    private void OnDestroy()
+    {
+        if (Instance == this) PlayerGear.Changed -= CheckGearObjectives;
+    }
+
+    public QuestSO Find(string questID) => questSOCache.TryGetValue(questID, out var so) ? so : null;
 
     // ====================== LOAD TỪ FIREBASE ======================
     public void LoadAllProgress(List<QuestProgress> activeData, List<string> completedData, List<string> destroyedData)
@@ -39,26 +55,25 @@ public class QuestManager : MonoBehaviour
         activeQuests.Clear();
         foreach (var data in activeData)
         {
-            // ── FIX BUG 1: restore đầy đủ objectives từ QuestSO ──
-            if (questSOCache.TryGetValue(data.questID, out QuestSO so))
-            {
-                var quest = new ActiveQuest(so);
-                // Đánh dấu lại objectives đã hoàn thành
-                foreach (var obj in quest.objectives)
-                    if (data.completedObjectives.Contains(obj.description))
-                        obj.isCompleted = true;
-                activeQuests.Add(quest);
-            }
-            else
+            QuestSO so = Find(data.questID);
+            if (so == null)
             {
                 Debug.LogWarning($"[QuestManager] Không tìm thấy QuestSO cho questID: {data.questID}");
+                continue;
             }
+
+            var quest = new ActiveQuest(so);
+            foreach (var obj in quest.objectives)
+                if (data.completedObjectives.Contains(obj.description))
+                    obj.isCompleted = true;
+            quest.SetCounts(data.counts);
+            activeQuests.Add(quest);
         }
 
         IsLoaded = true;
-
-        foreach (var a in FindObjectsOfType<QuestObjectActivator>(true))
-            a.CheckAndActivate();
+        ActivateQuestObjects();
+        CheckGearObjectives();
+        Changed?.Invoke();
     }
 
     public void AcceptQuest(QuestSO quest)
@@ -68,22 +83,18 @@ public class QuestManager : MonoBehaviour
 
         var newQuest = new ActiveQuest(quest);
 
-        // ── FIX BUG 2: nếu đã kill enemy trước khi nhận quest, tính luôn ──
+        // Nếu đã giết quái của quest trước khi nhận thì tính luôn
         foreach (var obj in newQuest.objectives)
-        {
-            if (obj is KillObjective k)
+            if (obj is KillObjective k && permanentlyDestroyedObjects.Contains(k.targetEnemyInstanceID))
             {
-                foreach (var destroyedID in permanentlyDestroyedObjects)
-                    if (k.targetEnemyInstanceID == destroyedID)
-                    {
-                        k.currentAmount++;
-                        if (k.CheckCompletion()) obj.isCompleted = true;
-                    }
+                k.currentAmount++;
+                obj.isCompleted = k.CheckCompletion();
             }
-        }
 
         activeQuests.Add(newQuest);
         SaveToFirebase();
+        Changed?.Invoke();
+        CheckGearObjectives();
     }
 
     // ====================== HOÀN THÀNH OBJECTIVE ======================
@@ -97,137 +108,101 @@ public class QuestManager : MonoBehaviour
 
         if (quest.IsCompleted())
         {
-            completedQuests.Add(quest.questID);
+            int before = Story.Progress;
+            if (!completedQuests.Contains(quest.questID)) completedQuests.Add(quest.questID); // quest lặp lại chỉ ghi một lần
             activeQuests.Remove(quest);
-            GiveReward(questID);
+            GiveReward(questID, before);
             SaveToFirebase();
-            Debug.Log($"🏆 Quest {questID} HOÀN THÀNH TOÀN BỘ → Nhận thưởng!");
-            FindObjectOfType<QuestUI>()?.OnQuestCompleted();
-            foreach (var a in FindObjectsOfType<QuestObjectActivator>(true))
-                a.CheckAndActivate();
+            ActivateQuestObjects();
         }
-        else
-        {
-            SaveToFirebase();
-            Debug.Log($"📌 Quest {questID} còn objective chưa hoàn thành.");
-            FindObjectOfType<QuestUI>()?.OnObjectiveCompleted();
-        }
+        else SaveToFirebase();
+
+        Changed?.Invoke();
+    }
+
+    private static void ActivateQuestObjects()
+    {
+        foreach (var a in FindObjectsByType<QuestObjectActivator>(FindObjectsInactive.Include, FindObjectsSortMode.None))
+            a.CheckAndActivate();
     }
 
     // ====================== NHẬN THƯỞNG ======================
-    private void GiveReward(string questID)
+    private void GiveReward(string questID, int progressBefore)
     {
-        Debug.Log($"[GiveReward] Cache có {questSOCache.Count} quest: {string.Join(", ", questSOCache.Keys)}");
-
-        QuestSO questSO = questSOCache.TryGetValue(questID, out var so) ? so : null;
-
-        if (questSO == null)
+        QuestSO quest = Find(questID);
+        if (quest == null)
         {
-            Debug.LogWarning($"[GiveReward] ❌ Không tìm thấy QuestSO cho '{questID}' trong cache");
-            return;
-        }
-        if (questSO.reward == null)
-        {
-            Debug.LogWarning($"[GiveReward] ❌ QuestSO '{questID}' không có reward");
+            Debug.LogWarning($"[GiveReward] Không tìm thấy QuestSO cho '{questID}', hãy thêm vào QuestManager.allQuests");
             return;
         }
 
-        Debug.Log($"🎁 Nhận thưởng: +{questSO.reward.gold} Gold, +{questSO.reward.exp} Exp");
-
-        string wallet = ShowWalletAddress.Instance?.walletText?.text ?? "";
-        if (!string.IsNullOrEmpty(wallet))
+        var reward = quest.reward;
+        if (reward != null && PlayerStats.Instance != null)
         {
-            PlayerStats.Instance.AddExp(questSO.reward.exp);
-            PlayerStats.Instance.AddCoin(questSO.reward.gold);
-            RewardUI rewardUI = FindFirstObjectByType<RewardUI>();
-
-            if (rewardUI != null)
-            {
-                rewardUI.coin.text = "COIN: " + questSO.reward.gold.ToString();
-                rewardUI.exp.text = "EXP: " + questSO.reward.exp.ToString();
-                AudioManager.Instance.PlaySFX(3);
-                rewardUI.ShowReward();
-            }
+            PlayerStats.Instance.AddExp(reward.exp);
+            PlayerStats.Instance.AddCoin(reward.gold);
+            foreach (var item in reward.items) PlayerGear.Instance?.Add(item.id, item.count);
         }
-           
+
+        // Skin và khu vực được suy ra từ số chương đã qua, ở đây chỉ báo cho người chơi cái gì vừa mở
+        var unlocked = new List<string>();
+        int now = Story.Progress;
+        foreach (var area in GameData.Instance.areas)
+            if (JustReached(area.unlockQuest, progressBefore, now)) unlocked.Add("Mở khu: " + area.name);
+        foreach (var skin in GameData.Instance.skins)
+            if (JustReached(skin.unlockQuest, progressBefore, now)) unlocked.Add("Trang phục mới: " + skin.name);
+
+        AudioManager.Instance?.PlaySFX(unlocked.Count > 0 ? Sfx.Unlock : Sfx.LevelUp);
+        FindFirstObjectByType<RewardUI>()?.Show(quest, unlocked);
+    }
+
+    private static bool JustReached(string questID, int before, int now)
+    {
+        int chapter = Story.ChapterOf(questID);
+        return chapter > before && chapter <= now;
     }
 
     // ====================== NOTIFY ======================
-    public void NotifyTalk(string npcID)
-    {
-        foreach (var quest in activeQuests)
-            foreach (var obj in quest.objectives)
-                if (obj is TalkObjective t && t.npcID == npcID)
-                {
-                    obj.isCompleted = true;
-                    CompleteObjective(quest.questID, obj.description);
-                    FindObjectOfType<QuestUI>()?.OnObjectiveCompleted();
-                    return;
-                }
-    }
-
-    public void NotifyLocationReached(Vector3 playerPos, string triggerTag = "")
-    {
-        foreach (var quest in activeQuests)
-            foreach (var obj in quest.objectives)
-                if (obj is ReachLocationObjective reach)
-                {
-                    if (!string.IsNullOrEmpty(reach.triggerTag) && reach.triggerTag == triggerTag)
-                        reach.reached = true;
-                    else if (Vector3.Distance(playerPos, reach.targetPosition) <= reach.radius)
-                        reach.reached = true;
-
-                    if (reach.reached)
-                    {
-                        CompleteObjective(quest.questID, obj.description);
-                        FindObjectOfType<QuestUI>()?.OnObjectiveCompleted();
-                        return;
-                    }
-                }
-    }
-
-    /*   public void NotifyEnemyKilled(string enemyInstanceID)
-       {
-           if (permanentlyDestroyedObjects.Contains(enemyInstanceID)) return;
-           permanentlyDestroyedObjects.Add(enemyInstanceID);
-
-           foreach (var quest in activeQuests)
-               foreach (var obj in quest.objectives)
-                   if (obj is KillObjective k && k.targetEnemyInstanceID == enemyInstanceID)
-                   {
-                       k.currentAmount++;
-                       if (k.CheckCompletion()) CompleteObjective(quest.questID, obj.description);
-                       return;
-                   }
-
-           SaveToFirebase();
-       }*/
-
     public void NotifyEnemyKilled(string enemyInstanceID)
     {
         if (permanentlyDestroyedObjects.Contains(enemyInstanceID)) return;
         permanentlyDestroyedObjects.Add(enemyInstanceID);
-
-        foreach (var quest in activeQuests)
-            foreach (var obj in quest.objectives)
-                if (obj is KillObjective k && k.targetEnemyInstanceID == enemyInstanceID)
-                {
-                    k.currentAmount++;
-                    if (k.CheckCompletion()) 
-                    {
-                        CompleteObjective(quest.questID, obj.description); // tự gọi UI nếu quest xong
-                        
-                    }
-                    else
-                    {
-                        SaveToFirebase();
-                        FindObjectOfType<QuestUI>()?.OnObjectiveCompleted();
-                    }
-                    return; // ← return sau khi đã xử lý UI
-                }
-
-        SaveToFirebase(); // enemy không thuộc quest nào
+        if (!CountKill(o => o is KillObjective k && k.targetEnemyInstanceID == enemyInstanceID)) SaveToFirebase();
     }
+
+    /// <summary>Gọi khi bất kỳ con quái nào chết, để tính cho mục tiêu "diệt N con cùng loài".</summary>
+    public void NotifySpeciesKilled(string species)
+    {
+        if (!string.IsNullOrEmpty(species)) CountKill(o => o is KillSpeciesObjective k && k.species == species);
+    }
+
+    private bool CountKill(Predicate<QuestObjective> matches)
+    {
+        bool counted = false;
+        foreach (var quest in activeQuests.ToArray())
+            foreach (var obj in quest.objectives)
+            {
+                if (obj.isCompleted || !matches(obj)) continue;
+                counted = true;
+                obj.Count++;
+                if (obj.CheckCompletion()) CompleteObjective(quest.questID, obj.description);
+                else
+                {
+                    SaveToFirebase();
+                    Changed?.Invoke();
+                }
+            }
+        return counted;
+    }
+
+    private void CheckGearObjectives()
+    {
+        foreach (var quest in activeQuests.ToArray())
+            foreach (var obj in quest.objectives)
+                if (!obj.isCompleted && obj is GearObjective && obj.CheckCompletion())
+                    CompleteObjective(quest.questID, obj.description);
+    }
+
     public void NotifyEscortComplete(string escortNPCID, string destinationID)
     {
         foreach (var quest in activeQuests)
@@ -245,10 +220,20 @@ public class QuestManager : MonoBehaviour
     // ====================== SAVE / LOAD ======================
     public void SaveToFirebase()
     {
-        string wallet = ShowWalletAddress.Instance?.walletText?.text ?? "";
-        if (string.IsNullOrEmpty(wallet)) return;
+        // Chưa tải xong mà lưu thì sẽ xóa mất tiến trình cũ
+        string wallet = ShowWalletAddress.CurrentWallet;
+        if (!IsLoaded || wallet == "") return;
 
         FirestoreManager.Instance.SavePlayerQuests(wallet, GetActiveForSave(), completedQuests, permanentlyDestroyedObjects);
+    }
+
+    /// <summary>Xóa tiến trình trong bộ nhớ khi đăng xuất, để ví khác đăng nhập không thấy quest của ví trước.</summary>
+    public void ResetProgress()
+    {
+        IsLoaded = false;
+        activeQuests.Clear();
+        completedQuests = new List<string>();
+        permanentlyDestroyedObjects = new List<string>();
     }
 
     private List<QuestProgress> GetActiveForSave()
@@ -259,13 +244,14 @@ public class QuestManager : MonoBehaviour
             {
                 questID = q.questID,
                 completedObjectives = q.GetCompletedNames(),
+                counts = q.GetCounts(),
                 isCompleted = q.IsCompleted()
             });
         return list;
     }
 
     // ====================== INNER CLASSES ======================
-    [System.Serializable]
+    [Serializable]
     public class ActiveQuest
     {
         public string questID;
@@ -277,8 +263,16 @@ public class QuestManager : MonoBehaviour
             questID = data.questID;
             title = data.title;
             foreach (var o in data.objectives)
-                objectives.Add(Instantiate(o));
+            {
+                var copy = Instantiate(o);
+                copy.isCompleted = false; // có asset lỡ lưu sẵn isCompleted = 1, bản mới luôn phải bắt đầu từ chưa xong
+                copy.Count = 0;
+                objectives.Add(copy);
+            }
         }
+
+        /// <summary>Mục tiêu đang phải làm, null nếu đã xong hết.</summary>
+        public QuestObjective Current => objectives.Find(o => !o.isCompleted);
 
         public bool IsCompleted() => objectives.TrueForAll(o => o.isCompleted);
 
@@ -289,21 +283,34 @@ public class QuestManager : MonoBehaviour
                 if (o.isCompleted) list.Add(o.description);
             return list;
         }
+
+        // Số quái đã diệt của từng mục tiêu, dạng "thứ tự:số lượng"
+        public List<string> GetCounts()
+        {
+            var list = new List<string>();
+            for (int i = 0; i < objectives.Count; i++)
+                if (!objectives[i].isCompleted && objectives[i].Count > 0) list.Add($"{i}:{objectives[i].Count}");
+            return list;
+        }
+
+        public void SetCounts(List<string> saved)
+        {
+            if (saved == null) return;
+            foreach (string entry in saved)
+            {
+                string[] parts = entry.Split(':');
+                if (parts.Length == 2 && int.TryParse(parts[0], out int i) && int.TryParse(parts[1], out int count) && i >= 0 && i < objectives.Count)
+                    objectives[i].Count = count;
+            }
+        }
     }
 
-    [System.Serializable]
+    [Serializable]
     public class QuestProgress
     {
         public string questID;
         public List<string> completedObjectives = new List<string>();
+        public List<string> counts = new List<string>();
         public bool isCompleted;
-    }
-
-    public void Logout()
-    {
-        if(PlayerStats.Instance != null)
-        {
-            PlayerStats.Instance.SaveData();
-        }
     }
 }

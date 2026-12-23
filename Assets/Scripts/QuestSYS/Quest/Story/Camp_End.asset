@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8776e9ac0ffaf5f4c840ce7873093adf, type: 3}
+  m_Name: Camp_End
+  m_EditorClassIdentifier: Assembly-CSharp::TalkObjective
+  description: "Mang \xE1o cho\xE0ng v\u1EC1 cho L\xE2m"
+  displayText: "Quay l\u1EA1i g\u1EB7p L\xE2m"
+  isCompleted: 0
+  npcID: npc5
+  dialogueToPlay:
+  - {fileID: 11400000, guid: 790b17e0666d4294e97e3c9b2393d199, type: 2}

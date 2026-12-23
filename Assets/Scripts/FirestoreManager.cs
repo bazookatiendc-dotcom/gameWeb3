@@ -1,15 +1,31 @@
-﻿using UnityEngine;
-using UnityEngine.Networking;
+using System;
 using System.Collections;
-using System.Globalization;
-using System.Text.RegularExpressions;
-using UnityEngine.Rendering;
 using System.Collections.Generic;
+using Newtonsoft.Json.Linq;
+using UnityEngine;
+
+/// <summary>Dữ liệu nhân vật trong Users/{wallet}. Giá trị mặc định là chỉ số của người chơi mới.</summary>
+public class PlayerSaveData
+{
+    public int level = 1;
+    public int exp = 0;
+    public float hp = 20f;
+    public float mana = 15f;
+    public float strength = 10f;
+    public float defense = 5f;
+    public float maxHp = 20f;
+    public float maxMana = 15f;
+    public int coin = 0;
+    public Vector3 position = Vector3.zero;
+    public string rpg = ""; // RpgSave dạng JSON: túi đồ, trang bị, skin, rương đã mở
+}
 
 public class FirestoreManager : MonoBehaviour
 {
     public static FirestoreManager Instance;
-    private string projectId = "gamelord1-49c71";
+
+    /// <summary>Số request ghi chưa xong, dùng để đợi lưu xong trước khi thoát về Login.</summary>
+    public int PendingWrites { get; private set; }
 
     private void Awake()
     {
@@ -21,655 +37,232 @@ public class FirestoreManager : MonoBehaviour
         else Destroy(gameObject);
     }
 
-    /********************************* PlayerStats *******************************/
-    public void SavePlayerStats(string wallet, int level, int exp, float hp, float mana, float str, float def, float maxHP, float maxMana, Vector3 pos)
+    // ====================== ĐỌC Users/{wallet} ======================
+    // Stats, quest và vị trí NPC nằm chung một document, nên các nơi hỏi cùng lúc dùng chung một request.
+    private readonly List<Action<bool, JToken>> waiting = new List<Action<bool, JToken>>();
+    private string cachedWallet;
+    private JToken cachedFields;
+    private float cachedAt = float.NegativeInfinity;
+
+    private void GetUser(string wallet, Action<bool, JToken> done)
     {
-        StartCoroutine(PatchStatsToFirestore(wallet, level, exp, hp, mana, str, def, maxHP, maxMana, pos));
-    }
-
-    IEnumerator PatchStatsToFirestore(string wallet, int level, int exp, float hp, float mana, float str, float def, float maxHP, float maxMana, Vector3 pos)
-    {
-        string cleanWallet = wallet.Trim();
-        string url = $"https://firestore.googleapis.com/v1/projects/{projectId}/databases/(default)/documents/Users/{cleanWallet}?updateMask.fieldPaths=stats";
-
-        string hpS = hp.ToString("F2", System.Globalization.CultureInfo.InvariantCulture);
-        string manaS = mana.ToString("F2", System.Globalization.CultureInfo.InvariantCulture);
-        string strS = str.ToString("F2", System.Globalization.CultureInfo.InvariantCulture);
-        string defS = def.ToString("F2", System.Globalization.CultureInfo.InvariantCulture);
-        string maxhpS = maxHP.ToString("F2", System.Globalization.CultureInfo.InvariantCulture);
-        string maxmanaS = maxMana.ToString("F2", System.Globalization.CultureInfo.InvariantCulture);
-        string posS = $"{pos.x.ToString("F2", System.Globalization.CultureInfo.InvariantCulture)},{pos.y.ToString("F2", System.Globalization.CultureInfo.InvariantCulture)},{pos.z.ToString("F2", System.Globalization.CultureInfo.InvariantCulture)}";
-
-        string json = "{" +
-            "\"fields\": {" +
-                "\"stats\": {" +
-                    "\"mapValue\": {" +
-                        "\"fields\": {" +
-                            "\"level\": {\"integerValue\": \"" + level + "\"}," +
-                            "\"exp\": {\"integerValue\": \"" + exp + "\"}," +
-                            "\"hp\": {\"doubleValue\": " + hpS + "}," +
-                            "\"mana\": {\"doubleValue\": " + manaS + "}," +
-                            "\"strength\": {\"doubleValue\": " + strS + "}," +
-                            "\"defense\": {\"doubleValue\": " + defS + "}," +
-                            "\"maxHP\": {\"doubleValue\": " + maxhpS + "}," +
-                            "\"maxMana\": {\"doubleValue\": " + maxmanaS + "}," +
-                            "\"lastPosition\": {\"stringValue\": \"" + posS + "\"}" +
-                        "}" +
-                    "}" +
-                "}" +
-            "}" +
-        "}";
-
-        using (UnityWebRequest request = new UnityWebRequest(url, "POST"))
+        if (cachedWallet == wallet && Time.realtimeSinceStartup - cachedAt < 5f)
         {
-            byte[] bodyRaw = System.Text.Encoding.UTF8.GetBytes(json);
-            request.uploadHandler = new UploadHandlerRaw(bodyRaw);
-            request.downloadHandler = new DownloadHandlerBuffer();
-            request.SetRequestHeader("Content-Type", "application/json");
-
-            request.method = "PATCH";
-
-            yield return request.SendWebRequest();
-
-            if (request.result == UnityWebRequest.Result.Success)
-                Debug.Log(">>> LƯU THÀNH CÔNG!");
-            else
-                Debug.LogError(">>> LỖI FIREBASE: " + request.downloadHandler.text);
-        }
-    }
-
-
-    /********************************* Load PlayerStats *******************************/
-    public delegate void OnStatsLoaded(int level, int exp, float hp, float mana, float str, float def, float maxHP, float maxMana, Vector3 position);
-
-    public void LoadPlayerStats(string wallet, OnStatsLoaded callback)
-    {
-        StartCoroutine(GetStatsFromFirestore(wallet, callback));
-    }
-
-    IEnumerator GetStatsFromFirestore(string wallet, OnStatsLoaded callback)
-    {
-        string cleanWallet = wallet.Trim();
-
-        string url =
-            $"https://firestore.googleapis.com/v1/projects/{projectId}/databases/(default)/documents/Users/{cleanWallet}";
-
-        using (UnityWebRequest request = UnityWebRequest.Get(url))
-        {
-            yield return request.SendWebRequest();
-
-            if (request.responseCode == 404)
-            {
-                Debug.Log(">>> Không tìm thấy nhân vật, tạo mới");
-
-                callback?.Invoke(1, 0, 20f, 15f, 5f, 15f, 20f, 15f, Vector3.zero);
-                SavePlayerStats(wallet, 1, 0, 20f, 15f, 10f, 5f, 20f, 15f, Vector3.zero);
-
-                yield break;
-            }
-
-            if (request.result == UnityWebRequest.Result.Success)
-            {
-                string text = request.downloadHandler.text;
-
-                if (!text.Contains("\"fields\""))
-                {
-                    Debug.Log(">>> Không có dữ liệu -> tạo nhân vật mới");
-
-                    callback?.Invoke(1, 0, 20f, 15f, 10f, 5f, 20f, 15f, Vector3.zero);
-
-                    SavePlayerStats(wallet, 1, 0, 20f, 15f, 10f, 5f, 20f, 15f, Vector3.zero);
-
-                    yield break;
-                }
-
-                int lv = 1;
-                int exp = 0;
-                float hp = 0;
-                float mana = 0;
-                float str = 0;
-                float def = 0;
-                float maxHP = 0;
-                float maxMana = 0;
-                Vector3 pos = Vector3.zero;
-
-                string lvStr = ExtractValue(text, "level", "integerValue");
-                string expStr = ExtractValue(text, "exp", "integerValue");
-
-                string hpStr = ExtractValue(text, "hp", "doubleValue") ?? ExtractValue(text, "hp", "integerValue");
-                string manaStr = ExtractValue(text, "mana", "doubleValue") ?? ExtractValue(text, "mana", "integerValue");
-                string strStr = ExtractValue(text, "strength", "doubleValue") ?? ExtractValue(text, "strength", "integerValue");
-                string defStr = ExtractValue(text, "defense", "doubleValue") ?? ExtractValue(text, "defense", "integerValue");
-                string maxhpStr = ExtractValue(text, "maxHP", "doubleValue") ?? ExtractValue(text, "maxHP", "integerValue");
-                string maxmanaStr = ExtractValue(text, "maxMana", "doubleValue") ?? ExtractValue(text, "maxMana", "integerValue");
-
-                string posStr = ExtractValue(text, "lastPosition", "stringValue");
-
-                if (!string.IsNullOrEmpty(lvStr)) int.TryParse(lvStr, out lv);
-                if (!string.IsNullOrEmpty(expStr)) int.TryParse(expStr, out exp);
-
-                hp = ParseFloatSafe(hpStr);
-                mana = ParseFloatSafe(manaStr);
-                str = ParseFloatSafe(strStr);
-                def = ParseFloatSafe(defStr);
-                maxHP = ParseFloatSafe(maxhpStr);
-                maxMana = ParseFloatSafe(maxmanaStr);
-
-                if (!string.IsNullOrEmpty(posStr) && posStr.Contains(","))
-                {
-                    string[] p = posStr.Split(',');
-                    if (p.Length >= 3)
-                    {
-                        float.TryParse(p[0], System.Globalization.NumberStyles.Any, System.Globalization.CultureInfo.InvariantCulture, out pos.x);
-                        float.TryParse(p[1], System.Globalization.NumberStyles.Any, System.Globalization.CultureInfo.InvariantCulture, out pos.y);
-                        float.TryParse(p[2], System.Globalization.NumberStyles.Any, System.Globalization.CultureInfo.InvariantCulture, out pos.z);
-                    }
-                }
-
-                if (lv <= 0) lv = 1;
-
-                Debug.Log($">>> LOAD NHÂN VẬT: Lv {lv}, Exp {exp}, Pos {pos}");
-                callback?.Invoke(lv, exp, hp, mana, str, def, maxHP, maxMana, pos);
-            }
-        }
-    }
-    private string ExtractValue(string json, string fieldName, string type)
-    {
-        string pattern = $"\"{fieldName}\"\\s*:\\s*\\{{[^\\}}]*?\"{type}\"\\s*:\\s*\"?([^\"\\}}]+)\"?";
-
-        Match match = Regex.Match(json, pattern, RegexOptions.Singleline);
-
-        if (match.Success)
-            return match.Groups[1].Value.Trim();
-
-        return null;
-    }
-
-    private float ParseFloatSafe(string value)
-    {
-        if (string.IsNullOrEmpty(value)) return 0;
-        float result;
-        if (float.TryParse(value, System.Globalization.NumberStyles.Any, System.Globalization.CultureInfo.InvariantCulture, out result))
-        {
-            return result;
+            done(true, cachedFields);
+            return;
         }
 
-        return 0;
+        waiting.Add(done);
+        if (waiting.Count == 1) StartCoroutine(FetchUser(wallet));
     }
 
-
-    /*********************************POST Items*******************************/
-    public void AddItemToInventory(string wallet, ItemData item)
+    private IEnumerator FetchUser(string wallet)
     {
-        StartCoroutine(PostToFirestore(wallet, item));
-    }
-
-    IEnumerator PostToFirestore(string wallet, ItemData item)
-    {
-        string projectId = "gamelord1-49c71";
-        string cleanWallet = wallet.Trim();
-        string url = $"https://firestore.googleapis.com/v1/projects/{projectId}/databases/(default)/documents/Users/{cleanWallet}/Inventory";
-
-        string json = "{" +
-            "\"fields\": {" +
-                "\"itemId\": {\"stringValue\": \"" + item.itemId + "\"}," +
-                "\"itemName\": {\"stringValue\": \"" + item.itemName + "\"}," +
-                "\"metadataUri\": {\"stringValue\": \"" + (item.metadataUri ?? "") + "\"}," +
-                "\"basePrice\": {\"stringValue\": \"" + item.basePrice + "\"}," +
-                "\"armor\": {\"stringValue\": \"" + item.armor + "\"}," +
-                "\"attack\": {\"stringValue\": \"" + item.attack + "\"}," +
-                "\"hp\": {\"stringValue\": \"" + item.hp + "\"}," +
-                "\"mana\": {\"stringValue\": \"" + item.mana + "\"}," +
-                "\"isMinted\": {\"booleanValue\": false}" +
-            "}" +
-        "}";
-
-        using (UnityWebRequest request = new UnityWebRequest(url, "POST"))
+        bool success = false;
+        JToken fields = null;
+        yield return Firestore.Send("GET", Firestore.Url("Users/" + wallet), null, (ok, status, body) =>
         {
-            byte[] bodyRaw = System.Text.Encoding.UTF8.GetBytes(json);
-            request.uploadHandler = new UploadHandlerRaw(bodyRaw);
-            request.downloadHandler = new DownloadHandlerBuffer();
-            request.SetRequestHeader("Content-Type", "application/json");
+            success = ok || status == 404; // 404 = người chơi mới
+            fields = body?["fields"];
+        }, attempts: 5);
 
-            yield return request.SendWebRequest();
-
-            if (request.result == UnityWebRequest.Result.Success)
-            {
-                Debug.Log(">>> THÀNH CÔNG: Đã đẩy đầy đủ thuộc tính lên Firebase!");
-            }
-            else
-            {
-                Debug.LogError(">>> LỖI FIREBASE: " + request.downloadHandler.text);
-            }
+        if (success)
+        {
+            cachedWallet = wallet;
+            cachedFields = fields;
+            cachedAt = Time.realtimeSinceStartup;
         }
+
+        var callbacks = waiting.ToArray();
+        waiting.Clear();
+        foreach (var callback in callbacks) callback(success, fields);
     }
 
+    private void Write(string method, string url, JObject fields, int attempts = 3, Action<bool> done = null)
+    {
+        cachedAt = float.NegativeInfinity;
+        StartCoroutine(WriteRoutine(method, url, fields, attempts, done));
+    }
 
+    private IEnumerator WriteRoutine(string method, string url, JObject fields, int attempts, Action<bool> done)
+    {
+        PendingWrites++;
+        bool success = false;
+        yield return Firestore.Send(method, url, fields, (ok, status, body) => success = ok, attempts);
+        PendingWrites--;
+        done?.Invoke(success);
+    }
 
-    /********************************* QUEST SYSTEM - LƯU THEO WALLET ID *******************************/
+    // ====================== NHÂN VẬT ======================
+    public void SavePlayer(string wallet, PlayerSaveData d)
+    {
+        var stats = new JObject
+        {
+            ["level"] = Firestore.Int(d.level),
+            ["exp"] = Firestore.Int(d.exp),
+            ["hp"] = Firestore.Num(d.hp),
+            ["mana"] = Firestore.Num(d.mana),
+            ["strength"] = Firestore.Num(d.strength),
+            ["defense"] = Firestore.Num(d.defense),
+            ["maxHP"] = Firestore.Num(d.maxHp),
+            ["maxMana"] = Firestore.Num(d.maxMana),
+            ["lastPosition"] = Firestore.Pos(d.position)
+        };
+        // Xu và đồ phải đi chung một request, nếu không mất mạng giữa chừng sẽ trừ xu mà không có đồ
+        Write("PATCH", Firestore.Url("Users/" + wallet, "stats", "coin", "rpg"),
+            new JObject { ["stats"] = Firestore.Map(stats), ["coin"] = Firestore.Int(d.coin), ["rpg"] = Firestore.Str(d.rpg) });
+    }
+
+    /// <summary>
+    /// onFailed được gọi khi không đọc được dữ liệu. Khi đó không được lưu, nếu không sẽ ghi đè tiến trình cũ.
+    /// </summary>
+    public void LoadPlayer(string wallet, Action<PlayerSaveData> onLoaded, Action onFailed)
+    {
+        GetUser(wallet, (ok, fields) =>
+        {
+            if (!ok)
+            {
+                onFailed();
+                return;
+            }
+
+            var d = new PlayerSaveData();
+            JObject stats = Firestore.MapFields(fields, "stats");
+            if (stats != null)
+            {
+                d.level = Mathf.Max(1, (int)Firestore.GetNum(stats, "level", d.level));
+                d.exp = (int)Firestore.GetNum(stats, "exp");
+                d.hp = Firestore.GetNum(stats, "hp", d.hp);
+                d.mana = Firestore.GetNum(stats, "mana", d.mana);
+                d.strength = Firestore.GetNum(stats, "strength", d.strength);
+                d.defense = Firestore.GetNum(stats, "defense", d.defense);
+                d.maxHp = Firestore.GetNum(stats, "maxHP", d.maxHp);
+                d.maxMana = Firestore.GetNum(stats, "maxMana", d.maxMana);
+                Firestore.TryGetPos(stats, "lastPosition", out d.position);
+            }
+            d.coin = (int)Firestore.GetNum(fields, "coin");
+            d.rpg = Firestore.GetStr(fields, "rpg");
+            onLoaded(d);
+        });
+    }
+
+    // ====================== VẬT PHẨM ======================
+    public static JObject ItemFields(ItemData item, string tokenId = "")
+    {
+        return new JObject
+        {
+            ["itemId"] = Firestore.Str(item.itemId),
+            ["itemName"] = Firestore.Str(item.itemName),
+            ["metadataUri"] = Firestore.Str(item.metadataUri),
+            ["basePrice"] = Firestore.Str(item.basePrice),
+            ["armor"] = Firestore.Str(item.armor),
+            ["attack"] = Firestore.Str(item.attack),
+            ["hp"] = Firestore.Str(item.hp),
+            ["mana"] = Firestore.Str(item.mana),
+            ["isMinted"] = Firestore.Bool(!string.IsNullOrEmpty(tokenId)),
+            ["tokenId"] = Firestore.Str(tokenId)
+        };
+    }
+
+    public void AddItemToInventory(string wallet, ItemData item, Action<bool> done = null)
+    {
+        Write("POST", Firestore.Url($"Users/{wallet}/Inventory"), ItemFields(item), 1, done);
+    }
+
+    /// <summary>NFT dùng tokenId làm tên document nên gửi lại nhiều lần cũng không bị nhân đôi.</summary>
+    public void AddNftToInventory(string wallet, ItemData item, string tokenId, Action<bool> done)
+    {
+        Write("PATCH", Firestore.Url($"Users/{wallet}/Inventory/nft_{tokenId}"), ItemFields(item, tokenId), 3, done);
+    }
+
+    public void SetInventoryTokenId(string wallet, string docId, string tokenId)
+    {
+        // exists=true: vật phẩm có thể đã bị xóa trong lúc chờ mint, không được tạo lại document rỗng
+        Write("PATCH", Firestore.Url($"Users/{wallet}/Inventory/{docId}", "isMinted", "tokenId") + "&currentDocument.exists=true",
+            new JObject { ["isMinted"] = Firestore.Bool(true), ["tokenId"] = Firestore.Str(tokenId) });
+    }
+
+    public void DeleteInventoryItem(string wallet, string docId, Action<bool> done) =>
+        Write("DELETE", Firestore.Url($"Users/{wallet}/Inventory/{docId}"), null, 3, done);
+
+    public void AddToMarketplace(string seller, ItemData item, string tokenId, Action<bool> done)
+    {
+        JObject fields = ItemFields(item, tokenId);
+        fields["price"] = Firestore.Str(item.basePrice);
+        fields["seller"] = Firestore.Str(seller);
+        Write("PATCH", Firestore.Url($"Marketplace/nft_{tokenId}"), fields, 3, done);
+    }
+
+    public void DeleteFromMarketplace(string docId, Action<bool> done) =>
+        Write("DELETE", Firestore.Url($"Marketplace/{docId}"), null, 3, done);
+
+    // ====================== QUEST ======================
+    public delegate void OnQuestsLoaded(List<QuestManager.QuestProgress> activeQuests, List<string> completedQuests, List<string> destroyedObjects);
 
     public void SavePlayerQuests(string wallet, List<QuestManager.QuestProgress> activeQuests, List<string> completedQuests, List<string> destroyedObjects)
     {
-        StartCoroutine(PatchQuestsToFirestore(wallet, activeQuests, completedQuests, destroyedObjects));
+        var active = new JObject();
+        foreach (var q in activeQuests)
+            active[q.questID] = Firestore.Map(new JObject
+            {
+                ["completedObjectives"] = Firestore.StrArray(q.completedObjectives),
+                ["counts"] = Firestore.StrArray(q.counts),
+                ["isCompleted"] = Firestore.Bool(q.isCompleted)
+            });
+
+        Write("PATCH", Firestore.Url("Users/" + wallet, "activeQuests", "completedQuests", "permanentlyDestroyedObjects"),
+            new JObject
+            {
+                ["activeQuests"] = Firestore.Map(active),
+                ["completedQuests"] = Firestore.StrArray(completedQuests),
+                ["permanentlyDestroyedObjects"] = Firestore.StrArray(destroyedObjects)
+            });
     }
-
-    IEnumerator PatchQuestsToFirestore(string wallet, List<QuestManager.QuestProgress> active, List<string> completed, List<string> destroyed)
-    {
-        string cleanWallet = wallet.Trim();
-
-        string url = $"https://firestore.googleapis.com/v1/projects/{projectId}/databases/(default)/documents/Users/{cleanWallet}" +
-                     "?updateMask.fieldPaths=activeQuests" +
-                     "&updateMask.fieldPaths=completedQuests" +
-                     "&updateMask.fieldPaths=permanentlyDestroyedObjects";
-
-        string activeFields = "";
-
-        foreach (var q in active)
-        {
-            string objs = string.Join(",", q.completedObjectives.ConvertAll(o =>
-                "{\"stringValue\": \"" + o + "\"}"));
-
-            activeFields += "\"" + q.questID +
-                            "\": {\"mapValue\": {\"fields\": {" +
-                            "\"completedObjectives\": {\"arrayValue\": {\"values\": [" + objs + "]}}," +
-                            "\"isCompleted\": {\"booleanValue\": " + q.isCompleted.ToString().ToLower() + "}" +
-                            "}}},";
-        }
-
-        if (activeFields.EndsWith(",")) activeFields = activeFields.TrimEnd(',');
-
-        string completedArray = string.Join(",", completed.ConvertAll(c =>
-            "{\"stringValue\": \"" + c + "\"}"));
-
-        string destroyedArray = string.Join(",", destroyed.ConvertAll(d =>
-            "{\"stringValue\": \"" + d + "\"}"));
-
-        string json =
-        "{" +
-            "\"fields\": {" +
-                "\"activeQuests\": {\"mapValue\": {\"fields\": {" + activeFields + "}}}," +
-                "\"completedQuests\": {\"arrayValue\": {\"values\": [" + completedArray + "]}}," +
-                "\"permanentlyDestroyedObjects\": {\"arrayValue\": {\"values\": [" + destroyedArray + "]}}" +
-            "}" +
-        "}";
-
-        using (UnityWebRequest request = new UnityWebRequest(url, "POST"))
-        {
-            byte[] bodyRaw = System.Text.Encoding.UTF8.GetBytes(json);
-
-            request.uploadHandler = new UploadHandlerRaw(bodyRaw);
-            request.downloadHandler = new DownloadHandlerBuffer();
-
-            request.SetRequestHeader("Content-Type", "application/json");
-
-            request.method = "PATCH";
-
-            yield return request.SendWebRequest();
-
-            if (request.result == UnityWebRequest.Result.Success)
-                Debug.Log("<color=green>>>> QUEST DATA SAVED TO FIREBASE!</color>");
-            else
-                Debug.LogError(">>> QUEST SAVE ERROR: " + request.downloadHandler.text);
-        }
-    }
-
-    public delegate void OnQuestsLoaded(List<QuestManager.QuestProgress> activeQuests, List<string> completedQuests, List<string> destroyedObjects);
 
     public void LoadPlayerQuests(string wallet, OnQuestsLoaded callback)
     {
-        StartCoroutine(GetQuestsFromFirestore(wallet, callback));
-    }
-
-    /* IEnumerator GetQuestsFromFirestore(string wallet, OnQuestsLoaded callback)
-     {
-         string cleanWallet = wallet.Trim();
-
-         string url = $"https://firestore.googleapis.com/v1/projects/{projectId}/databases/(default)/documents/Users/{cleanWallet}";
-
-         using (UnityWebRequest request = UnityWebRequest.Get(url))
-         {
-             yield return request.SendWebRequest();
-
-             if (request.result == UnityWebRequest.Result.Success)
-             {
-                 string text = request.downloadHandler.text;
-
-                 List<QuestManager.QuestProgress> active = new List<QuestManager.QuestProgress>();
-                 List<string> completed = new List<string>();
-                 List<string> destroyed = new List<string>();
-
-                 Match compMatch = Regex.Match(
-                     text,
-                     @"""completedQuests""\s*:\s*\{[^}]*""values""\s*:\s*\[(.*?)\]",
-                     RegexOptions.Singleline);
-
-                 if (compMatch.Success)
-                 {
-                     MatchCollection ids = Regex.Matches(
-                         compMatch.Groups[1].Value,
-                         @"""stringValue""\s*:\s*""([^""]+)""");
-
-                     foreach (Match m in ids)
-                         completed.Add(m.Groups[1].Value);
-                 }
-
-                 Match destMatch = Regex.Match(
-                     text,
-                     @"""permanentlyDestroyedObjects""\s*:\s*\{[^}]*""values""\s*:\s*\[(.*?)\]",
-                     RegexOptions.Singleline);
-
-                 if (destMatch.Success)
-                 {
-                     MatchCollection ids = Regex.Matches(
-                         destMatch.Groups[1].Value,
-                         @"""stringValue""\s*:\s*""([^""]+)""");
-
-                     foreach (Match m in ids)
-                         destroyed.Add(m.Groups[1].Value);
-                 }
-
-                 Match activeMatch = Regex.Match(
-                     text,
-                     @"""activeQuests""\s*:\s*\{[^}]*""fields""\s*:\s*\{(.*?)\}\s*\}",
-                     RegexOptions.Singleline);
-
-                 if (activeMatch.Success)
-                 {
-                     string fieldsStr = activeMatch.Groups[1].Value;
-
-                     MatchCollection questMatches = Regex.Matches(
-                         fieldsStr,
-                         @"""([^""]+)""\s*:\s*\{[^}]*completedObjectives[^[]*\[(.*?)\][^}]*booleanValue""\s*:\s*(true|false)",
-                         RegexOptions.Singleline);
-
-                     foreach (Match m in questMatches)
-                     {
-                         QuestManager.QuestProgress qp = new QuestManager.QuestProgress
-                         {
-                             questID = m.Groups[1].Value,
-                             isCompleted = m.Groups[3].Value.ToLower() == "true"
-                         };
-
-                         string objStr = m.Groups[2].Value;
-
-                         MatchCollection objMatches = Regex.Matches(
-                             objStr,
-                             @"""stringValue""\s*:\s*""([^""]+)""");
-
-                         foreach (Match om in objMatches)
-                             qp.completedObjectives.Add(om.Groups[1].Value);
-
-                         active.Add(qp);
-                     }
-                 }
-
-                 callback?.Invoke(active, completed, destroyed);
-             }
-             else
-             {
-                 callback?.Invoke(new List<QuestManager.QuestProgress>(), new List<string>(), new List<string>());
-             }
-         }
-     }*/
-
-    // Thay toàn bộ IEnumerator GetQuestsFromFirestore bằng cái này
-
-    IEnumerator GetQuestsFromFirestore(string wallet, OnQuestsLoaded callback)
-    {
-        string cleanWallet = wallet.Trim();
-        string url = $"https://firestore.googleapis.com/v1/projects/{projectId}/databases/(default)/documents/Users/{cleanWallet}";
-
-        using (UnityWebRequest request = UnityWebRequest.Get(url))
+        GetUser(wallet, (ok, fields) =>
         {
-            yield return request.SendWebRequest();
-
-            List<QuestManager.QuestProgress> active = new List<QuestManager.QuestProgress>();
-            List<string> completed = new List<string>();
-            List<string> destroyed = new List<string>();
-
-            if (request.result != UnityWebRequest.Result.Success)
+            if (!ok)
             {
-                callback?.Invoke(active, completed, destroyed);
-                yield break;
+                Debug.LogError("[Firestore] Không tải được quest, tạm khóa việc lưu quest để không ghi đè tiến trình cũ.");
+                return;
             }
 
-            string text = request.downloadHandler.text;
-
-            // ── completedQuests ──────────────────────────────────
-            Match compMatch = Regex.Match(text,
-                @"""completedQuests""\s*:\s*\{.*?""values""\s*:\s*\[(.*?)\]",
-                RegexOptions.Singleline);
-
-            if (compMatch.Success)
-                foreach (Match m in Regex.Matches(compMatch.Groups[1].Value,
-                    @"""stringValue""\s*:\s*""([^""]+)"""))
-                    completed.Add(m.Groups[1].Value);
-
-            // ── permanentlyDestroyedObjects ──────────────────────
-            Match destMatch = Regex.Match(text,
-                @"""permanentlyDestroyedObjects""\s*:\s*\{.*?""values""\s*:\s*\[(.*?)\]",
-                RegexOptions.Singleline);
-
-            if (destMatch.Success)
-                foreach (Match m in Regex.Matches(destMatch.Groups[1].Value,
-                    @"""stringValue""\s*:\s*""([^""]+)"""))
-                    destroyed.Add(m.Groups[1].Value);
-
-            // ── activeQuests ─────────────────────────────────────
-            // Tìm từng questID bên trong activeQuests.mapValue.fields
-            Match activeBlock = Regex.Match(text,
-                @"""activeQuests""\s*:\s*\{.*?""mapValue""\s*:\s*\{.*?""fields""\s*:\s*\{(.*)\}\s*\}\s*\}",
-                RegexOptions.Singleline);
-
-            if (activeBlock.Success)
-            {
-                string fieldsStr = activeBlock.Groups[1].Value;
-
-                // Tìm từng quest block: "questID": { mapValue: { fields: { ... } } }
-                MatchCollection questBlocks = Regex.Matches(fieldsStr,
-                    @"""([^""]+)""\s*:\s*\{.*?""mapValue""\s*:\s*\{.*?""fields""\s*:\s*\{(.*?)\}\s*\}\s*\}",
-                    RegexOptions.Singleline);
-
-                foreach (Match qm in questBlocks)
+            var active = new List<QuestManager.QuestProgress>();
+            JObject activeFields = Firestore.MapFields(fields, "activeQuests");
+            if (activeFields != null)
+                foreach (var quest in activeFields.Properties())
                 {
-                    string questID = qm.Groups[1].Value;
-                    string questField = qm.Groups[2].Value;
-
-                    var qp = new QuestManager.QuestProgress { questID = questID };
-
-                    // completedObjectives
-                    Match objArr = Regex.Match(questField,
-                        @"""completedObjectives""\s*:\s*\{.*?""values""\s*:\s*\[(.*?)\]",
-                        RegexOptions.Singleline);
-
-                    if (objArr.Success)
-                        foreach (Match om in Regex.Matches(objArr.Groups[1].Value,
-                            @"""stringValue""\s*:\s*""([^""]+)"""))
-                            qp.completedObjectives.Add(om.Groups[1].Value);
-
-                    // isCompleted
-                    Match isDone = Regex.Match(questField,
-                        @"""isCompleted""\s*:\s*\{.*?""booleanValue""\s*:\s*(true|false)",
-                        RegexOptions.Singleline);
-
-                    if (isDone.Success)
-                        qp.isCompleted = isDone.Groups[1].Value == "true";
-
-                    active.Add(qp);
-                    Debug.Log($"[Load] Quest '{questID}' — objectives: [{string.Join(", ", qp.completedObjectives)}] — done: {qp.isCompleted}");
+                    JObject data = Firestore.MapFields(activeFields, quest.Name);
+                    active.Add(new QuestManager.QuestProgress
+                    {
+                        questID = quest.Name,
+                        completedObjectives = Firestore.GetStrArray(data, "completedObjectives"),
+                        counts = Firestore.GetStrArray(data, "counts"),
+                        isCompleted = Firestore.GetBool(data, "isCompleted")
+                    });
                 }
-            }
 
-            callback?.Invoke(active, completed, destroyed);
-        }
+            callback(active, Firestore.GetStrArray(fields, "completedQuests"), Firestore.GetStrArray(fields, "permanentlyDestroyedObjects"));
+        });
     }
 
-    // ====================== LƯU VỊ TRÍ NPC KHI HOÀN THÀNH QUEST ======================
-
+    // ====================== VỊ TRÍ NPC ======================
     public void SaveNPCPosition(string wallet, string npcID, Vector3 position)
     {
-        StartCoroutine(PatchNPCPosition(wallet, npcID, position));
+        // Mask đúng 1 NPC, nếu mask cả npcPositions thì vị trí các NPC khác sẽ bị xóa.
+        Write("PATCH", Firestore.Url("Users/" + wallet, Firestore.FieldPath("npcPositions", npcID)),
+            new JObject { ["npcPositions"] = Firestore.Map(new JObject { [npcID] = Firestore.Pos(position) }) });
     }
 
-    IEnumerator PatchNPCPosition(string wallet, string npcID, Vector3 pos)
+    /// <summary>Trả về Vector3.zero nếu NPC chưa có vị trí đã lưu.</summary>
+    public void LoadNPCPosition(string wallet, string npcID, Action<Vector3> callback)
     {
-        string cleanWallet = wallet.Trim();
-
-        string url =
-            $"https://firestore.googleapis.com/v1/projects/{projectId}/databases/(default)/documents/Users/{cleanWallet}" +
-            "?updateMask.fieldPaths=npcPositions";
-
-        string posStr =
-            pos.x.ToString("F2", System.Globalization.CultureInfo.InvariantCulture) + "," +
-            pos.y.ToString("F2", System.Globalization.CultureInfo.InvariantCulture) + "," +
-            pos.z.ToString("F2", System.Globalization.CultureInfo.InvariantCulture);
-
-        string json =
-        "{" +
-            "\"fields\":{" +
-                "\"npcPositions\":{" +
-                    "\"mapValue\":{" +
-                        "\"fields\":{" +
-                            $"\"{npcID}\":{{\"stringValue\":\"{posStr}\"}}" +
-                        "}" +
-                    "}" +
-                "}" +
-            "}" +
-        "}";
-
-        using (UnityWebRequest request = new UnityWebRequest(url, "PATCH"))
+        GetUser(wallet, (ok, fields) =>
         {
-            byte[] bodyRaw = System.Text.Encoding.UTF8.GetBytes(json);
-
-            request.uploadHandler = new UploadHandlerRaw(bodyRaw);
-            request.downloadHandler = new DownloadHandlerBuffer();
-
-            request.SetRequestHeader("Content-Type", "application/json");
-
-            yield return request.SendWebRequest();
-
-            if (request.result == UnityWebRequest.Result.Success)
-                Debug.Log($"✅ Đã lưu vị trí NPC '{npcID}' = {pos}");
-            else
-                Debug.LogError("Lỗi lưu NPC: " + request.downloadHandler.text);
-        }
-    }
-
-
-    // ====================== LOAD VỊ TRÍ NPC TỪ FIREBASE ======================
-
-    public void LoadNPCPosition(string wallet, string npcID, System.Action<Vector3> callback)
-    {
-        StartCoroutine(GetNPCPosition(wallet, npcID, callback));
-    }
-
-    IEnumerator GetNPCPosition(string wallet, string npcID, System.Action<Vector3> callback)
-    {
-        string cleanWallet = wallet.Trim();
-
-        string url =
-            $"https://firestore.googleapis.com/v1/projects/{projectId}/databases/(default)/documents/Users/{cleanWallet}";
-
-        using (UnityWebRequest request = UnityWebRequest.Get(url))
-        {
-            yield return request.SendWebRequest();
-
-            if (request.result == UnityWebRequest.Result.Success)
-            {
-                string json = request.downloadHandler.text;
-
-                // TÌM npcID TRONG npcPositions
-                string pattern =
-                    $"\"{npcID}\"\\s*:\\s*\\{{\\s*\"stringValue\"\\s*:\\s*\"([^\"]+)\"";
-
-                Match match = Regex.Match(json, pattern);
-
-                if (match.Success)
-                {
-                    string posStr = match.Groups[1].Value;
-                    string[] parts = posStr.Split(',');
-
-                    if (parts.Length == 3)
-                    {
-                        if (float.TryParse(parts[0], System.Globalization.NumberStyles.Float,
-                            System.Globalization.CultureInfo.InvariantCulture, out float x) &&
-                            float.TryParse(parts[1], System.Globalization.NumberStyles.Float,
-                            System.Globalization.CultureInfo.InvariantCulture, out float y) &&
-                            float.TryParse(parts[2], System.Globalization.NumberStyles.Float,
-                            System.Globalization.CultureInfo.InvariantCulture, out float z))
-                        {
-                            Vector3 pos = new Vector3(x, y, z);
-
-                            Debug.Log($"Load NPC '{npcID}' = {pos}");
-                            callback?.Invoke(pos);
-                            yield break;
-                        }
-                    }
-                }
-            }
-
-            Debug.LogWarning($"NPC '{npcID}' chưa có vị trí dùng mặc định");
-            callback?.Invoke(Vector3.zero);
-        }
-    }
-
-
-    // ====================== COIN ======================
-
-    public void SaveCoin(string wallet, int coin)
-    {
-        StartCoroutine(PatchCoinToFirestore(wallet, coin));
-    }
-
-    IEnumerator PatchCoinToFirestore(string wallet, int coin)
-    {
-        string cleanWallet = wallet.Trim();
-        string url = $"https://firestore.googleapis.com/v1/projects/{projectId}/databases/(default)/documents/Users/{cleanWallet}?updateMask.fieldPaths=coin";
-
-        string json = "{\"fields\": {\"coin\": {\"integerValue\": \"" + coin + "\"}}}";
-
-        using (UnityWebRequest request = new UnityWebRequest(url, "PATCH"))
-        {
-            byte[] bodyRaw = System.Text.Encoding.UTF8.GetBytes(json);
-            request.uploadHandler = new UploadHandlerRaw(bodyRaw);
-            request.downloadHandler = new DownloadHandlerBuffer();
-            request.SetRequestHeader("Content-Type", "application/json");
-
-            yield return request.SendWebRequest();
-
-            if (request.result == UnityWebRequest.Result.Success)
-                Debug.Log($"✅ Đã lưu coin: {coin}");
-            else
-                Debug.LogError("Lỗi lưu coin: " + request.downloadHandler.text);
-        }
-    }
-
-    public void LoadCoin(string wallet, System.Action<int> callback)
-    {
-        StartCoroutine(GetCoinFromFirestore(wallet, callback));
-    }
-
-    IEnumerator GetCoinFromFirestore(string wallet, System.Action<int> callback)
-    {
-        string cleanWallet = wallet.Trim();
-        string url = $"https://firestore.googleapis.com/v1/projects/{projectId}/databases/(default)/documents/Users/{cleanWallet}";
-
-        using (UnityWebRequest request = UnityWebRequest.Get(url))
-        {
-            yield return request.SendWebRequest();
-
-            int coin = 0;
-
-            if (request.result == UnityWebRequest.Result.Success)
-            {
-                string text = request.downloadHandler.text;
-                string coinStr = ExtractValue(text, "coin", "integerValue");
-                if (!string.IsNullOrEmpty(coinStr))
-                    int.TryParse(coinStr, out coin);
-            }
-
-            Debug.Log($"✅ Load coin: {coin}");
-            callback?.Invoke(coin);
-        }
+            Firestore.TryGetPos(Firestore.MapFields(fields, "npcPositions"), npcID, out Vector3 pos);
+            callback(pos);
+        });
     }
 }

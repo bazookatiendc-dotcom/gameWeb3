@@ -1,0 +1,1535 @@
+fileFormatVersion: 2
+guid: fecb6ad935d521b4d96e808b69f0486b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3419921564906000795
+    second: TntGoblin_0
+  - first:
+      213: 4583569106673882659
+    second: TntGoblin_1
+  - first:
+      213: -3505810483742457769
+    second: TntGoblin_2
+  - first:
+      213: 6275351865487501173
+    second: TntGoblin_3
+  - first:
+      213: -2043030243389065269
+    second: TntGoblin_4
+  - first:
+      213: 8327763461874025689
+    second: TntGoblin_5
+  - first:
+      213: 5907625583342384817
+    second: TntGoblin_6
+  - first:
+      213: -1551508023302602224
+    second: TntGoblin_7
+  - first:
+      213: -461186580369957445
+    second: TntGoblin_8
+  - first:
+      213: -4635281798699027642
+    second: TntGoblin_9
+  - first:
+      213: 4696875990962624155
+    second: TntGoblin_10
+  - first:
+      213: -3820394208301474511
+    second: TntGoblin_11
+  - first:
+      213: 6089099898406211482
+    second: TntGoblin_12
+  - first:
+      213: -8441992717072906771
+    second: TntGoblin_13
+  - first:
+      213: -6233178226861711067
+    second: TntGoblin_14
+  - first:
+      213: -7789480100937765398
+    second: TntGoblin_15
+  - first:
+      213: -3233766018431777670
+    second: TntGoblin_16
+  - first:
+      213: 1780521912901466120
+    second: TntGoblin_17
+  - first:
+      213: 5569183553639271391
+    second: TntGoblin_18
+  - first:
+      213: -3006159458462172995
+    second: TntGoblin_19
+  - first:
+      213: 8499978651712597143
+    second: TntGoblin_20
+  - first:
+      213: 7698783983210880346
+    second: TntGoblin_21
+  - first:
+      213: 1413201242587090821
+    second: TntGoblin_22
+  - first:
+      213: 2824120082897135259
+    second: TntGoblin_23
+  - first:
+      213: -3266999965071375428
+    second: TntGoblin_24
+  - first:
+      213: 1758378525108481015
+    second: TntGoblin_25
+  - first:
+      213: 8753270563784369692
+    second: TntGoblin_26
+  - first:
+      213: -8637876665463685155
+    second: TntGoblin_27
+  - first:
+      213: -3494764373426273078
+    second: TntGoblin_28
+  - first:
+      213: 2275869131015054687
+    second: TntGoblin_29
+  - first:
+      213: 4627970287237669208
+    second: TntGoblin_30
+  - first:
+      213: -9222625020094275624
+    second: TntGoblin_31
+  - first:
+      213: 3072767827408010548
+    second: TntGoblin_32
+  - first:
+      213: -3337181558739004774
+    second: TntGoblin_33
+  - first:
+      213: 5388682209381285373
+    second: TntGoblin_34
+  - first:
+      213: 1747772682479736978
+    second: TntGoblin_35
+  - first:
+      213: -5573064182248431672
+    second: TntGoblin_36
+  - first:
+      213: 1977950105068646460
+    second: TntGoblin_37
+  - first:
+      213: -3729725764511749049
+    second: TntGoblin_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: TntGoblin_10
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 262
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b96536324d7ae2140800000000000000
+      internalID: 4696875990962624155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_11
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 262
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13d1b3875bb3bfac0800000000000000
+      internalID: -3820394208301474511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_12
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 262
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9f8e5e9814d08450800000000000000
+      internalID: 6089099898406211482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_13
+      rect:
+        serializedVersion: 2
+        x: 1301
+        y: 262
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de54f66f95408da80800000000000000
+      internalID: -8441992717072906771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_14
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 175
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 521653e6d6d4f79a0800000000000000
+      internalID: -6233178226861711067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_15
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 175
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aed61ae5e1536e390800000000000000
+      internalID: -7789480100937765398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_16
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 175
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7405a080fa5f13d0800000000000000
+      internalID: -3233766018431777670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_17
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 175
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8087a450f3fa5b810800000000000000
+      internalID: 1780521912901466120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_18
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 175
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdbcd9b6fe6b94d40800000000000000
+      internalID: 5569183553639271391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_19
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 175
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db87e2c56e9f746d0800000000000000
+      internalID: -3006159458462172995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_20
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 175
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79cabb58c8df5f570800000000000000
+      internalID: 8499978651712597143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_21
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 175
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5d50c92e3397da60800000000000000
+      internalID: 7698783983210880346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_22
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 175
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f4b8cea03bc9310800000000000000
+      internalID: 1413201242587090821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_23
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 175
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b966128a04a413720800000000000000
+      internalID: 2824120082897135259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_24
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 175
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb305b057d849a2d0800000000000000
+      internalID: -3266999965071375428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_25
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 175
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fb24c9c3f3076810800000000000000
+      internalID: 1758378525108481015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_26
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 175
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c162041733dd97970800000000000000
+      internalID: 8753270563784369692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_27
+      rect:
+        serializedVersion: 2
+        x: 1301
+        y: 175
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddfb66d20f8102880800000000000000
+      internalID: -8637876665463685155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_28
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 88
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac48c34815a108fc0800000000000000
+      internalID: -3494764373426273078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_29
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 88
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f55ed65aae2859f10800000000000000
+      internalID: 2275869131015054687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_30
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 88
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8512dd9c47ad93040800000000000000
+      internalID: 4627970287237669208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_31
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 88
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8df96a46867a20080800000000000000
+      internalID: -9222625020094275624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_32
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 88
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43d37ed0f0aa4aa20800000000000000
+      internalID: 3072767827408010548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_33
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 88
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a929060bd03ffa1d0800000000000000
+      internalID: -3337181558739004774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_34
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 88
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfd73a14be178ca40800000000000000
+      internalID: 5388682209381285373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_35
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 88
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 298165f9ef5514810800000000000000
+      internalID: 1747772682479736978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_36
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 88
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cf11a257af78a2b0800000000000000
+      internalID: -5573064182248431672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_37
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 88
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3030141427137b10800000000000000
+      internalID: 1977950105068646460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_38
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 88
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74ca7a89d2a5d3cc0800000000000000
+      internalID: -3729725764511749049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_00
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 262
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17da4293fb24a3a4d8537f6fae456993
+      internalID: -509637311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_01
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 262
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 138cbce56f2613049a8432b9890992f5
+      internalID: -1348632586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_02
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 262
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75e4cd1e1fc9d7f43906481c062e00c5
+      internalID: -86830803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_03
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 262
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f0cd4e48948f6849bc942555802b663
+      internalID: -1436480649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_04
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 262
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3226b8ce1bbec3b4486db990d08cb97c
+      internalID: 470158783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_05
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 262
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d85cdf413116dd4a99f0d66ace90091
+      internalID: 32106415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_06
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 262
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c70caaec2fbdae4a84d47e1c129f69b
+      internalID: 1402643921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_07
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 262
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae095c950dbc63943a9ca75bc107419e
+      internalID: 987518601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_08
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 262
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6535c79521e4af14386c77b9cb280987
+      internalID: 998324975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_09
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 262
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d201f0115d904447bce0d1a05e7f995
+      internalID: 774204351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_39
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 88
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42cd500b4df20634ea10a7a9c8a1e390
+      internalID: -1351426982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_40
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 88
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afcc1fd7ef75f6c48b4221de40c7eed1
+      internalID: 416562192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_41
+      rect:
+        serializedVersion: 2
+        x: 1301
+        y: 88
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26ad22b439cdf7344b549b5bee01c311
+      internalID: -359275389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_42
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c93ab4c5d105d834cbb5479fe12f7849
+      internalID: -1795170925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_43
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 1
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45940e8743401eb40a9532007a0395c1
+      internalID: 1532436855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_44
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 1
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfa8370c236b1604994420bc39d39ad9
+      internalID: 1304747107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_45
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 1
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 970bd9199e6f94b4d9112185649a68a0
+      internalID: -691061109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_46
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 1
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 591261158b639dd47b6eebfac388efa6
+      internalID: -1718394618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_47
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 1
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4712808dad6cfc44880cda7b9d2a5a1
+      internalID: 1989739645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_48
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 1
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 135ce690f96f81449942966282f99167
+      internalID: -459702865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_49
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 1
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62c427e5e97682d488555f18f94b6a47
+      internalID: -1696318137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_50
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 1
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90491bf6bda97b640b82bdd624909216
+      internalID: 729859052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_51
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 1
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 150ffb9daa3ab5641870ebee1ce980ba
+      internalID: 95898499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_52
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 1
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 418e03888c5f582419851872798a5c86
+      internalID: -99153026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_53
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 1
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 729baedefc38b2f4f821eb56500c78b5
+      internalID: 1309618218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_54
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 1
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fa6693d9f6986b4094cdd11e1c80b4f
+      internalID: 841562821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TntGoblin_55
+      rect:
+        serializedVersion: 2
+        x: 1301
+        y: 1
+        width: 98
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b355372e67161e04b89181ba7a79c197
+      internalID: -235572799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 7df98b7720a37554788aab2f6dd69205
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      TntGoblin_00: -509637311
+      TntGoblin_01: -1348632586
+      TntGoblin_02: -86830803
+      TntGoblin_03: -1436480649
+      TntGoblin_04: 470158783
+      TntGoblin_05: 32106415
+      TntGoblin_06: 1402643921
+      TntGoblin_07: 987518601
+      TntGoblin_08: 998324975
+      TntGoblin_09: 774204351
+      TntGoblin_10: 4696875990962624155
+      TntGoblin_11: -3820394208301474511
+      TntGoblin_12: 6089099898406211482
+      TntGoblin_13: -8441992717072906771
+      TntGoblin_14: -6233178226861711067
+      TntGoblin_15: -7789480100937765398
+      TntGoblin_16: -3233766018431777670
+      TntGoblin_17: 1780521912901466120
+      TntGoblin_18: 5569183553639271391
+      TntGoblin_19: -3006159458462172995
+      TntGoblin_20: 8499978651712597143
+      TntGoblin_21: 7698783983210880346
+      TntGoblin_22: 1413201242587090821
+      TntGoblin_23: 2824120082897135259
+      TntGoblin_24: -3266999965071375428
+      TntGoblin_25: 1758378525108481015
+      TntGoblin_26: 8753270563784369692
+      TntGoblin_27: -8637876665463685155
+      TntGoblin_28: -3494764373426273078
+      TntGoblin_29: 2275869131015054687
+      TntGoblin_30: 4627970287237669208
+      TntGoblin_31: -9222625020094275624
+      TntGoblin_32: 3072767827408010548
+      TntGoblin_33: -3337181558739004774
+      TntGoblin_34: 5388682209381285373
+      TntGoblin_35: 1747772682479736978
+      TntGoblin_36: -5573064182248431672
+      TntGoblin_37: 1977950105068646460
+      TntGoblin_38: -3729725764511749049
+      TntGoblin_39: -1351426982
+      TntGoblin_40: 416562192
+      TntGoblin_41: -359275389
+      TntGoblin_42: -1795170925
+      TntGoblin_43: 1532436855
+      TntGoblin_44: 1304747107
+      TntGoblin_45: -691061109
+      TntGoblin_46: -1718394618
+      TntGoblin_47: 1989739645
+      TntGoblin_48: -459702865
+      TntGoblin_49: -1696318137
+      TntGoblin_50: 729859052
+      TntGoblin_51: 95898499
+      TntGoblin_52: -99153026
+      TntGoblin_53: 1309618218
+      TntGoblin_54: 841562821
+      TntGoblin_55: -235572799
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

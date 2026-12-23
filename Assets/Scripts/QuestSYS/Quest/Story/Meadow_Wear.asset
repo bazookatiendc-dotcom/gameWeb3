@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d46290f93e188894a9a30e55cc82dec2, type: 3}
+  m_Name: Meadow_Wear
+  m_EditorClassIdentifier: Assembly-CSharp::GearObjective
+  description: "M\u1EB7c m\u1ED9t m\xF3n v\u0169 kh\xED"
+  displayText: "M\u1EDF t\xFAi (ph\xEDm B) v\xE0 m\u1EB7c v\u0169 kh\xED"
+  isCompleted: 0
+  goal: 0
+  amount: 1

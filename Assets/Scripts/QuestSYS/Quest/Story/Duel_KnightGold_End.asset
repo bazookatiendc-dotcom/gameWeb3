@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 882732a6e728f554e9774f962e7efa63, type: 3}
+  m_Name: Duel_KnightGold_End
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
+  lines:
+  - speaker: {fileID: 11400000, guid: 91931a86166ba7d4ca92d42170d535cf, type: 2}
+    text: "Ch\xE2n ta... tr\u01B0\u1EE3t tr\xEAn c\xE1t. Kh\xF4ng, \u0111\u1EEBng
+      t\xECm c\u1EDB. Ng\u01B0\u01A1i th\u1EAFng."
+  - speaker: {fileID: 11400000, guid: 91931a86166ba7d4ca92d42170d535cf, type: 2}
+    text: "Ph\xE1p S\u01B0 gi\u1EEF t\xEAn b\u1ECDn ta trong ng\u1ECDn l\u1EEDa \u1EDF
+      \u0111i\u1EC7n. Con Minotaur ph\xEDa sau canh kh\xF3a v\xE0o r\u1EEBng."
+  - speaker: {fileID: 11400000, guid: 91931a86166ba7d4ca92d42170d535cf, type: 2}
+    text: "Ng\u01B0\u1EDDi k\u1EBF ti\u1EBFp l\xE0 Sao H\xF4m. \u0110\u1EEBng tin
+      m\u1EAFt m\xECnh khi \u0111\u1EA5u v\u1EDBi h\u1EAFn."

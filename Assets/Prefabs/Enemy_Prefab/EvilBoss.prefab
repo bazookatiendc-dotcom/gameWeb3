@@ -374,6 +374,13 @@ GameObject:
   - component: {fileID: 6102926055068004944}
   - component: {fileID: 8328960699858227503}
   - component: {fileID: 8963322591601269434}
+  - component: {fileID: 7418014476486108946}
+  - component: {fileID: 8293858175733950317}
+  - component: {fileID: 2811202438647589406}
+  - component: {fileID: 5603213479503478524}
+  - component: {fileID: 8768879884256381266}
+  - component: {fileID: 5393028201352773355}
+  - component: {fileID: 3316764240146726411}
   m_Layer: 6
   m_Name: EvilBoss
   m_TagString: Untagged
@@ -538,18 +545,26 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f733b8b1ed030e846bca50ca6bbe1de4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NormalEnemy
+  species: evil
+  displayName: "Ph\xE1p S\u01B0 L\u1EEDa"
+  level: 15
+  elite: 1
+  boss: 1
   player: {fileID: 0}
   detectionRange: 6
   attackRange: 4
   moveSpeed: 3
+  keepDistance: 0
+  knockbackResistance: 1
+  deathFx: {fileID: 11400000, guid: a84697ac45308494e87d7795cca70b71, type: 2}
   showAttackGizmos: 1
   hpBarFill: {fileID: 2519312264586143279}
-  maxHealth: 300
-  attackDamage: 10
+  maxHealth: 51000
+  attackDamage: 1000
   attackCooldown: 1.5
   defense: 20
-  exp: 10
-  coin: 10
+  exp: 500
+  coin: 2000
 --- !u!114 &8963322591601269434
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -565,3 +580,195 @@ MonoBehaviour:
   itemDatabase: {fileID: 0}
   armorPrefab: {fileID: 5174251243474736721, guid: 7cde3018336cf5340a12b3d76ff7821c, type: 3}
   dropChance: 50
+--- !u!114 &7418014476486108946
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8731996451538573884}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4d2241ef2a7a9bd43800e41fbe908d00, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProjectileSkill
+  minRange: 2
+  maxRange: 8
+  cooldown: 6
+  minPhase: 0
+  castTime: 0.6
+  damageMultiplier: 1
+  sfx: 9
+  projectile: {fileID: 11400000, guid: c86657813bcccbb4b85592bd88fe4a22, type: 2}
+  impact: {fileID: 11400000, guid: edac1255aa37b1f4bb6f922684e80adf, type: 2}
+  count: 5
+  spread: 60
+  interval: 0
+  speed: 7
+  range: 10
+  radius: 0.4
+  scale: 1.4
+--- !u!114 &8293858175733950317
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8731996451538573884}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 06033ddf6b105d54c81c6ab0c20a0a4f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SlamSkill
+  minRange: 0
+  maxRange: 8
+  cooldown: 11
+  minPhase: 0
+  castTime: 0.9
+  damageMultiplier: 2
+  sfx: 10
+  telegraph: {fileID: 11400000, guid: 1e371bf5c2653c943aef522cc6644cc9, type: 2}
+  explosion: {fileID: 11400000, guid: a84697ac45308494e87d7795cca70b71, type: 2}
+  radius: 1.5
+  atPlayer: 1
+  strikes: 7
+  interval: 0.28
+  scatter: 3.2
+  shake: 0.22
+  selfDestruct: 0
+--- !u!114 &2811202438647589406
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8731996451538573884}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0c75269d4b7323d428da705d65f675dd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LootDropper
+  loot:
+  - itemId: mat_core
+    chance: 1
+    min: 1
+    max: 2
+  - itemId: holy_cross
+    chance: 0.2
+    min: 1
+    max: 1
+  - itemId: holy_shield
+    chance: 0.12
+    min: 1
+    max: 1
+  - itemId: fire_sword
+    chance: 0.25
+    min: 1
+    max: 1
+--- !u!114 &5603213479503478524
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8731996451538573884}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 777baf2ab46da07439f3627e2705812c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LaneSkill
+  minRange: 0
+  maxRange: 9
+  cooldown: 9
+  minPhase: 0
+  castTime: 0.75
+  damageMultiplier: 1.6
+  sfx: 10
+  blast: {fileID: 11400000, guid: db7d1f019939b9e4badf29d08c77a9d8, type: 2}
+  color: {r: 1, g: 1, b: 1, a: 1}
+  lift: 1.6
+  blastScale: 1
+  length: 10
+  halfWidth: 0.75
+  lanes: 3
+  fan: 28
+  travel: 0.05
+--- !u!114 &8768879884256381266
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8731996451538573884}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 024b057d84000eb4990c4fcd7b4f074d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BlinkSkill
+  minRange: 0
+  maxRange: 10
+  cooldown: 12
+  minPhase: 1
+  castTime: 0.35
+  damageMultiplier: 1.4
+  sfx: 8
+  behind: 1.4
+  delay: 0.55
+  radius: 2.2
+  repeats: 2
+  color: {r: 1, g: 0.45, b: 0.2, a: 1}
+--- !u!114 &5393028201352773355
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8731996451538573884}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a6d010f762367c944aab83e4a5df1af3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RingShotSkill
+  minRange: 0
+  maxRange: 10
+  cooldown: 13
+  minPhase: 1
+  castTime: 0.7
+  damageMultiplier: 0.8
+  sfx: 9
+  projectile: {fileID: 11400000, guid: c86657813bcccbb4b85592bd88fe4a22, type: 2}
+  impact: {fileID: 11400000, guid: edac1255aa37b1f4bb6f922684e80adf, type: 2}
+  count: 12
+  waves: 4
+  twist: 11
+  interval: 0.4
+  speed: 5.2
+  range: 11
+  radius: 0.35
+  scale: 1.2
+  color: {r: 0, g: 0, b: 0, a: 0}
+--- !u!114 &3316764240146726411
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8731996451538573884}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 83a3e14a87be1ec47be819a871fe6b06, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SummonSkill
+  minRange: 0
+  maxRange: 12
+  cooldown: 22
+  minPhase: 2
+  castTime: 0.8
+  damageMultiplier: 1.5
+  sfx: 6
+  minion: {fileID: 5605993150780607968, guid: 0477d054017802347b27b134ed19227c, type: 3}
+  count: 3
+  maxAlive: 3
+  hpPortion: 0.03
+  damagePortion: 0.35
+  color: {r: 1, g: 0.5, b: 0.2, a: 1}

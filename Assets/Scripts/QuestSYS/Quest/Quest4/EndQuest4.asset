@@ -14,4 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
   lines:
   - speaker: {fileID: 11400000, guid: 1d95eb2cb98893f4aac48af4a001c2e5, type: 2}
-    text: Bye!
+    text: "B\xE0n th\u1EDD trong \u0111i\u1EC7n v\u1EABn g\u1ECDi \u0111\u01B0\u1EE3c
+      c\xE1i b\xF3ng c\u1EE7a h\u1EAFn. B\u1ED1n hi\u1EC7p s\u0129 c\u0169ng \u0111ang
+      \u0111\u1EE3i c\u1EADu t\xE1i \u0111\u1EA5u \u0111\u1EA5y."

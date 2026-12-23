@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8776e9ac0ffaf5f4c840ce7873093adf, type: 3}
+  m_Name: Forest_Start
+  m_EditorClassIdentifier: Assembly-CSharp::TalkObjective
+  description: "G\u1EB7p th\u1EE3 s\u0103n L\xE2m"
+  displayText: "G\u1EB7p th\u1EE3 s\u0103n L\xE2m \u1EDF \u0111\u1EA7u c\u1EA7u ph\xEDa
+    \u0111\xF4ng \u0110\u1ED3ng C\u1ECF"
+  isCompleted: 0
+  npcID: npc5
+  dialogueToPlay:
+  - {fileID: 11400000, guid: 2e6b2697270a9ff41bea7474eeecdc44, type: 2}

@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: EndQuest
   m_EditorClassIdentifier: Assembly-CSharp::TalkObjective
   description: "N\xF3i chuy\u1EC7n v\u1EDBi Dien sau khi danh bai Evil"
+  displayText: "Quay v\u1EC1 g\u1EB7p Dien"
   isCompleted: 0
   npcID: npc4
   dialogueToPlay:

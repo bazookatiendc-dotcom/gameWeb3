@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: KillEnemy1
   m_EditorClassIdentifier: Assembly-CSharp::KillObjective
   description: "\u0110\xE1nh b\u1EA1i 1 qu\xE1i v\u1EADt"
+  displayText: "H\u1EA1 \u0110\u1EA7u L\u0129nh Goblin"
   isCompleted: 0
   targetEnemyInstanceID: monster_quest2_1
   requiredAmount: 1

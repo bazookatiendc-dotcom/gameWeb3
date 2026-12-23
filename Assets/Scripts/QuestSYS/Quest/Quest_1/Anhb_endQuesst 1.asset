@@ -14,6 +14,16 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
   lines:
   - speaker: {fileID: 11400000, guid: e16e4dc24771dd84a864600aafd1ce26, type: 2}
-    text: "\u0110\xE2y l\xE0 qu\xE0 ch\xE0o m\u1EEBng,"
+    text: "B\u1ED1n hi\u1EC7p s\u0129 canh \u0111\u01B0\u1EDDng t\u1EF1 g\u1ECDi
+      m\xECnh l\xE0 Sao Mai, M\u1EB7t Tr\u1EDDi, Sao H\xF4m v\xE0 B\xF3ng \u0110\xEAm."
   - speaker: {fileID: 11400000, guid: e16e4dc24771dd84a864600aafd1ce26, type: 2}
-    text: "Mong ng\xE0i nh\u1EADn l\u1EA5y!"
+    text: "M\u1ED9t n\u0103m tr\u01B0\u1EDBc, h\u1ECD c\xF2n l\xE0 b\u1ED1n k\u1EF5
+      s\u0129 gi\u1ECFi nh\u1EA5t c\u1EE7a Guild. Gi\u1EDD h\u1ECD ch\u1EB7n \u0111\u01B0\u1EDDng
+      ch\xEDnh ng\u01B0\u1EDDi m\xECnh."
+  - speaker: {fileID: 11400000, guid: b98ef66264c37f74a9afd116c4a03bb2, type: 2}
+    text: "Nghe ch\u01B0a? B\u1ED1n ng\u01B0\u1EDDi \u0111\xF3. C\xF2n anh th\xEC
+      c\xF3 c\xE1i v\xE1 m\xFAc canh."
+  - speaker: {fileID: 11400000, guid: e16e4dc24771dd84a864600aafd1ce26, type: 2}
+    text: "C\u1EA7m thanh ki\u1EBFm g\u1ED7 n\xE0y \u0111i. \u0110\xE1nh li\u1EC1n
+      ba nh\xE1t, nh\xE1t cu\u1ED1i m\u1EA1nh nh\u1EA5t. Th\u1EA5y d\u1EA5u ch\u1EA5m
+      than th\xEC n\xE9 b\u1EB1ng Space."

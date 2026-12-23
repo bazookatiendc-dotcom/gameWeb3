@@ -25,7 +25,7 @@ public class NPC_Talk : MonoBehaviour
 
     private void OnDisable()
     {
-        if (interaction != null)
+        if (interaction != null && interaction.gameObject.activeInHierarchy)
             interaction.Play("close");
     }
 
@@ -33,7 +33,9 @@ public class NPC_Talk : MonoBehaviour
     {
         if (Input.GetKeyDown(KeyCode.F))
         {
-            questGiver.OnPlayerTalk();
+            // Đang nói chuyện thì F là sang câu tiếp, không bắt đầu lại từ đầu
+            if (DialogueManager.instance.isDialogueActive) DialogueManager.instance.AdvanceDialogue();
+            else questGiver.OnPlayerTalk();
         }
     }
 }

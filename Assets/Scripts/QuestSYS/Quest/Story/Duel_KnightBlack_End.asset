@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 882732a6e728f554e9774f962e7efa63, type: 3}
+  m_Name: Duel_KnightBlack_End
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
+  lines:
+  - speaker: {fileID: 11400000, guid: a52b95f3d987c4643aff13352a0f4223, type: 2}
+    text: "\u0110\u1EEBng... \u0111\u1EEBng \u0111\xE1nh n\u1EEFa. Em xin l\u1ED7i!"
+  - speaker: {fileID: 11400000, guid: b98ef66264c37f74a9afd116c4a03bb2, type: 2}
+    text: "B\xEAn trong m\u1EB7t n\u1EA1 l\xE0... m\u1ED9t \u0111\u1EE9a tr\u1EBB?"
+  - speaker: {fileID: 11400000, guid: a52b95f3d987c4643aff13352a0f4223, type: 2}
+    text: "\xD4ng \u1EA5y b\u1EAFt em \u0111\u1ED9i c\xE1i n\xE0y \u0111\u1EC3 kh\xF4ng
+      ai d\xE1m t\u1EDBi g\u1EA7n. T\xEAn em c\u0169ng b\u1ECB \u0111\u1ED1t r\u1ED3i."
+  - speaker: {fileID: 11400000, guid: 74ff79ffe05808b42b97eed64edc1a63, type: 2}
+    text: "Ra ngo\xE0i \u0111\u1EE3i anh. Anh v\xE0o l\u1EA5y l\u1EA1i t\xEAn cho
+      t\u1EA5t c\u1EA3 m\u1ECDi ng\u01B0\u1EDDi."

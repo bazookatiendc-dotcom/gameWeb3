@@ -14,4 +14,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
   lines:
   - speaker: {fileID: 11400000, guid: e16e4dc24771dd84a864600aafd1ce26, type: 2}
-    text: "\u0110\xE2y l\xE0 l\xE0ng c\u1EE7a ch\xFAng t\xF4i!"
+    text: "\u0110\xE2y l\xE0 L\xE0ng Gi\xF3. Trong l\xE0ng c\xF3 th\u01B0\u01A1ng
+      nh\xE2n, th\u1EE3 r\xE8n v\xE0 b\u1EA3ng truy n\xE3, b\u1EA5m K \u0111\u1EC3
+      xem."
+  - speaker: {fileID: 11400000, guid: b98ef66264c37f74a9afd116c4a03bb2, type: 2}
+    text: "H\u1ECFi anh ta ch\u1ED7 r\u1EEDa b\xE1t \u0111i, ch\u1EAFc anh ta th\u1EA1o
+      h\u01A1n."
+  - speaker: {fileID: 11400000, guid: e16e4dc24771dd84a864600aafd1ce26, type: 2}
+    text: "L\xEAn tr\xEAn n\xE0y, t\xF4i c\xF3 th\u1EE9 mu\u1ED1n \u0111\u01B0a cho
+      ng\xE0i."

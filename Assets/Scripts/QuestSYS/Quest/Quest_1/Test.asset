@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: Test
   m_EditorClassIdentifier: Assembly-CSharp::ReachLocationObjective
   description: "\u0110i \u0111\u1EBFn ch\u1ED7 Anhb"
+  displayText: "Theo Anhb l\xEAn tr\xEAn"
   isCompleted: 0
   targetPosition: {x: -16, y: 5, z: 0}
   radius: 4

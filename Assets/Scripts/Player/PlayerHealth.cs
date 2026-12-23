@@ -1,14 +1,24 @@
-﻿using System.Collections;
-using TMPro;
+using System.Collections;
 using UnityEngine;
 
 public class PlayerHealth : MonoBehaviour
 {
     public static PlayerHealth instance;
-    public TextMeshProUGUI hp;
-    public TextMeshProUGUI mana;
-    public TextMeshProUGUI lv;
-    public TextMeshProUGUI exp;
+
+    [Header("Hồi phục")]
+    [SerializeField] private float healInterval = 2f;
+    [SerializeField, Tooltip("Cứ ngần này giây hồi 2% mana, ít nhất 1")] private float manaInterval = 5f;
+
+    // Dù giáp cao tới đâu, đòn trúng vẫn mất ít nhất 20% sức đánh của quái (và không dưới 10, trừ khi quái yếu hơn)
+    private const float MinDamage = 10f;
+    private const float MinDamageRatio = 0.2f;
+
+    public bool IsDead { get; private set; }
+    public bool IsInvulnerable => Time.time < invulnerableUntil;
+
+    private float invulnerableUntil;
+    private float perfectUntil;
+    private SpriteRenderer body;
 
     private void Awake()
     {
@@ -22,6 +32,7 @@ public class PlayerHealth : MonoBehaviour
             Destroy(gameObject);
             return;
         }
+        body = GetComponent<SpriteRenderer>();
         StartCoroutine(WaitForPlayerStats());
     }
 
@@ -35,54 +46,93 @@ public class PlayerHealth : MonoBehaviour
         StartCoroutine(PassiveMana());
     }
 
-    // Hồi máu mỗi 2s, lượng hồi = currentHp / 100
+    // Lượng hồi = 1% máu tối đa, ít nhất 4
     IEnumerator PassiveHeal()
     {
+        var wait = new WaitForSeconds(healInterval);
         while (true)
         {
-            yield return new WaitForSeconds(2f);
+            yield return wait;
+            var stats = PlayerStats.Instance;
+            if (IsDead || stats == null || stats.currentHp >= stats.MaxHp) continue;
 
-            // healAmount là int (không còn float)
-            int healAmount = Mathf.Max(Mathf.FloorToInt(PlayerStats.Instance.currentHp / 100f),4);
-
-            PlayerStats.Instance.currentHp = Mathf.Min(
-                PlayerStats.Instance.currentHp + healAmount,
-                PlayerStats.Instance.maxHp
-            );
+            stats.currentHp = Mathf.Min(stats.currentHp + Mathf.Max(Mathf.FloorToInt(stats.MaxHp / 100f), 4), stats.MaxHp);
             UpdateUI();
         }
     }
+
     IEnumerator PassiveMana()
     {
+        var wait = new WaitForSeconds(manaInterval);
         while (true)
         {
-            yield return new WaitForSeconds(60f);
-            PlayerStats.Instance.currentMana = Mathf.Min(
-               PlayerStats.Instance.currentMana + 1,
-               PlayerStats.Instance.maxMana
-            );
+            yield return wait;
+            var stats = PlayerStats.Instance;
+            // Bình mana cho phép vượt mức tối đa, nên chỉ hồi khi đang thiếu chứ không cắt phần dư
+            if (stats == null || stats.currentMana >= stats.MaxMana) continue;
+
+            stats.currentMana = Mathf.Min(stats.currentMana + Mathf.Max(1f, Mathf.Floor(stats.MaxMana / 50f)), stats.MaxMana);
             UpdateUI();
         }
     }
-    public void TakeDame(int dmg)
+
+    public bool TrySpendMana(float amount)
     {
-        float currentDMG = dmg - PlayerStats.Instance.defense;
-        if (currentDMG <= 0) currentDMG = 10;
-        PlayerStats.Instance.currentHp -= currentDMG;
-        if(PlayerStats.Instance.currentHp <= 0)
+        if (PlayerStats.Instance.currentMana < amount) return false;
+        PlayerStats.Instance.currentMana -= amount;
+        UpdateUI();
+        return true;
+    }
+
+    public void MakeInvulnerable(float seconds) => invulnerableUntil = Mathf.Max(invulnerableUntil, Time.time + seconds);
+
+    /// <summary>Đòn nào chạm vào nhân vật trong khoảng này thì tính là né hoàn hảo.</summary>
+    public void OpenPerfectWindow(float seconds) => perfectUntil = Time.time + seconds;
+
+    /// <summary>Trả về false nếu đòn không có tác dụng (đang lướt, đang hồi sinh).</summary>
+    public bool TakeHit(float dmg)
+    {
+        // Đang nói chuyện thì không né được, nên quái gần đó cũng không đánh trúng
+        if (DialogueManager.instance != null && DialogueManager.instance.isDialogueActive) return false;
+        if (IsDead || PlayerStats.Instance == null) return false;
+        if (IsInvulnerable)
         {
+            if (Time.time < perfectUntil)
+            {
+                perfectUntil = 0f;
+                BattleState.Instance?.OnPerfectDodge();
+            }
+            return false;
+        }
+
+        float least = Mathf.Max(Mathf.Min(MinDamage, dmg), dmg * MinDamageRatio);
+        float finalDamage = Mathf.Round(Mathf.Max(dmg - PlayerStats.Instance.Defense, least));
+        PlayerStats.Instance.currentHp = Mathf.Max(0f, PlayerStats.Instance.currentHp - finalDamage);
+
+        DamagePopupPool.Instance?.ShowDamage((int)finalDamage, transform.position + Vector3.up * 0.5f, DamagePopup.PlayerHit);
+        AudioManager.Instance?.PlaySFX(Sfx.PlayerHurt);
+        GameFeel.Flash(body);
+        GameFeel.Shake(0.2f, 0.2f);
+        ScreenMood.Hurt(finalDamage / Mathf.Max(1f, PlayerStats.Instance.MaxHp));
+        Sparks.Burst(transform.position, Vector2.zero, new Color(1f, 0.2f, 0.2f), 8, 5f);
+        BattleState.Instance?.OnHurt();
+
+        if (PlayerStats.Instance.currentHp <= 0f)
+        {
+            IsDead = true;
             PlayerStats.Instance.PlayerDead();
         }
         UpdateUI();
+        return true;
     }
 
-    public void UplevelInformationUI() => UpdateUI();
-
-    public void UpdateUI()
+    public void Revive()
     {
-        hp.text = "HP: " + PlayerStats.Instance.currentHp + "/" + PlayerStats.Instance.maxHp;
-        mana.text = "Mana: " + PlayerStats.Instance.currentMana + "/" + PlayerStats.Instance.maxMana;
-        lv.text = "Lv:" + PlayerStats.Instance.level;
-        exp.text = "EXP: " + PlayerStats.Instance.currentExp + "/" + PlayerStats.Instance.requiredExp;
+        PlayerStats.Instance.currentHp = PlayerStats.Instance.MaxHp;
+        IsDead = false;
+        MakeInvulnerable(2f);
+        UpdateUI();
     }
+
+    public void UpdateUI() => HudUI.Instance?.Refresh();
 }

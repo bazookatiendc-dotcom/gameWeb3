@@ -1,0 +1,1676 @@
+fileFormatVersion: 2
+guid: 30e297195b179fc41931022fcb3027f9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1954855922380054312
+    second: Hero_black_0
+  - first:
+      213: -8170842017140335887
+    second: Hero_black_1
+  - first:
+      213: -6894340807527983023
+    second: Hero_black_2
+  - first:
+      213: 7967149956849813922
+    second: Hero_black_3
+  - first:
+      213: 4503494785546928147
+    second: Hero_black_4
+  - first:
+      213: 7486168127718257917
+    second: Hero_black_5
+  - first:
+      213: 5910312043757719915
+    second: Hero_black_6
+  - first:
+      213: -6438154682061876827
+    second: Hero_black_7
+  - first:
+      213: -8860564336506988562
+    second: Hero_black_8
+  - first:
+      213: 9121954950029536630
+    second: Hero_black_9
+  - first:
+      213: 3346334019605814887
+    second: Hero_black_10
+  - first:
+      213: 6107613632993817360
+    second: Hero_black_11
+  - first:
+      213: 318723934683108386
+    second: Hero_black_12
+  - first:
+      213: 5836088606810342651
+    second: Hero_black_13
+  - first:
+      213: 8990096435941423305
+    second: Hero_black_14
+  - first:
+      213: -5656058172727131493
+    second: Hero_black_15
+  - first:
+      213: -7329062172065296114
+    second: Hero_black_16
+  - first:
+      213: 2577922636107643805
+    second: Hero_black_17
+  - first:
+      213: 3034066624669759900
+    second: Hero_black_18
+  - first:
+      213: 4722084344634632196
+    second: Hero_black_19
+  - first:
+      213: 6111369841244443576
+    second: Hero_black_20
+  - first:
+      213: -7939527268989939637
+    second: Hero_black_21
+  - first:
+      213: 4017263084290765658
+    second: Hero_black_22
+  - first:
+      213: 7277769287509633772
+    second: Hero_black_23
+  - first:
+      213: -3033353729929512825
+    second: Hero_black_24
+  - first:
+      213: 8726429962888425354
+    second: Hero_black_25
+  - first:
+      213: 7019106702659145592
+    second: Hero_black_26
+  - first:
+      213: 517277719278472947
+    second: Hero_black_27
+  - first:
+      213: -1595779954145477745
+    second: Hero_black_28
+  - first:
+      213: -9002208067344499507
+    second: Hero_black_29
+  - first:
+      213: 1885515089452252496
+    second: Hero_black_30
+  - first:
+      213: 2773700531440298856
+    second: Hero_black_31
+  - first:
+      213: -8603602397531694379
+    second: Hero_black_32
+  - first:
+      213: -7650987784408539968
+    second: Hero_black_33
+  - first:
+      213: 6862566221751675812
+    second: Hero_black_34
+  - first:
+      213: -4531664159738020691
+    second: Hero_black_35
+  - first:
+      213: -3638042383382928295
+    second: Hero_black_36
+  - first:
+      213: -2669345066835581636
+    second: Hero_black_37
+  - first:
+      213: 3819490442879918677
+    second: Hero_black_38
+  - first:
+      213: -2948863773814803688
+    second: Hero_black_39
+  - first:
+      213: 6886393956671964809
+    second: Hero_black_40
+  - first:
+      213: -7816206215350013
+    second: Hero_black_41
+  - first:
+      213: -1908561242138341416
+    second: Hero_black_42
+  - first:
+      213: 5450845766526834551
+    second: Hero_black_43
+  - first:
+      213: 3036483268429050624
+    second: Hero_black_44
+  - first:
+      213: 5456075597999026221
+    second: Hero_black_45
+  - first:
+      213: -3573424787289937065
+    second: Hero_black_46
+  - first:
+      213: -6451859713363222240
+    second: Hero_black_47
+  - first:
+      213: -7560528395609228960
+    second: Hero_black_48
+  - first:
+      213: 3375900310500670148
+    second: Hero_black_49
+  - first:
+      213: -3207818342554146463
+    second: Hero_black_50
+  - first:
+      213: -239544747731047114
+    second: Hero_black_51
+  - first:
+      213: -5800174544281264710
+    second: Hero_black_52
+  - first:
+      213: 5875477596859906317
+    second: Hero_black_53
+  - first:
+      213: -6427445185372427987
+    second: Hero_black_54
+  - first:
+      213: 7351086964647014943
+    second: Hero_black_55
+  - first:
+      213: 4426593581966589781
+    second: Hero_black_56
+  - first:
+      213: -563045842878553875
+    second: Hero_black_57
+  - first:
+      213: -7842316268483853255
+    second: Hero_black_58
+  - first:
+      213: 4552807383178580392
+    second: Hero_black_59
+  - first:
+      213: -8517267138488093217
+    second: Hero_black_60
+  - first:
+      213: 6495235081919245765
+    second: Hero_black_61
+  - first:
+      213: -229457514587822186
+    second: Hero_black_62
+  - first:
+      213: -4957993548556380999
+    second: Hero_black_63
+  - first:
+      213: -6323413500345472255
+    second: Hero_black_64
+  - first:
+      213: -7885655460662903008
+    second: Hero_black_65
+  - first:
+      213: -8869960494423348219
+    second: Hero_black_66
+  - first:
+      213: 849860913577090657
+    second: Hero_black_67
+  - first:
+      213: 7978796373771282759
+    second: Hero_black_68
+  - first:
+      213: -4041436933752612208
+    second: Hero_black_69
+  - first:
+      213: -3284018735725790470
+    second: Hero_black_70
+  - first:
+      213: -4002857525437830438
+    second: Hero_black_71
+  - first:
+      213: 3780874613422736010
+    second: Hero_black_72
+  - first:
+      213: -3753312146688278951
+    second: Hero_black_73
+  - first:
+      213: -5629075699252907630
+    second: Hero_black_74
+  - first:
+      213: -8072832665801173386
+    second: Hero_black_75
+  - first:
+      213: 8967956803439908429
+    second: Hero_black_76
+  - first:
+      213: 8211998485446896722
+    second: Hero_black_77
+  - first:
+      213: 702944922743786031
+    second: Hero_black_78
+  - first:
+      213: -6257821229993376108
+    second: Hero_black_79
+  - first:
+      213: -1463281586515069698
+    second: Hero_black_80
+  - first:
+      213: -8565197963517598699
+    second: Hero_black_81
+  - first:
+      213: 6862521046331200643
+    second: Hero_black_82
+  - first:
+      213: -2367382404084032187
+    second: Hero_black_83
+  - first:
+      213: -8798308747975472965
+    second: Hero_black_84
+  - first:
+      213: -4416965136895510835
+    second: Hero_black_85
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Hero_black_00
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 104
+        width: 39
+        height: 45
+      alignment: 9
+      pivot: {x: 0.34615386, y: 0.47555557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c9a563f18e6b2c4da6e23157c777e7c
+      internalID: 305669611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_01
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 104
+        width: 37
+        height: 45
+      alignment: 9
+      pivot: {x: 0.3108108, y: 0.47555557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d327bfdd0b95504eb022ec7b934294a
+      internalID: 1579053003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_02
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 104
+        width: 34
+        height: 45
+      alignment: 9
+      pivot: {x: 0.25, y: 0.47555557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccba585f3e34a2347b9f0cc49ac8de19
+      internalID: -195490531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_03
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 106
+        width: 33
+        height: 43
+      alignment: 9
+      pivot: {x: 0.22727273, y: 0.4976744}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55df665a32cb1a34a83c033b25321e53
+      internalID: -1111322990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_04
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 106
+        width: 34
+        height: 43
+      alignment: 9
+      pivot: {x: 0.22058824, y: 0.4976744}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da208062750430644ab941c8f698110a
+      internalID: -812366123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_05
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 54
+        width: 37
+        height: 43
+      alignment: 9
+      pivot: {x: 0.2837838, y: 0.4976744}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8ab658c909a31c438cca68ae5e56914
+      internalID: -1796078546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_06
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 105
+        width: 39
+        height: 44
+      alignment: 9
+      pivot: {x: 0.32051283, y: 0.48636365}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e773729cc4dc3848afe275a00e5a218
+      internalID: -857318512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_07
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 105
+        width: 39
+        height: 44
+      alignment: 9
+      pivot: {x: 0.32051283, y: 0.48636365}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a9a592055eaece40a94386e1fd76c53
+      internalID: -3768008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_08
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 104
+        width: 40
+        height: 45
+      alignment: 9
+      pivot: {x: 0.3375, y: 0.47555557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49fac38a04734ad479e196a082371d63
+      internalID: -449194321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_09
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 104
+        width: 39
+        height: 45
+      alignment: 9
+      pivot: {x: 0.34615386, y: 0.47555557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9e7bd8f0c84fc242a8189776e184231
+      internalID: -864290336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_10
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 56
+        width: 52
+        height: 41
+      alignment: 9
+      pivot: {x: 0.52884614, y: 0.5219512}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f03ecbfcb74bb3b40894cf02f9a516eb
+      internalID: 3346334019605814887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_11
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 15
+        width: 53
+        height: 37
+      alignment: 9
+      pivot: {x: 0.5377358, y: 0.55135137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf62069b5ef5e094e9e17b12bda7fa5e
+      internalID: 6107613632993817360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_12
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 15
+        width: 51
+        height: 37
+      alignment: 9
+      pivot: {x: 0.5392157, y: 0.5783784}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c590f40337674e34a901d06f9a6dcca2
+      internalID: 318723934683108386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_13
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 12
+        width: 53
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5566038, y: 0.535}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3067ea0ee5dd7041a86611b33870cd4
+      internalID: 5836088606810342651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_14
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 56
+        width: 57
+        height: 41
+      alignment: 9
+      pivot: {x: 0.51754385, y: 0.5219512}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f032147a912d09245af736dfae16f45b
+      internalID: 8990096435941423305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_15
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 12
+        width: 58
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5086207, y: 0.535}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3558ff282cb2f84ebe97946dda3a77e
+      internalID: -5656058172727131493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_16
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 16
+        width: 55
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5388889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91bd14748bb0060439acbcaaaca6a53e
+      internalID: -7329062172065296114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_17
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 13
+        width: 54
+        height: 39
+      alignment: 9
+      pivot: {x: 0.5092593, y: 0.548718}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da1e7d8704c000c409473e77dabcc6e4
+      internalID: 2577922636107643805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_18
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 104
+        width: 33
+        height: 45
+      alignment: 9
+      pivot: {x: 0.43939394, y: 0.47555557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ded9e8c17e08ad64dbb4b5f4146d9043
+      internalID: 3034066624669759900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_19
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 54
+        width: 69
+        height: 43
+      alignment: 9
+      pivot: {x: 0.8768116, y: 0.4976744}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e16b894a849f1e8469b5eb8fa45c2539
+      internalID: 4722084344634632196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_20
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 54
+        width: 64
+        height: 43
+      alignment: 9
+      pivot: {x: 0.9296875, y: 0.4976744}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5814ea854b6fd224a996bdc33e3b6646
+      internalID: 6111369841244443576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_21
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 54
+        width: 60
+        height: 43
+      alignment: 9
+      pivot: {x: 0.90833336, y: 0.4976744}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d572758064be2c944ba49bee8f69bd4d
+      internalID: -7939527268989939637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_22
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 161
+        width: 72
+        height: 52
+      alignment: 9
+      pivot: {x: 0.25694445, y: 0.41153845}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d48622dd52c0c242802a0e212f900a2
+      internalID: 4017263084290765658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_23
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 102
+        width: 69
+        height: 47
+      alignment: 9
+      pivot: {x: 0.557971, y: 0.45531914}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 620135ffb7ddcac4e9e0b902acd1d1d7
+      internalID: 7277769287509633772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_24
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 154
+        width: 66
+        height: 59
+      alignment: 9
+      pivot: {x: 0.18939394, y: 0.36271188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88198073614d60a4b9a218de04220b59
+      internalID: -3033353729929512825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_25
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 102
+        width: 43
+        height: 47
+      alignment: 9
+      pivot: {x: 0.5232558, y: 0.45531914}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ecf47d8865aae64eb3a167032368781
+      internalID: 8726429962888425354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_26
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 158
+        width: 41
+        height: 55
+      alignment: 9
+      pivot: {x: 0.47560975, y: 0.3890909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e12485b8e258f9b4eb35a83d3783716f
+      internalID: 7019106702659145592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_27
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 151
+        width: 114
+        height: 62
+      alignment: 9
+      pivot: {x: 0.50438595, y: 0.36129034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79a66477ffc57894787f86a13111a7db
+      internalID: 517277719278472947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_28
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 152
+        width: 58
+        height: 61
+      alignment: 9
+      pivot: {x: 0.92241377, y: 0.35081968}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61b1887805ebe0c4ab8d30af3bf847f7
+      internalID: -1595779954145477745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_29
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 245
+        width: 119
+        height: 70
+      alignment: 9
+      pivot: {x: 0.5588235, y: 0.30571428}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d51a65d769d2821469867285e8660072
+      internalID: -9002208067344499507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_30
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 152
+        width: 63
+        height: 61
+      alignment: 9
+      pivot: {x: 0.8174603, y: 0.35081968}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a217e90e465a5d547a8f8425f2dcf5f4
+      internalID: 1885515089452252496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_31
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 238
+        width: 119
+        height: 77
+      alignment: 9
+      pivot: {x: 0.6344538, y: 0.27792206}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd85f535d2f6bde4581c7cc601d08b91
+      internalID: 2773700531440298856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_32
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 152
+        width: 56
+        height: 61
+      alignment: 9
+      pivot: {x: 0.91964287, y: 0.35081968}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a969e61672590be45aeade04c9b735c6
+      internalID: -8603602397531694379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_33
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 241
+        width: 38
+        height: 74
+      alignment: 9
+      pivot: {x: 0.8815789, y: 0.2891892}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6872c1e92392a9642b40a15986483bad
+      internalID: -7650987784408539968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_34
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 240
+        width: 35
+        height: 75
+      alignment: 9
+      pivot: {x: 0.87142855, y: 0.28533334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb110da97c888db44b73cbeaa9ce5a42
+      internalID: 6862566221751675812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_35
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 158
+        width: 57
+        height: 55
+      alignment: 9
+      pivot: {x: 0.92105263, y: 0.3890909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc0892b55257c0d46ab32d4aa899a294
+      internalID: -4531664159738020691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_36
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 217
+        width: 129
+        height: 98
+      alignment: 9
+      pivot: {x: 0.44573644, y: 0.21836735}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4a7a7757518fac4c988613e0c1ba802
+      internalID: -3638042383382928295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_37
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 99
+        width: 80
+        height: 50
+      alignment: 9
+      pivot: {x: 0.29375, y: 0.428}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d377f76195acf26459cf756f96eec808
+      internalID: -2669345066835581636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_38
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 215
+        width: 127
+        height: 100
+      alignment: 9
+      pivot: {x: 0.39763778, y: 0.214}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d197429eac8db641bc4dc22fc7d6f0c
+      internalID: 3819490442879918677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_39
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 17
+        width: 67
+        height: 35
+      alignment: 9
+      pivot: {x: 0.15671642, y: 0.61142856}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40de83689b81f2b41bc9ec263ff08a02
+      internalID: -2948863773814803688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_40
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 56
+        width: 33
+        height: 41
+      alignment: 9
+      pivot: {x: 0.4090909, y: 0.5219512}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf29da1de9ef4484ca77f119e2fab0fa
+      internalID: 6886393956671964809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_41
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 56
+        width: 36
+        height: 41
+      alignment: 9
+      pivot: {x: 0.43055555, y: 0.5219512}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5cd1a5236db20244b84a73e280534b8f
+      internalID: -7816206215350013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_42
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 11
+        width: 43
+        height: 41
+      alignment: 9
+      pivot: {x: 0.45348838, y: 0.5219512}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 477f99f9663ea8f4c982cd1a691b7c1a
+      internalID: -1908561242138341416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_43
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 11
+        width: 43
+        height: 41
+      alignment: 9
+      pivot: {x: 0.45348838, y: 0.5219512}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 990185957a30a9e48a815815d25af290
+      internalID: 5450845766526834551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_44
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 54
+        width: 39
+        height: 43
+      alignment: 9
+      pivot: {x: 0.3974359, y: 0.4976744}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6edb4279ba248f4ba540ef40462d926
+      internalID: 3036483268429050624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_45
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 54
+        width: 38
+        height: 43
+      alignment: 9
+      pivot: {x: 0.38157895, y: 0.4976744}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ec0ef474abef9a4dadb66882ec469a0
+      internalID: 5456075597999026221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_46
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 55
+        width: 34
+        height: 42
+      alignment: 9
+      pivot: {x: 0.3382353, y: 0.5095238}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08727d4bd6adf274ab82339c9d45ac36
+      internalID: -3573424787289937065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_47
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 27
+        width: 41
+        height: 25
+      alignment: 9
+      pivot: {x: 0.25609756, y: 0.856}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31f97d8af0b3de64892e7efa4e85ccc0
+      internalID: -6451859713363222240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_48
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 29
+        width: 57
+        height: 23
+      alignment: 9
+      pivot: {x: 0.18421052, y: 0.93043476}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad9687f549aee454a934e8c9d856a873
+      internalID: -7560528395609228960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_49
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 2
+        width: 56
+        height: 7
+      alignment: 9
+      pivot: {x: 0.1875, y: 3.057143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29c6d5215b2507441a5a643dec1f549d
+      internalID: 3375900310500670148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_50
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 105
+        width: 40
+        height: 44
+      alignment: 9
+      pivot: {x: 0.3875, y: 0.55454546}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7aed4d46f66d7c439c08f3c390aebe9
+      internalID: -3207818342554146463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_51
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 54
+        width: 36
+        height: 43
+      alignment: 9
+      pivot: {x: 0.31944445, y: 0.54418606}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5eaeb21f3f761c346b3da7824ee62ef8
+      internalID: -239544747731047114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_52
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 54
+        width: 38
+        height: 43
+      alignment: 9
+      pivot: {x: 0.35526314, y: 0.54418606}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f76b98eacfc20a14e851f900903223cd
+      internalID: -5800174544281264710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_53
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 249
+        width: 45
+        height: 66
+      alignment: 9
+      pivot: {x: 0.45555556, y: 0.3242424}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4450ea24d5f91642a0e268606a94378
+      internalID: 5875477596859906317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_54
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 151
+        width: 45
+        height: 62
+      alignment: 9
+      pivot: {x: 0.45555556, y: 0.3451613}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3505e6134a5d6cf41a31d2bc7d75392c
+      internalID: -6427445185372427987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hero_black_55
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 151
+        width: 47
+        height: 62
+      alignment: 9
+      pivot: {x: 0.4787234, y: 0.3451613}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ba1b56933ee2a04581de5a0f4879a62
+      internalID: 7351086964647014943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 58aa973845999d2488422cea10f670c3
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Hero_black_00: 305669611
+      Hero_black_01: 1579053003
+      Hero_black_02: -195490531
+      Hero_black_03: -1111322990
+      Hero_black_04: -812366123
+      Hero_black_05: -1796078546
+      Hero_black_06: -857318512
+      Hero_black_07: -3768008
+      Hero_black_08: -449194321
+      Hero_black_09: -864290336
+      Hero_black_10: 3346334019605814887
+      Hero_black_11: 6107613632993817360
+      Hero_black_12: 318723934683108386
+      Hero_black_13: 5836088606810342651
+      Hero_black_14: 8990096435941423305
+      Hero_black_15: -5656058172727131493
+      Hero_black_16: -7329062172065296114
+      Hero_black_17: 2577922636107643805
+      Hero_black_18: 3034066624669759900
+      Hero_black_19: 4722084344634632196
+      Hero_black_20: 6111369841244443576
+      Hero_black_21: -7939527268989939637
+      Hero_black_22: 4017263084290765658
+      Hero_black_23: 7277769287509633772
+      Hero_black_24: -3033353729929512825
+      Hero_black_25: 8726429962888425354
+      Hero_black_26: 7019106702659145592
+      Hero_black_27: 517277719278472947
+      Hero_black_28: -1595779954145477745
+      Hero_black_29: -9002208067344499507
+      Hero_black_30: 1885515089452252496
+      Hero_black_31: 2773700531440298856
+      Hero_black_32: -8603602397531694379
+      Hero_black_33: -7650987784408539968
+      Hero_black_34: 6862566221751675812
+      Hero_black_35: -4531664159738020691
+      Hero_black_36: -3638042383382928295
+      Hero_black_37: -2669345066835581636
+      Hero_black_38: 3819490442879918677
+      Hero_black_39: -2948863773814803688
+      Hero_black_40: 6886393956671964809
+      Hero_black_41: -7816206215350013
+      Hero_black_42: -1908561242138341416
+      Hero_black_43: 5450845766526834551
+      Hero_black_44: 3036483268429050624
+      Hero_black_45: 5456075597999026221
+      Hero_black_46: -3573424787289937065
+      Hero_black_47: -6451859713363222240
+      Hero_black_48: -7560528395609228960
+      Hero_black_49: 3375900310500670148
+      Hero_black_50: -3207818342554146463
+      Hero_black_51: -239544747731047114
+      Hero_black_52: -5800174544281264710
+      Hero_black_53: 5875477596859906317
+      Hero_black_54: -6427445185372427987
+      Hero_black_55: 7351086964647014943
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

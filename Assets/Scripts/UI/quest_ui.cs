@@ -1,130 +1,97 @@
-using System.Collections.Generic;
+using System.Linq;
+using System.Text;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
+/// <summary>Sổ nhiệm vụ (phím J): các chương cốt truyện, mục tiêu, phần thưởng và thứ sẽ mở khóa.</summary>
 public class QuestUI : MonoBehaviour
 {
-    [Header("Left Page")]
-    public Transform leftContent;
-    public GameObject questButtonPrefab;
+    [SerializeField] private Button row;
+    [SerializeField] private Sprite rowOn;
+    [SerializeField] private Sprite rowOff;
+    [SerializeField] private TextMeshProUGUI title;
+    [SerializeField] private TextMeshProUGUI state;
+    [SerializeField] private TextMeshProUGUI story;
+    [SerializeField] private TextMeshProUGUI objectives;
+    [SerializeField] private TextMeshProUGUI rewards;
+    [SerializeField] private ItemCell rewardCell;
 
-    [Header("Right Page")]
-    public TextMeshProUGUI questTitle;
-    public TextMeshProUGUI rewardText;
-    public Transform objectiveContent;
-    public GameObject objectivePrefab;
+    private UIWindow window;
+    private CellPool<Button> rows;
+    private CellPool<ItemCell> cells;
+    private QuestSO selected;
 
-    private List<GameObject> spawnedButtons = new List<GameObject>();
-    private List<GameObject> spawnedObjectives = new List<GameObject>();
-    private QuestManager.ActiveQuest currentDisplayedQuest;
-
-    [Header("Toggle")]
-    public CanvasGroup canvasGroup;
-    private bool isOpen = false;
-
-    void Update()
+    private void Awake()
     {
-        if (Input.GetKeyDown(KeyCode.J))
-            ToggleUI();
+        window = GetComponent<UIWindow>();
+        rows = new CellPool<Button>(row);
+        cells = new CellPool<ItemCell>(rewardCell);
+        window.Opened += () => { selected = Story.Current; Refresh(); };
+        QuestManager.Changed += RefreshIfOpen;
     }
 
-    void ToggleUI()
-    {
-        isOpen = !isOpen;
-        canvasGroup.alpha = isOpen ? 1 : 0;
-        canvasGroup.interactable = isOpen;
-        canvasGroup.blocksRaycasts = isOpen;
+    private void OnDestroy() => QuestManager.Changed -= RefreshIfOpen;
 
-        if (isOpen) RefreshQuestList();
+    private void RefreshIfOpen()
+    {
+        if (window.IsOpen) Refresh();
     }
 
-    public void RefreshQuestList()
+    private void Refresh()
     {
-        foreach (var b in spawnedButtons) Destroy(b);
-        spawnedButtons.Clear();
+        var manager = QuestManager.Instance;
+        var chapters = GameData.Instance.chapters;
+        if (selected == null) selected = chapters.LastOrDefault();
+        QuestSO next = Story.Current;
 
-        foreach (var quest in QuestManager.Instance.activeQuests)
+        rows.Begin();
+        for (int i = 0; i < chapters.Count; i++)
         {
-            var btn = Instantiate(questButtonPrefab, leftContent);
-            btn.GetComponentInChildren<TextMeshProUGUI>().text = quest.title;
-
-            var q = quest;
-            btn.GetComponent<Button>().onClick.AddListener(() => ShowQuestDetail(q));
-            spawnedButtons.Add(btn);
+            var quest = chapters[i];
+            bool done = manager != null && manager.completedQuests.Contains(quest.questID);
+            bool open = done || quest == next;
+            var button = rows.Next();
+            button.image.sprite = quest == selected ? rowOn : rowOff;
+            var label = button.GetComponentInChildren<TextMeshProUGUI>();
+            label.text = $"{i + 1}. " + (open ? quest.title : "???");
+            label.color = quest == selected ? new Color32(58, 40, 44, 255) : done ? new Color32(178, 214, 140, 255) : open ? new Color32(255, 226, 140, 255) : new Color32(176, 150, 134, 255);
+            button.interactable = open;
+            button.onClick.RemoveAllListeners();
+            button.onClick.AddListener(() => { AudioManager.Instance?.PlaySFX(Sfx.Click); selected = quest; Refresh(); });
         }
+        rows.End();
+        if (selected == null) return;
 
-        if (QuestManager.Instance.activeQuests.Count == 0)
-            ClearRightPage();
-    }
+        var active = manager?.activeQuests.Find(q => q.questID == selected.questID);
+        bool finished = manager != null && manager.completedQuests.Contains(selected.questID);
+        title.text = selected.title;
+        state.text = finished ? "<color=#2F8F3A>Đã hoàn thành</color>" : active != null ? "<color=#B8741A>Đang làm</color>" : "<color=#7A5B4A>Chưa nhận</color>";
+        story.text = selected.description;
 
-    void ShowQuestDetail(QuestManager.ActiveQuest quest)
-    {
-        // Luôn lấy reference mới nhất từ activeQuests
-        var fresh = QuestManager.Instance.activeQuests.Find(q => q.questID == quest.questID);
-        if (fresh != null) quest = fresh;
-
-        currentDisplayedQuest = quest;
-
-        QuestSO so = null;
-        foreach (var q in QuestManager.Instance.allQuests)
-            if (q.questID == quest.questID) { so = q; break; }
-
-        questTitle.text = quest.title;
-
-        if (so != null && so.reward != null)
-            rewardText.text = $":{so.reward.gold} Coin|EXP:{so.reward.exp}";
-        else
-            rewardText.text = "";
-
-        foreach (var o in spawnedObjectives) Destroy(o);
-        spawnedObjectives.Clear();
-
-        foreach (var obj in quest.objectives)
+        var text = new StringBuilder();
+        var list = active != null ? active.objectives : selected.objectives;
+        foreach (var o in list)
         {
-            var item = Instantiate(objectivePrefab, objectiveContent);
-            string status = obj.isCompleted ? "[x]" : "[]";
-            item.GetComponent<TextMeshProUGUI>().text = $"{status} {obj.description}";
-            spawnedObjectives.Add(item);
+            bool done = finished || (active != null && o.isCompleted);
+            bool now = active != null && active.Current == o;
+            text.AppendLine(done ? $"<color=#2F8F3A>[x] {o.Text}</color>" : now ? $"<b>[  ] {o.Text}</b>" : $"<color=#7A5B4A>[  ] {o.Text}</color>");
         }
-    }
+        objectives.text = text.ToString();
 
-    public void OnObjectiveCompleted()
-    {
-        // Nếu UI đang mở và đang hiển thị quest → refresh ngay
-        if (isOpen && spawnedObjectives.Count > 0)
-            RefreshCurrentObjectives();
-        // Nếu UI đóng → khi mở lại sẽ tự RefreshQuestList → ShowQuestDetail với data mới
-    }
+        text.Clear();
+        var reward = selected.reward;
+        text.Append($"+{reward.gold} xu    +{reward.exp} kinh nghiệm");
+        foreach (var area in GameData.Instance.areas.Where(a => a.unlockQuest == selected.questID)) text.Append($"\nMở khu: <b>{area.name}</b>");
+        foreach (var skin in GameData.Instance.skins.Where(s => s.unlockQuest == selected.questID)) text.Append($"\nTrang phục: <b>{skin.name}</b>");
+        rewards.text = text.ToString();
 
-    void RefreshCurrentObjectives()
-    {
-        if (currentDisplayedQuest == null) return;
-
-        var quest = QuestManager.Instance.activeQuests
-            .Find(q => q.questID == currentDisplayedQuest.questID);
-
-        if (quest == null) return;
-
-        for (int i = 0; i < spawnedObjectives.Count && i < quest.objectives.Count; i++)
+        cells.Begin();
+        foreach (var stack in reward.items)
         {
-            string status = quest.objectives[i].isCompleted ? "[x]" : "[]";
-            spawnedObjectives[i].GetComponent<TextMeshProUGUI>().text =
-                $"{status} {quest.objectives[i].description}";
+            var item = GameData.Instance.Item(stack.id);
+            if (item != null) cells.Next().Show(item.icon, item.rarity, stack.count > 1 ? "x" + stack.count : "");
         }
-    }
-
-    public void OnQuestCompleted()
-    {
-        RefreshQuestList();
-        ClearRightPage();
-    }
-
-    public void ClearRightPage()
-    {
-        questTitle.text = "";
-        rewardText.text = "";
-        foreach (var o in spawnedObjectives) Destroy(o);
-        spawnedObjectives.Clear();
+        cells.End();
     }
 }

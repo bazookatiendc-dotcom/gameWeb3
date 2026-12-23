@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6d5eeb25456668648a54ed160c0bb1cf, type: 3}
+  m_Name: FireHit
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteFx
+  frames:
+  - {fileID: -1623439719, guid: e8fb947ec8c119c43bbddb630730bb5d, type: 3}
+  - {fileID: -2093656119, guid: e8fb947ec8c119c43bbddb630730bb5d, type: 3}
+  - {fileID: 1001694488, guid: e8fb947ec8c119c43bbddb630730bb5d, type: 3}
+  - {fileID: -569330433, guid: e8fb947ec8c119c43bbddb630730bb5d, type: 3}
+  - {fileID: -1187661043, guid: e8fb947ec8c119c43bbddb630730bb5d, type: 3}
+  - {fileID: -2146998794, guid: e8fb947ec8c119c43bbddb630730bb5d, type: 3}
+  - {fileID: 1729962365, guid: e8fb947ec8c119c43bbddb630730bb5d, type: 3}
+  - {fileID: 1482102660, guid: e8fb947ec8c119c43bbddb630730bb5d, type: 3}
+  - {fileID: -1382496420, guid: e8fb947ec8c119c43bbddb630730bb5d, type: 3}
+  - {fileID: 593571026, guid: e8fb947ec8c119c43bbddb630730bb5d, type: 3}
+  - {fileID: -7061159883300251746, guid: e8fb947ec8c119c43bbddb630730bb5d, type: 3}
+  - {fileID: 497560801652076451, guid: e8fb947ec8c119c43bbddb630730bb5d, type: 3}
+  - {fileID: -222035745519106718, guid: e8fb947ec8c119c43bbddb630730bb5d, type: 3}
+  fps: 45
+  tint: {r: 1, g: 1, b: 1, a: 1}
+  scale: 1.1
+  sortingOrder: 20
+  spin: 0
+  glow: 1

@@ -1,0 +1,1244 @@
+fileFormatVersion: 2
+guid: f9d9c518816223e4c9691817d8c40d1a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9120459150702048635
+    second: KnightBlack_0
+  - first:
+      213: 6130202870983788280
+    second: KnightBlack_1
+  - first:
+      213: -762348591850349757
+    second: KnightBlack_2
+  - first:
+      213: 1540205238789452837
+    second: KnightBlack_3
+  - first:
+      213: -8101004504046589369
+    second: KnightBlack_4
+  - first:
+      213: -7786342163233262833
+    second: KnightBlack_5
+  - first:
+      213: -7079263148626675662
+    second: KnightBlack_6
+  - first:
+      213: -8753301184407651897
+    second: KnightBlack_7
+  - first:
+      213: -9182246479292205661
+    second: KnightBlack_8
+  - first:
+      213: 1129895140889852021
+    second: KnightBlack_9
+  - first:
+      213: -4116407427173086327
+    second: KnightBlack_10
+  - first:
+      213: -1438152347744870618
+    second: KnightBlack_11
+  - first:
+      213: 1790830273249870552
+    second: KnightBlack_12
+  - first:
+      213: 7580328540197060140
+    second: KnightBlack_13
+  - first:
+      213: -2233846371391351136
+    second: KnightBlack_14
+  - first:
+      213: -6647455560256109484
+    second: KnightBlack_15
+  - first:
+      213: 690719749960468367
+    second: KnightBlack_16
+  - first:
+      213: -8354766968856657767
+    second: KnightBlack_17
+  - first:
+      213: -1895892389939517105
+    second: KnightBlack_18
+  - first:
+      213: 1364008756435470241
+    second: KnightBlack_19
+  - first:
+      213: -8843039667403542023
+    second: KnightBlack_20
+  - first:
+      213: 5589453805169479478
+    second: KnightBlack_21
+  - first:
+      213: -8426885123278958694
+    second: KnightBlack_22
+  - first:
+      213: 1924778638558092432
+    second: KnightBlack_23
+  - first:
+      213: -3704747824703108055
+    second: KnightBlack_24
+  - first:
+      213: -3334231362917302043
+    second: KnightBlack_25
+  - first:
+      213: 7672278560093492727
+    second: KnightBlack_26
+  - first:
+      213: 8184390694159759368
+    second: KnightBlack_27
+  - first:
+      213: 8821608684886025236
+    second: KnightBlack_28
+  - first:
+      213: 3407373450309217356
+    second: KnightBlack_29
+  - first:
+      213: -7393475071448152213
+    second: KnightBlack_30
+  - first:
+      213: -985599541648718743
+    second: KnightBlack_31
+  - first:
+      213: 8761976091433885909
+    second: KnightBlack_32
+  - first:
+      213: -4194900072475504179
+    second: KnightBlack_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 26
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: KnightBlack_10
+      rect:
+        serializedVersion: 2
+        x: 1421
+        y: 199
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98b819031459fd6c0800000000000000
+      internalID: -4116407427173086327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlack_11
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 133
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62fd5c33f08aa0ce0800000000000000
+      internalID: -1438152347744870618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlack_12
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 133
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d2031235ae4ad810800000000000000
+      internalID: 1790830273249870552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlack_13
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 133
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2e733f15acb23960800000000000000
+      internalID: 7580328540197060140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlack_14
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 133
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a65c668f88cff0e0800000000000000
+      internalID: -2233846371391351136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlack_15
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 133
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4544dbe336e7fb3a0800000000000000
+      internalID: -6647455560256109484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlack_16
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 133
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f878db7f3fde59900800000000000000
+      internalID: 690719749960468367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlack_17
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 133
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 990c12015b7ed0c80800000000000000
+      internalID: -8354766968856657767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlack_18
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 133
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f49e94d8aef60b5e0800000000000000
+      internalID: -1895892389939517105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlack_19
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 133
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a7cbd5bcbeede210800000000000000
+      internalID: 1364008756435470241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlack_20
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 133
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f139b16646374580800000000000000
+      internalID: -8843039667403542023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlack_21
+      rect:
+        serializedVersion: 2
+        x: 1421
+        y: 133
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63f05912f9ab19d40800000000000000
+      internalID: 5589453805169479478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlack_22
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 67
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9f0fefb0a0bd0b80800000000000000
+      internalID: -8426885123278958694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlack_23
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 67
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09cd38e49ff26ba10800000000000000
+      internalID: 1924778638558092432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlack_24
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 67
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92c8b266b77169cc0800000000000000
+      internalID: -3704747824703108055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlack_25
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 67
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e0095ead3e6ab1d0800000000000000
+      internalID: -3334231362917302043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlack_26
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 67
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f5d73073b8697a60800000000000000
+      internalID: 7672278560093492727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlack_27
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 67
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 808b76c39fbc49170800000000000000
+      internalID: 8184390694159759368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlack_28
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 67
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 414e12a2c56ac6a70800000000000000
+      internalID: 8821608684886025236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlack_29
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 67
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4c27ca991c694f20800000000000000
+      internalID: 3407373450309217356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlack_30
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 67
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6780a64899156990800000000000000
+      internalID: -7393475071448152213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlack_31
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 67
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9648d3550727252f0800000000000000
+      internalID: -985599541648718743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlack_32
+      rect:
+        serializedVersion: 2
+        x: 1421
+        y: 67
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d0e16c05dac89970800000000000000
+      internalID: 8761976091433885909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlack_33
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc156df0c98b8c5c0800000000000000
+      internalID: -4194900072475504179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlack_00
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 199
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 296f1369b4cd3ee4ebec9555c8837ea3
+      internalID: -1196615557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlack_01
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 199
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f71cb5ee6f86fcc4b8bb754517b93711
+      internalID: -1299216717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlack_02
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 199
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3db8d8b973645e245bb9ac9d4897e48b
+      internalID: 65969717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlack_03
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 199
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbee6d715deed374795d444e294b04e0
+      internalID: -1672004829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlack_04
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 199
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41dc02dcb5fa1004b8aee2c886627b8b
+      internalID: -897366896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlack_05
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 199
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b60c0a52209a344eb0a6d587a6cef74
+      internalID: -1088016338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlack_06
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 199
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88bbf7638b391ab499f4f9ffa991d1ce
+      internalID: -1369308945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlack_07
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 199
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be1186f78a0471945b0d1a71d5f3baf5
+      internalID: 140038923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlack_08
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 199
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea45977ab248ee64b99daad13ca2d6be
+      internalID: -1615526375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlack_09
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 199
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22a3dd190a137c240ad9ad955b5ec172
+      internalID: 1427081471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlack_34
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 1
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e611d91dbc172fc469b80173983e6aa9
+      internalID: -832621590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlack_35
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 1
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e416460567e93e34bbcd51b250c70300
+      internalID: 1195842682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlack_36
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 1
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2369a460feab43d4697daac9228a0921
+      internalID: -480787607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlack_37
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 1
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d19867a4e50787243a0aa618fa44f265
+      internalID: 2147418071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlack_38
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 1
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2329ed9d515ce17418cfc72221edcae7
+      internalID: 1652095480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlack_39
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 1
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad2cf7e234f331244b0c9aeff90ffc9c
+      internalID: 1456018186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlack_40
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 1
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea29b354d753b9c469f653e1879688c6
+      internalID: 124834717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlack_41
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 1
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f94f15d808150ec4d8fb23113826a0b4
+      internalID: 2035161137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlack_42
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 1
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f87f286836d45e546ab4294398a28a50
+      internalID: -402582713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KnightBlack_43
+      rect:
+        serializedVersion: 2
+        x: 1421
+        y: 1
+        width: 140
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26eda9a50b7481a46bef39138f55f909
+      internalID: 396128284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: bfdfd76fd56abd3469b33af3b94110b8
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      KnightBlack_00: -1196615557
+      KnightBlack_01: -1299216717
+      KnightBlack_02: 65969717
+      KnightBlack_03: -1672004829
+      KnightBlack_04: -897366896
+      KnightBlack_05: -1088016338
+      KnightBlack_06: -1369308945
+      KnightBlack_07: 140038923
+      KnightBlack_08: -1615526375
+      KnightBlack_09: 1427081471
+      KnightBlack_10: -4116407427173086327
+      KnightBlack_11: -1438152347744870618
+      KnightBlack_12: 1790830273249870552
+      KnightBlack_13: 7580328540197060140
+      KnightBlack_14: -2233846371391351136
+      KnightBlack_15: -6647455560256109484
+      KnightBlack_16: 690719749960468367
+      KnightBlack_17: -8354766968856657767
+      KnightBlack_18: -1895892389939517105
+      KnightBlack_19: 1364008756435470241
+      KnightBlack_20: -8843039667403542023
+      KnightBlack_21: 5589453805169479478
+      KnightBlack_22: -8426885123278958694
+      KnightBlack_23: 1924778638558092432
+      KnightBlack_24: -3704747824703108055
+      KnightBlack_25: -3334231362917302043
+      KnightBlack_26: 7672278560093492727
+      KnightBlack_27: 8184390694159759368
+      KnightBlack_28: 8821608684886025236
+      KnightBlack_29: 3407373450309217356
+      KnightBlack_30: -7393475071448152213
+      KnightBlack_31: -985599541648718743
+      KnightBlack_32: 8761976091433885909
+      KnightBlack_33: -4194900072475504179
+      KnightBlack_34: -832621590
+      KnightBlack_35: 1195842682
+      KnightBlack_36: -480787607
+      KnightBlack_37: 2147418071
+      KnightBlack_38: 1652095480
+      KnightBlack_39: 1456018186
+      KnightBlack_40: 124834717
+      KnightBlack_41: 2035161137
+      KnightBlack_42: -402582713
+      KnightBlack_43: 396128284
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -11,6 +11,7 @@ public class ChestEnemyRequirement : MonoBehaviour
 
     [Header("Phần thưởng")]
     public int coinReward = 100;
+    [Tooltip("Đồ trong rương, id lấy trong GameData")] public System.Collections.Generic.List<ItemStack> itemRewards = new System.Collections.Generic.List<ItemStack>();
 
     private Transform playerTransform;
     private bool isOpen = false;
@@ -31,6 +32,11 @@ public class ChestEnemyRequirement : MonoBehaviour
     private void Update()
     {
         if (isOpen || playerTransform == null) return;
+        if (PlayerGear.Instance != null && PlayerGear.Instance.WasOpened(SaveId))
+        {
+            ShowOpened();
+            return;
+        }
 
         bool allDead = AreAllEnemiesDestroyed();
         bool inRange = Vector3.Distance(transform.position, playerTransform.position) <= interactRange;
@@ -52,8 +58,23 @@ public class ChestEnemyRequirement : MonoBehaviour
         return true;
     }
 
+    // Tên và vị trí làm khóa, vì nhiều rương trùng tên
+    private string SaveId => $"chest:{Mathf.RoundToInt(transform.position.x)}:{Mathf.RoundToInt(transform.position.y)}";
+
+    private void ShowOpened()
+    {
+        isOpen = true;
+        if (chestClosed != null) chestClosed.SetActive(false);
+        if (chestOpen != null) chestOpen.SetActive(true);
+    }
+
     private void OpenChest()
     {
+        if (PlayerGear.Instance != null && !PlayerGear.Instance.TryOpen(SaveId))
+        {
+            ShowOpened();
+            return;
+        }
         isOpen = true;
 
         if (interactHint != null)
@@ -64,14 +85,20 @@ public class ChestEnemyRequirement : MonoBehaviour
 
         if (chestOpen != null)
             chestOpen.SetActive(true);
-        AudioManager.Instance.PlaySFX(1);
+        AudioManager.Instance?.PlaySFX(Sfx.OpenChest);
         GiveCoinReward();
     }
 
     private void GiveCoinReward()
     {
         PlayerStats.Instance.AddCoin(coinReward);
-        Debug.Log($"Nhận được {coinReward} coin!");
+        Toast.Show($"Rương: +{coinReward} xu", Toast.Good);
+        foreach (var item in itemRewards)
+        {
+            PlayerGear.Instance?.Add(item.id, item.count);
+            var data = GameData.Instance.Item(item.id);
+            if (data != null) Toast.Show($"+{item.count} {data.name}", Toast.Good, data.icon);
+        }
     }
 
     private void OnDrawGizmosSelected()

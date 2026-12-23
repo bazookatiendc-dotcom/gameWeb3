@@ -1,0 +1,76 @@
+{
+ "items": [
+  {
+   "name": "SlashArc",
+   "w": 96,
+   "h": 96,
+   "cols": 7,
+   "count": 7,
+   "ppu": 30,
+   "padding": 1
+  },
+  {
+   "name": "Shockwave",
+   "w": 96,
+   "h": 96,
+   "cols": 8,
+   "count": 8,
+   "ppu": 24,
+   "padding": 1
+  },
+  {
+   "name": "ImpactStar",
+   "w": 80,
+   "h": 80,
+   "cols": 7,
+   "count": 7,
+   "ppu": 28,
+   "padding": 1
+  },
+  {
+   "name": "Thunder",
+   "w": 64,
+   "h": 160,
+   "cols": 6,
+   "count": 6,
+   "ppu": 26,
+   "padding": 1
+  },
+  {
+   "name": "FirePillar",
+   "w": 48,
+   "h": 112,
+   "cols": 10,
+   "count": 10,
+   "ppu": 26,
+   "padding": 1
+  },
+  {
+   "name": "GroundCrack",
+   "w": 112,
+   "h": 72,
+   "cols": 7,
+   "count": 7,
+   "ppu": 28,
+   "padding": 1
+  },
+  {
+   "name": "Orb",
+   "w": 24,
+   "h": 24,
+   "cols": 4,
+   "count": 4,
+   "ppu": 24,
+   "padding": 1
+  },
+  {
+   "name": "Spark",
+   "w": 8,
+   "h": 8,
+   "cols": 4,
+   "count": 4,
+   "ppu": 24,
+   "padding": 1
+  }
+ ]
+}

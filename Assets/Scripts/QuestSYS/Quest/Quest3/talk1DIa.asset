@@ -13,5 +13,20 @@ MonoBehaviour:
   m_Name: talk1DIa
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
   lines:
-  - speaker: {fileID: 11400000, guid: 74ff79ffe05808b42b97eed64edc1a63, type: 2}
-    text: "Xin ch\xE0o! T\xF4i l\xE0 k\u1ECB s\u0129 m\u1EDBi \u0111\u1EBFn."
+  - speaker: {fileID: 11400000, guid: fb66434008672824fa208edb7640cc6e, type: 2}
+    text: "V\u1EADy l\xE0 c\u1EADu \u0111\xE3 th\u1EAFng Sao Mai. T\xF4i bi\u1EBFt
+      m\xECnh kh\xF4ng nh\xECn l\u1EA7m ng\u01B0\u1EDDi."
+  - speaker: {fileID: 11400000, guid: b98ef66264c37f74a9afd116c4a03bb2, type: 2}
+    text: "\xD4ng bi\u1EBFt anh ta l\xE0 ai sao? T\xF4i t\u01B0\u1EDFng \xF4ng c\u1EED
+      \u0111\u1EA1i m\u1ED9t ng\u01B0\u1EDDi r\u1EEDa b\xE1t!"
+  - speaker: {fileID: 11400000, guid: fb66434008672824fa208edb7640cc6e, type: 2}
+    text: "C\u1EADu \u1EA5y nh\u1EDD t\xF4i gi\u1EA5u t\xEAn cho t\u1EDBi khi x\u1EE9ng
+      \u0111\xE1ng. T\xF4i \u0111\xE3 h\u1EE9a, n\xEAn c\xF4 \u0111\u1EEBng h\u1ECFi
+      th\xEAm."
+  - speaker: {fileID: 11400000, guid: fb66434008672824fa208edb7640cc6e, type: 2}
+    text: "M\u1EB7t Tr\u1EDDi th\xEC kh\xE1c h\u1EB3n Sao Mai. T\xECm th\u1EE3 r\xE8n,
+      c\u01B0\u1EDDng h\xF3a m\u1ED9t m\xF3n l\xEAn +2 r\u1ED3i h\xE3y \u0111i."
+  - speaker: {fileID: 11400000, guid: fb66434008672824fa208edb7640cc6e, type: 2}
+    text: "Nh\u1EDB k\u1EF9: \u0111\u1EADp x\u1ECBt th\xEC m\xF3n \u0111\u1ED3 m\u1EA5t
+      \u0111\u1ED9 b\u1EC1n. \u0110\u1ED9 b\u1EC1n c\u1EA1n m\xE0 c\xF2n \u0111\u1EADp
+      ti\u1EBFp l\xE0 v\u1EE1 lu\xF4n."

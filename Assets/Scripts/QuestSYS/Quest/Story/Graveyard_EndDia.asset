@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 882732a6e728f554e9774f962e7efa63, type: 3}
+  m_Name: Graveyard_EndDia
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
+  lines:
+  - speaker: {fileID: 11400000, guid: 1d95eb2cb98893f4aac48af4a001c2e5, type: 2}
+    text: "Im r\u1ED3i. C\u1EA3m \u01A1n c\u1EADu, thay cho c\u1EA3 h\u1ECD. C\xF2n
+      c\u1EADu, t\xEAn c\u1EADu l\xE0 g\xEC? T\xF4i c\u1EA7n ghi v\xE0o s\u1ED5."
+  - speaker: {fileID: 11400000, guid: 74ff79ffe05808b42b97eed64edc1a63, type: 2}
+    text: "\u0110\u1EC3 khi n\xE0o t\xF4i quay l\u1EA1i h\u1EB5ng ghi."
+  - speaker: {fileID: 11400000, guid: b98ef66264c37f74a9afd116c4a03bb2, type: 2}
+    text: "\u0110\u1EEBng c\xF3 n\xF3i nh\u01B0 th\u1EC3 anh s\u1EBD kh\xF4ng quay
+      l\u1EA1i!"
+  - speaker: {fileID: 11400000, guid: 1d95eb2cb98893f4aac48af4a001c2e5, type: 2}
+    text: "Trong \u0111i\u1EC7n c\xF2n m\u1ED9t hi\u1EC7p s\u0129 m\u1EB7t \u0111\u1EA7u
+      l\xE2u. T\xF4i kh\xF4ng c\xF3 t\xEAn c\u1EADu ta trong s\u1ED5. Ngh\u0129a
+      l\xE0 c\u1EADu ta ch\u01B0a ch\u1EBFt."

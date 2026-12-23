@@ -1,11 +1,14 @@
-﻿using UnityEngine;
-using UnityEngine.Events;
 using System.Collections;
 using System.Linq;
+using TMPro;
+using UnityEngine;
+using UnityEngine.Events;
 using UnityEngine.UI;
 
 public class NPC_QuestGiver : MonoBehaviour
 {
+    public enum News { None, NewQuest, TurnIn }
+
     [Header("=== NPC Info ===")]
     public string npcID = "npc1";
 
@@ -15,36 +18,62 @@ public class NPC_QuestGiver : MonoBehaviour
     [Header("=== UI ===")]
     public GameObject btnAccept;
 
-    private bool isWaitingForAccept = false;
+    [Header("=== Dấu trên đầu ===")]
+    [SerializeField] private SpriteRenderer marker;
+    [SerializeField] private Sprite newQuestMark;
+    [SerializeField] private Sprite turnInMark;
+
     private TalkObjective currentWaitingTalkObjective = null;
     private QuestSO currentSelectedQuest = null;
+
+    // Mọi NPC dùng chung một nút Accept, nên phải biết ai đang nói chuyện
+    private static NPC_QuestGiver speaker;
 
     private NPC_MoveAfterDialogue moveAfterDialogue;
 
     private void Awake()
     {
-        if (btnAccept != null)
-        {
-            btnAccept.SetActive(false);
-
-            Button button = btnAccept.GetComponent<Button>();
-            if (button != null)
-            {
-                button.onClick.RemoveAllListeners();
-                button.onClick.AddListener(OnAcceptQuest);
-            }
-        }
-
+        if (btnAccept != null) btnAccept.SetActive(false);
         moveAfterDialogue = GetComponent<NPC_MoveAfterDialogue>();
+        QuestManager.Changed += RefreshMarker;
+    }
+
+    private void Start() => RefreshMarker();
+    private void OnDestroy() => QuestManager.Changed -= RefreshMarker;
+
+    private void RefreshMarker()
+    {
+        if (marker == null) return;
+        News news = GetNews();
+        marker.enabled = news != News.None;
+        marker.sprite = news == News.TurnIn ? turnInMark : newQuestMark;
+    }
+
+    /// <summary>NPC có quest mới để giao, hay đang chờ người chơi quay lại nói chuyện.</summary>
+    public News GetNews()
+    {
+        if (QuestManager.Instance == null || questsToGive == null) return News.None;
+        QuestSO quest = GetCurrentQuestForThisNPC();
+        if (quest == null) return News.None;
+        return IsQuestActive(quest.questID) ? News.TurnIn : News.NewQuest;
+    }
+
+    /// <summary>NPC có gì để nói không: quest đang chờ, quest mới, hoặc lời thoại sau khi xong quest.</summary>
+    public bool CanTalk()
+    {
+        return QuestManager.Instance != null && questsToGive != null
+               && (GetCurrentQuestForThisNPC() != null || GetLastCompletedQuestWithDialogue() != null);
     }
 
     public void OnPlayerTalk()
     {
-        isWaitingForAccept = false;
+        StopAllCoroutines(); // bỏ chuỗi hội thoại cũ nếu người chơi đã thoát giữa chừng
+        speaker = this;
+        currentWaitingTalkObjective = null;
         if (btnAccept != null) btnAccept.SetActive(false);
         if (QuestManager.Instance == null || questsToGive == null || questsToGive.Length == 0)
         {
-            Debug.LogError("❌ QuestManager.Instance is NULL hoặc NPC chưa có quest!");
+            Debug.LogError("QuestManager.Instance is NULL hoặc NPC chưa có quest!");
             return;
         }
 
@@ -52,99 +81,39 @@ public class NPC_QuestGiver : MonoBehaviour
 
         if (currentSelectedQuest == null)
         {
-            QuestSO lastCompletedQuest = GetLastCompletedQuestWithDialogue();
-
-            if (lastCompletedQuest != null && lastCompletedQuest.dialogueAfterCompleted != null)
-            {
-                DialogueManager.instance.StartDialogue(lastCompletedQuest.dialogueAfterCompleted);
-                Debug.Log($"🎉 Tất cả quest đã xong → Chơi dialogueAfterCompleted của {lastCompletedQuest.questID}");
-            }
-            else
-            {
-                Debug.LogWarning($"❌ NPC {npcID} không còn quest nào có thể nhận hoặc đang chạy.");
-            }
-
+            QuestSO last = GetLastCompletedQuestWithDialogue();
+            if (last != null) DialogueManager.instance.StartDialogue(last.dialogueAfterCompleted);
             return;
         }
 
-        string questID = currentSelectedQuest.questID;
-        Debug.Log($"[NPC_QuestGiver] NPC: {npcID} | Quest đang xử lý: {questID}");
+        currentWaitingTalkObjective = FindNextTalkObjective(currentSelectedQuest);
+        if (currentWaitingTalkObjective == null) return;
 
-        TalkObjective talkObj = FindNextTalkObjective(currentSelectedQuest);
-
-        if (talkObj == null)
-        {
-            Debug.LogWarning($"❌ Không tìm thấy TalkObjective đang chờ cho NPC {npcID} trong quest {questID}");
-            return;
-        }
-
-        currentWaitingTalkObjective = talkObj;
-
-        if (talkObj.dialogueToPlay != null && talkObj.dialogueToPlay.Length > 0)
-        {
-            StartCoroutine(PlayDialogueSequence(talkObj.dialogueToPlay));
-        }
+        if (currentWaitingTalkObjective.dialogueToPlay != null && currentWaitingTalkObjective.dialogueToPlay.Length > 0)
+            StartCoroutine(PlayDialogueSequence(currentWaitingTalkObjective.dialogueToPlay));
         else
-        {
-            Debug.LogWarning($"⚠️ TalkObjective {talkObj.description} chưa có dialogueToPlay!");
-        }
+            Debug.LogWarning($"TalkObjective {currentWaitingTalkObjective.description} chưa có dialogueToPlay!");
     }
 
     private QuestSO GetCurrentQuestForThisNPC()
     {
-        // Ưu tiên quest đang active NHƯNG objective hiện tại phải thuộc NPC này
+        // Ưu tiên quest đang làm mà bước hiện tại là nói chuyện với NPC này
         foreach (QuestSO quest in questsToGive)
         {
             if (quest == null) continue;
-            if (!IsQuestActive(quest.questID)) continue;
-
-            var activeQuest = QuestManager.Instance.activeQuests
-                .FirstOrDefault(q => q.questID == quest.questID);
-
-            if (activeQuest == null) continue;
-
-            QuestObjective currentObj = activeQuest.objectives
-                .FirstOrDefault(o => !o.isCompleted);
-
-            if (currentObj is TalkObjective talk && talk.npcID == npcID)
-            {
-                Debug.Log($"✅ NPC {npcID} chọn active quest {quest.questID} vì current objective là Talk của NPC này");
-                return quest;
-            }
-
-            Debug.Log($"⛔ NPC {npcID} bỏ qua active quest {quest.questID} vì current objective là {currentObj?.GetType().Name}");
+            var active = ActiveOf(quest.questID);
+            if (active?.Current is TalkObjective talk && talk.npcID == npcID) return quest;
         }
 
-        // Nếu chưa có quest active phù hợp, tìm quest mới có thể nhận
+        // Không có thì tìm quest mới có thể nhận
         foreach (QuestSO quest in questsToGive)
         {
-            if (quest == null) continue;
-
-            bool completed = QuestManager.Instance.completedQuests.Contains(quest.questID);
-
-            if (completed && !quest.isRepeatable)
-                continue;
-
-            if (IsQuestActive(quest.questID))
-                continue;
-
-            if (quest.prerequisiteQuest != null &&
-                !QuestManager.Instance.completedQuests.Contains(quest.prerequisiteQuest.questID))
-            {
-                Debug.Log($"⛔ Quest {quest.questID} chưa mở khóa. Cần hoàn thành {quest.prerequisiteQuest.questID}");
-                continue;
-            }
-
-            if (quest.objectives.Count > 0 &&
-                quest.objectives[0] is TalkObjective firstTalk &&
-                firstTalk.npcID == npcID)
-            {
-                Debug.Log($"✅ NPC {npcID} chọn quest mới {quest.questID}");
-                return quest;
-            }
+            if (quest == null || IsQuestActive(quest.questID)) continue;
+            if (QuestManager.Instance.completedQuests.Contains(quest.questID) && !quest.isRepeatable) continue;
+            if (quest.prerequisiteQuest != null && !QuestManager.Instance.completedQuests.Contains(quest.prerequisiteQuest.questID)) continue;
+            if (quest.objectives.Count > 0 && quest.objectives[0] is TalkObjective first && first.npcID == npcID) return quest;
         }
 
-        Debug.LogWarning($"❌ NPC {npcID} không có quest phù hợp tại thời điểm này");
         return null;
     }
 
@@ -153,66 +122,24 @@ public class NPC_QuestGiver : MonoBehaviour
         for (int i = questsToGive.Length - 1; i >= 0; i--)
         {
             QuestSO quest = questsToGive[i];
-            if (quest == null) continue;
-
-            if (QuestManager.Instance.completedQuests.Contains(quest.questID) &&
-                quest.dialogueAfterCompleted != null)
-            {
+            if (quest != null && quest.dialogueAfterCompleted != null && QuestManager.Instance.completedQuests.Contains(quest.questID))
                 return quest;
-            }
         }
-
         return null;
     }
 
     private TalkObjective FindNextTalkObjective(QuestSO quest)
     {
-        string questID = quest.questID;
-
-        if (!IsQuestActive(questID))
-        {
-            if (quest.objectives != null && quest.objectives.Count > 0)
-            {
-                var firstObj = quest.objectives[0];
-
-                if (firstObj is TalkObjective t && t.npcID == npcID)
-                    return t;
-
-                Debug.LogWarning($"⚠️ Element 0 của quest {questID} không phải TalkObjective của NPC {npcID}");
-            }
-
-            return null;
-        }
-
-        var activeQuest = QuestManager.Instance.activeQuests.FirstOrDefault(q => q.questID == questID);
-        if (activeQuest == null) return null;
-
-        for (int i = 0; i < activeQuest.objectives.Count; i++)
-        {
-            var obj = activeQuest.objectives[i];
-
-            if (!obj.isCompleted)
-            {
-                if (obj is TalkObjective t && t.npcID == npcID)
-                    return t;
-
-                Debug.Log($"📌 Objective hiện tại là {obj.GetType().Name} → Chưa đến lượt Talk");
-                return null;
-            }
-        }
-
-        return null;
+        var active = ActiveOf(quest.questID);
+        QuestObjective next = active != null ? active.Current : quest.objectives.FirstOrDefault();
+        return next is TalkObjective talk && talk.npcID == npcID ? talk : null;
     }
 
-    private bool IsQuestActive(string questID)
-    {
-        return QuestManager.Instance.activeQuests.Any(q => q.questID == questID);
-    }
+    private static QuestManager.ActiveQuest ActiveOf(string questID) => QuestManager.Instance.activeQuests.Find(q => q.questID == questID);
+    private static bool IsQuestActive(string questID) => ActiveOf(questID) != null;
 
     private IEnumerator PlayDialogueSequence(DialogueSO[] dialogues)
     {
-        if (dialogues == null || dialogues.Length == 0) yield break;
-
         for (int i = 0; i < dialogues.Length - 1; i++)
         {
             bool finished = false;
@@ -220,147 +147,54 @@ public class NPC_QuestGiver : MonoBehaviour
             yield return new WaitUntil(() => finished);
         }
 
-        DialogueSO lastDialogue = dialogues[dialogues.Length - 1];
-        bool lastLineReached = false;
-
         UnityAction listener = null;
         listener = () =>
         {
-            lastLineReached = true;
             DialogueManager.instance.onLastLineReached.RemoveListener(listener);
-
-            isWaitingForAccept = true;
             DialogueManager.instance.isWaitingForAccept = true;
-            if (btnAccept != null)
-            {
-                Button button = btnAccept.GetComponent<Button>();
-                if (button != null)
-                {
-                    button.onClick.RemoveAllListeners();
-                    button.onClick.AddListener(OnAcceptQuest);
-                }
-
-                btnAccept.SetActive(true);
-            }
-
-            Debug.Log("🟢 Đến dòng cuối cùng → Hiện nút Accept!");
+            ShowAcceptButton();
         };
-
         DialogueManager.instance.onLastLineReached.AddListener(listener);
-        DialogueManager.instance.StartDialogue(lastDialogue, null);
+        DialogueManager.instance.StartDialogue(dialogues[dialogues.Length - 1], null);
+    }
 
-        yield return new WaitUntil(() => lastLineReached);
+    private void ShowAcceptButton()
+    {
+        if (btnAccept == null) return;
+        if (btnAccept.TryGetComponent(out Button button))
+        {
+            button.onClick.RemoveAllListeners();
+            button.onClick.AddListener(OnAcceptQuest);
+        }
+
+        var active = ActiveOf(currentSelectedQuest.questID);
+        bool last = active != null && active.objectives.Count(o => !o.isCompleted) == 1;
+        var label = btnAccept.GetComponentInChildren<TextMeshProUGUI>(true);
+        if (label != null) label.text = active == null ? "Nhận nhiệm vụ" : last ? "Nhận thưởng" : "Tiếp tục";
+        btnAccept.SetActive(true);
     }
 
     public void OnAcceptQuest()
     {
-        Debug.Log("🔥 OnAcceptQuest() được gọi!");
+        // Chỉ NPC đang nói chuyện mới được xử lý, và chỉ một lần
+        if (speaker != this || currentSelectedQuest == null || currentWaitingTalkObjective == null) return;
+        speaker = null;
+        AudioManager.Instance?.PlaySFX(Sfx.Click);
         DialogueManager.instance.isWaitingForAccept = false;
-        if (currentSelectedQuest == null)
-            currentSelectedQuest = GetCurrentQuestForThisNPC();
 
-        if (currentSelectedQuest == null)
-        {
-            Debug.LogError("❌ Không tìm thấy quest hiện tại để Accept");
-            return;
-        }
-
-        if (currentWaitingTalkObjective == null)
-        {
-            currentWaitingTalkObjective = FindCurrentTalkForThisNPC(currentSelectedQuest.questID);
-        }
-
-        if (currentWaitingTalkObjective == null)
-        {
-            Debug.LogError("❌ Không tìm thấy TalkObjective nào để Accept");
-            return;
-        }
-
-        isWaitingForAccept = false;
         if (btnAccept != null) btnAccept.SetActive(false);
-
-        if (DialogueManager.instance != null && DialogueManager.instance.isDialogueActive)
-            DialogueManager.instance.EndDialogue();
+        if (DialogueManager.instance.isDialogueActive) DialogueManager.instance.EndDialogue();
 
         string questID = currentSelectedQuest.questID;
         string objectiveDesc = currentWaitingTalkObjective.description;
 
-        if (!IsQuestActive(questID))
-        {
-            QuestManager.Instance.AcceptQuest(currentSelectedQuest);
-            Debug.Log($"✅ Đã nhận quest: {questID}");
-        }
-
+        if (!IsQuestActive(questID)) QuestManager.Instance.AcceptQuest(currentSelectedQuest);
         QuestManager.Instance.CompleteObjective(questID, objectiveDesc);
 
         currentWaitingTalkObjective = null;
-
-        CheckNextObjectiveAction(questID);
-
         currentSelectedQuest = null;
 
-        Debug.Log("🎉 OnAcceptQuest() hoàn tất!");
-    }
-
-    private TalkObjective FindCurrentTalkForThisNPC(string questID)
-    {
-        var activeQuest = QuestManager.Instance.activeQuests
-            .FirstOrDefault(q => q.questID == questID);
-
-        if (activeQuest == null)
-        {
-            Debug.LogError($"❌ Không tìm thấy activeQuest: {questID}");
-            return null;
-        }
-
-        foreach (var obj in activeQuest.objectives)
-        {
-            if (!obj.isCompleted)
-            {
-                if (obj is TalkObjective t && t.npcID == npcID)
-                {
-                    Debug.Log($"✅ Đúng lượt Talk của NPC {npcID}: {t.description}");
-                    return t;
-                }
-
-                Debug.LogWarning($"⛔ Objective hiện tại của quest {questID} không phải Talk của NPC {npcID}. Current = {obj.GetType().Name}");
-                return null;
-            }
-        }
-
-        return null;
-    }
-
-    private void CheckNextObjectiveAction(string questID)
-    {
-        var activeQuest = QuestManager.Instance.activeQuests.FirstOrDefault(q => q.questID == questID);
-
-        if (activeQuest == null)
-        {
-            Debug.Log($"🏁 Quest {questID} đã hoàn thành hoặc không còn active.");
-            return;
-        }
-
-        QuestObjective nextObjective = activeQuest.objectives.FirstOrDefault(o => !o.isCompleted);
-
-        if (nextObjective == null)
-            return;
-
-        if (nextObjective is ReachLocationObjective)
-        {
-            if (moveAfterDialogue != null)
-            {
-                moveAfterDialogue.StartEscortImmediately();
-                Debug.Log("🚀 Next objective là Reach → Bắt đầu di chuyển NPC");
-            }
-        }
-        else if (nextObjective is KillObjective)
-        {
-            Debug.Log("⚔️ Next objective là Kill → Chờ player tiêu diệt quái");
-        }
-        else if (nextObjective is TalkObjective)
-        {
-            Debug.Log("💬 Next objective là Talk → Sẵn sàng nói chuyện tiếp");
-        }
+        if (ActiveOf(questID)?.Current is ReachLocationObjective && moveAfterDialogue != null)
+            moveAfterDialogue.StartEscortImmediately();
     }
 }

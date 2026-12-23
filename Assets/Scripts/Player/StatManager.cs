@@ -1,5 +1,6 @@
-﻿using UnityEngine;
 using System.Collections.Generic;
+using System.Globalization;
+using UnityEngine;
 
 public class StatManager : MonoBehaviour
 {
@@ -14,7 +15,7 @@ public class StatManager : MonoBehaviour
         public float MANA;
     }
 
-    private Dictionary<int, RowData> statTable = new Dictionary<int, RowData>();
+    private readonly Dictionary<int, RowData> statTable = new Dictionary<int, RowData>();
 
     private void Awake()
     {
@@ -42,34 +43,24 @@ public class StatManager : MonoBehaviour
         string[] lines = csvFile.text.Split('\n');
         for (int i = 1; i < lines.Length; i++)
         {
-            if (string.IsNullOrWhiteSpace(lines[i])) continue;
-
             string[] values = lines[i].Split(',');
             if (values.Length < 6) continue;
 
-            RowData row = new RowData
+            // InvariantCulture: máy dùng tiếng Việt hiểu dấu chấm thập phân khác với file CSV
+            var culture = CultureInfo.InvariantCulture;
+            var row = new RowData
             {
-                Level = int.Parse(values[0]),
-                EXP = int.Parse(values[1]),
-                HP = float.Parse(values[2]),
-                STR = float.Parse(values[3]),
-                DEF = float.Parse(values[4]),
-                MANA = float.Parse(values[5])
+                Level = int.Parse(values[0], culture),
+                EXP = int.Parse(values[1], culture),
+                HP = float.Parse(values[2], culture),
+                STR = float.Parse(values[3], culture),
+                DEF = float.Parse(values[4], culture),
+                MANA = float.Parse(values[5], culture)
             };
-
-            if (!statTable.ContainsKey(row.Level))
-                statTable.Add(row.Level, row);
+            statTable[row.Level] = row;
         }
-        Debug.Log("Da load xong bảng chỉ số CSV.");
     }
 
-    public RowData GetDataByLevel(int level)
-    {
-        if (statTable.Count == 0) LoadCSV();
-
-        if (statTable.ContainsKey(level)) return statTable[level];
-
-        Debug.LogError($"Không tìm thấy Level {level} trong bảng CSV!");
-        return null;
-    }
+    /// <summary>Trả về null nếu level nằm ngoài bảng (đã đạt cấp tối đa).</summary>
+    public RowData GetDataByLevel(int level) => statTable.TryGetValue(level, out var row) ? row : null;
 }

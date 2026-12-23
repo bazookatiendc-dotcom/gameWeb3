@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 882732a6e728f554e9774f962e7efa63, type: 3}
+  m_Name: Duel_KnightPurple_Start
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
+  lines:
+  - speaker: {fileID: 11400000, guid: 722af7ed6d557654dac3df54d9aa3c69, type: 2}
+    text: "Ng\xE0y s\u1EAFp t\xE0n. C\xE1c ng\u01B0\u01A1i c\u0169ng v\u1EADy."
+  - speaker: {fileID: 11400000, guid: b98ef66264c37f74a9afd116c4a03bb2, type: 2}
+    text: "\u0110\xE1nh cho h\u1EAFn m\u1ED9t tr\u1EADn \u0111i, k\u1EF5 s\u0129!"
+  - speaker: {fileID: 11400000, guid: 74ff79ffe05808b42b97eed64edc1a63, type: 2}
+    text: "C\xF4 v\u1EEBa g\u1ECDi t\xF4i l\xE0 g\xEC?"
+  - speaker: {fileID: 11400000, guid: b98ef66264c37f74a9afd116c4a03bb2, type: 2}
+    text: "Lo nh\xECn ph\xEDa tr\u01B0\u1EDBc k\xECa!"

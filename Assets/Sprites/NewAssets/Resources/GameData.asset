@@ -1,0 +1,1771 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a89161fd93d02544cbbecfc0fefcf682, type: 3}
+  m_Name: GameData
+  m_EditorClassIdentifier: Assembly-CSharp::GameData
+  items:
+  - id: wood_sword
+    name: "Ki\u1EBFm g\u1ED7"
+    note: "Ki\u1EBFm t\u1EADp c\u1EE7a l\xE0ng."
+    icon: {fileID: 21300000, guid: e95a02ceea9aff049a0b67cfe7e856d1, type: 3}
+    kind: 0
+    level: 1
+    rarity: 0
+    price: 40
+    hp: 0
+    mana: 0
+    attack: 8
+    defense: 0
+    speed: 0
+    healPercent: 0
+    manaAmount: 0
+    exp: 0
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 0
+  - id: iron_sword
+    name: "Ki\u1EBFm s\u1EAFt"
+    note: "Ch\u1EAFc tay, d\u1EC5 d\xF9ng."
+    icon: {fileID: 21300000, guid: 88d1c30074a2a5d4aa295d97cca9a3ae, type: 3}
+    kind: 0
+    level: 3
+    rarity: 0
+    price: 150
+    hp: 0
+    mana: 0
+    attack: 30
+    defense: 0
+    speed: 0
+    healPercent: 0
+    manaAmount: 0
+    exp: 0
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 0
+  - id: war_axe
+    name: "R\xECu chi\u1EBFn"
+    note: "N\u1EB7ng v\xE0 m\u1EA1nh."
+    icon: {fileID: 21300000, guid: 94eae822fa0163341b83e5a162f96904, type: 3}
+    kind: 0
+    level: 4
+    rarity: 1
+    price: 220
+    hp: 15
+    mana: 0
+    attack: 36
+    defense: 0
+    speed: 0
+    healPercent: 0
+    manaAmount: 0
+    exp: 0
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 0
+  - id: knight_sword
+    name: "Ki\u1EBFm hi\u1EC7p s\u0129"
+    note: "Ki\u1EBFm c\u1EE7a \u0111\u1ED9i k\u1EF5 s\u0129 Guild."
+    icon: {fileID: 21300000, guid: 1bce696476a1c7044b740ecdbb1a313f, type: 3}
+    kind: 0
+    level: 6
+    rarity: 1
+    price: 450
+    hp: 0
+    mana: 0
+    attack: 100
+    defense: 0
+    speed: 0
+    healPercent: 0
+    manaAmount: 0
+    exp: 0
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 0
+  - id: spike_mace
+    name: "Ch\xF9y gai"
+    note: "Goblin r\u1EA5t s\u1EE3 th\u1EE9 n\xE0y."
+    icon: {fileID: 21300000, guid: 88ccd16477c49a4438824c567409bb7d, type: 3}
+    kind: 0
+    level: 7
+    rarity: 1
+    price: 600
+    hp: 0
+    mana: 0
+    attack: 120
+    defense: 10
+    speed: 0
+    healPercent: 0
+    manaAmount: 0
+    exp: 0
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 0
+  - id: ice_sword
+    name: "B\u0103ng ki\u1EBFm"
+    note: "R\xE8n t\u1EEB tinh th\u1EC3 trong r\u1EEBng."
+    icon: {fileID: 21300000, guid: b7979a70026729a48bfdf68e80423673, type: 3}
+    kind: 0
+    level: 9
+    rarity: 2
+    price: 1200
+    hp: 0
+    mana: 15
+    attack: 220
+    defense: 0
+    speed: 0
+    healPercent: 0
+    manaAmount: 0
+    exp: 0
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 0
+  - id: jade_axe
+    name: "R\xECu ng\u1ECDc b\xEDch"
+    note: "L\u01B0\u1EE1i ng\u1ECDc kh\xF4ng bao gi\u1EDD c\xF9n."
+    icon: {fileID: 21300000, guid: c880380462cd0ac46877f4e10e456504, type: 3}
+    kind: 0
+    level: 10
+    rarity: 2
+    price: 1500
+    hp: 60
+    mana: 0
+    attack: 250
+    defense: 0
+    speed: 0
+    healPercent: 0
+    manaAmount: 0
+    exp: 0
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 0
+  - id: fire_sword
+    name: "H\u1ECFa ki\u1EBFm"
+    note: "C\xF2n v\u01B0\u01A1ng l\u1EEDa c\u1EE7a Dungeon."
+    icon: {fileID: 21300000, guid: 02301eb1bcbc7504c8d3157c4afd19bf, type: 3}
+    kind: 0
+    level: 12
+    rarity: 3
+    price: 2800
+    hp: 0
+    mana: 0
+    attack: 380
+    defense: 0
+    speed: 0
+    healPercent: 0
+    manaAmount: 0
+    exp: 0
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 0
+  - id: shadow_sword
+    name: "Ki\u1EBFm b\xF3ng \u0111\xEAm"
+    note: "V\u0169 kh\xED c\u1EE7a K\u1EF5 S\u0129 X\u01B0\u01A1ng."
+    icon: {fileID: 21300000, guid: dfc17c373a84e2a48bad3ec1aa3539ff, type: 3}
+    kind: 0
+    level: 13
+    rarity: 3
+    price: 3300
+    hp: 0
+    mana: 0
+    attack: 430
+    defense: 0
+    speed: 3
+    healPercent: 0
+    manaAmount: 0
+    exp: 0
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 0
+  - id: holy_sword
+    name: "Th\xE1nh ki\u1EBFm"
+    note: "Thanh ki\u1EBFm \u0111\u01B0\u1EE3c r\xE8n \u0111\u1EC3 h\u1EA1 Ph\xE1p
+      S\u01B0 L\u1EEDa."
+    icon: {fileID: 21300000, guid: c0b87ac6a0535b2418035e1623006068, type: 3}
+    kind: 0
+    level: 15
+    rarity: 4
+    price: 6500
+    hp: 150
+    mana: 0
+    attack: 620
+    defense: 0
+    speed: 0
+    healPercent: 0
+    manaAmount: 0
+    exp: 0
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 0
+  - id: wood_shield
+    name: "Khi\xEAn g\u1ED7"
+    note: "V\xE0i t\u1EA5m v\xE1n gh\xE9p l\u1EA1i."
+    icon: {fileID: 21300000, guid: a29dc1c79074fb34f8065132ecdb8844, type: 3}
+    kind: 1
+    level: 1
+    rarity: 0
+    price: 30
+    hp: 5
+    mana: 0
+    attack: 0
+    defense: 3
+    speed: 0
+    healPercent: 0
+    manaAmount: 0
+    exp: 0
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 0
+  - id: oak_shield
+    name: "Khi\xEAn s\u1ED3i"
+    note: "G\u1ED7 s\u1ED3i vi\u1EC1n s\u1EAFt."
+    icon: {fileID: 21300000, guid: cfc2932751b873e48a6aa4f491f19273, type: 3}
+    kind: 1
+    level: 3
+    rarity: 0
+    price: 120
+    hp: 20
+    mana: 0
+    attack: 0
+    defense: 10
+    speed: 0
+    healPercent: 0
+    manaAmount: 0
+    exp: 0
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 0
+  - id: iron_shield
+    name: "Khi\xEAn s\u1EAFt"
+    note: "\u0110\u1EE1 \u0111\u01B0\u1EE3c thu\u1ED1c n\u1ED5."
+    icon: {fileID: 21300000, guid: c8e6bd757032ff24488e1d1bc7771259, type: 3}
+    kind: 1
+    level: 6
+    rarity: 1
+    price: 350
+    hp: 60
+    mana: 0
+    attack: 0
+    defense: 30
+    speed: 0
+    healPercent: 0
+    manaAmount: 0
+    exp: 0
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 0
+  - id: wolf_shield
+    name: "Khi\xEAn s\xF3i"
+    note: "Gia huy c\u1EE7a k\u1EF5 s\u0129 ph\u01B0\u01A1ng b\u1EAFc."
+    icon: {fileID: 21300000, guid: b3f0d34e427f7fe4b88da248389e00ee, type: 3}
+    kind: 1
+    level: 9
+    rarity: 2
+    price: 900
+    hp: 140
+    mana: 0
+    attack: 0
+    defense: 65
+    speed: 0
+    healPercent: 0
+    manaAmount: 0
+    exp: 0
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 0
+  - id: dragon_shield
+    name: "Khi\xEAn r\u1ED3ng"
+    note: "B\u1ECDc v\u1EA3y r\u1ED3ng."
+    icon: {fileID: 21300000, guid: 1e918d9286ba7a545942779ca1505375, type: 3}
+    kind: 1
+    level: 12
+    rarity: 3
+    price: 2100
+    hp: 260
+    mana: 0
+    attack: 0
+    defense: 115
+    speed: 0
+    healPercent: 0
+    manaAmount: 0
+    exp: 0
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 0
+  - id: holy_shield
+    name: "Th\xE1nh khi\xEAn"
+    note: "\xC1nh s\xE1ng \u0111\u1EA9y l\xF9i l\u1EEDa."
+    icon: {fileID: 21300000, guid: 9526dfde325e666448d1ac07dee7870a, type: 3}
+    kind: 1
+    level: 15
+    rarity: 4
+    price: 5200
+    hp: 420
+    mana: 0
+    attack: 0
+    defense: 180
+    speed: 0
+    healPercent: 0
+    manaAmount: 0
+    exp: 0
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 0
+  - id: cloth
+    name: "\xC1o v\u1EA3i"
+    note: "H\u01A1n l\xE0 kh\xF4ng m\u1EB7c g\xEC."
+    icon: {fileID: 21300000, guid: 3e173d90d8dab554c99b3fd70df60cdc, type: 3}
+    kind: 2
+    level: 1
+    rarity: 0
+    price: 35
+    hp: 10
+    mana: 0
+    attack: 0
+    defense: 4
+    speed: 0
+    healPercent: 0
+    manaAmount: 0
+    exp: 0
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 0
+  - id: leather
+    name: "\xC1o da"
+    note: "Nh\u1EB9 v\xE0 b\u1EC1n."
+    icon: {fileID: 21300000, guid: afd2ae7a5a177ab4bbd1f5e32bd25ec4, type: 3}
+    kind: 2
+    level: 3
+    rarity: 0
+    price: 130
+    hp: 30
+    mana: 0
+    attack: 0
+    defense: 12
+    speed: 0
+    healPercent: 0
+    manaAmount: 0
+    exp: 0
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 0
+  - id: bronze_armor
+    name: "Gi\xE1p \u0111\u1ED3ng"
+    note: "B\u1ED9 gi\xE1p \u0111\u1EA7u ti\xEAn ra h\u1ED3n."
+    icon: {fileID: 5181654206020448988, guid: 3b9a48cccb3c2954db4fb4875f539508, type: 3}
+    kind: 2
+    level: 6
+    rarity: 1
+    price: 420
+    hp: 90
+    mana: 0
+    attack: 0
+    defense: 40
+    speed: 0
+    healPercent: 0
+    manaAmount: 0
+    exp: 0
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 0
+  - id: steel_armor
+    name: "Gi\xE1p th\xE9p"
+    note: "Gi\xE1p chu\u1EA9n c\u1EE7a k\u1EF5 s\u0129."
+    icon: {fileID: -7371509505491802261, guid: e0511c31178513f4698a8f5cc0394304, type: 3}
+    kind: 2
+    level: 9
+    rarity: 2
+    price: 1100
+    hp: 200
+    mana: 0
+    attack: 0
+    defense: 85
+    speed: 0
+    healPercent: 0
+    manaAmount: 0
+    exp: 0
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 0
+  - id: sapphire_armor
+    name: "Gi\xE1p lam ng\u1ECDc"
+    note: "Kh\u1EA3m tinh th\u1EC3, ch\u1ED1ng l\u1EEDa."
+    icon: {fileID: -8038976213705442086, guid: 79803d79149d4914b87e570d9e6c510b, type: 3}
+    kind: 2
+    level: 12
+    rarity: 3
+    price: 2500
+    hp: 380
+    mana: 0
+    attack: 0
+    defense: 150
+    speed: 0
+    healPercent: 0
+    manaAmount: 0
+    exp: 0
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 0
+  - id: royal_armor
+    name: "Gi\xE1p ho\xE0ng kim"
+    note: "Ch\u1EC9 k\u1EF5 s\u0129 gi\u1ECFi nh\u1EA5t \u0111\u01B0\u1EE3c m\u1EB7c."
+    icon: {fileID: -796155573255488767, guid: 3c17f87111494be4e972467135f1ef4d, type: 3}
+    kind: 2
+    level: 15
+    rarity: 4
+    price: 6000
+    hp: 600
+    mana: 0
+    attack: 0
+    defense: 240
+    speed: 0
+    healPercent: 0
+    manaAmount: 0
+    exp: 0
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 0
+  - id: leather_cap
+    name: "M\u0169 da"
+    note: "Che \u0111\u01B0\u1EE3c m\u01B0a."
+    icon: {fileID: 21300000, guid: c895c565009c94a4983d5aa3968b2685, type: 3}
+    kind: 3
+    level: 1
+    rarity: 0
+    price: 25
+    hp: 8
+    mana: 0
+    attack: 0
+    defense: 2
+    speed: 0
+    healPercent: 0
+    manaAmount: 0
+    exp: 0
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 0
+  - id: mage_hat
+    name: "M\u0169 ph\xF9 th\u1EE7y"
+    note: "D\xF9ng chi\xEAu \u0111\u01B0\u1EE3c nhi\u1EC1u h\u01A1n."
+    icon: {fileID: 21300000, guid: f3c3fe8c2245cd74eab459e5230b2983, type: 3}
+    kind: 3
+    level: 4
+    rarity: 1
+    price: 140
+    hp: 15
+    mana: 20
+    attack: 0
+    defense: 0
+    speed: 0
+    healPercent: 0
+    manaAmount: 0
+    exp: 0
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 0
+  - id: iron_helm
+    name: "M\u0169 s\u1EAFt"
+    note: "K\xEDn m\u1EB7t, nh\xECn h\u01A1i h\u1EB9p."
+    icon: {fileID: 21300000, guid: d741ddb11494a3b4b89eb62c1f5dcebb, type: 3}
+    kind: 3
+    level: 6
+    rarity: 1
+    price: 300
+    hp: 70
+    mana: 0
+    attack: 0
+    defense: 22
+    speed: 0
+    healPercent: 0
+    manaAmount: 0
+    exp: 0
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 0
+  - id: star_hat
+    name: "M\u0169 tinh t\xFA"
+    note: "M\u1ED7i ng\xF4i sao l\xE0 m\u1ED9t c\xE2u ch\xFA."
+    icon: {fileID: 21300000, guid: fdc5c5d972bcfa940be871aacfd918d0, type: 3}
+    kind: 3
+    level: 10
+    rarity: 2
+    price: 1000
+    hp: 0
+    mana: 60
+    attack: 40
+    defense: 0
+    speed: 0
+    healPercent: 0
+    manaAmount: 0
+    exp: 0
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 0
+  - id: gold_helm
+    name: "M\u0169 ho\xE0ng kim"
+    note: "S\xE1ng ch\xF3i c\u1EA3 chi\u1EBFn tr\u01B0\u1EDDng."
+    icon: {fileID: 21300000, guid: 5a1d64425054b914f952f20680124712, type: 3}
+    kind: 3
+    level: 12
+    rarity: 3
+    price: 1900
+    hp: 260
+    mana: 0
+    attack: 0
+    defense: 90
+    speed: 0
+    healPercent: 0
+    manaAmount: 0
+    exp: 0
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 0
+  - id: leather_boots
+    name: "Gi\xE0y da"
+    note: "\u0110i nhanh h\u01A1n ch\xE2n \u0111\u1EA5t."
+    icon: {fileID: 21300000, guid: 7be2e4a1a0375ba4aa549da84c0da0c1, type: 3}
+    kind: 4
+    level: 1
+    rarity: 0
+    price: 30
+    hp: 5
+    mana: 0
+    attack: 0
+    defense: 0
+    speed: 4
+    healPercent: 0
+    manaAmount: 0
+    exp: 0
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 0
+  - id: nomad_boots
+    name: "Gi\xE0y l\u1EEF kh\xE1ch"
+    note: "D\xE0nh cho ng\u01B0\u1EDDi \u0111i xa."
+    icon: {fileID: 21300000, guid: fbbbb5997cc4d8045b5d30562dfdb363, type: 3}
+    kind: 4
+    level: 4
+    rarity: 1
+    price: 150
+    hp: 25
+    mana: 0
+    attack: 0
+    defense: 0
+    speed: 6
+    healPercent: 0
+    manaAmount: 0
+    exp: 0
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 0
+  - id: forest_boots
+    name: "Gi\xE0y th\u1EE3 s\u0103n"
+    note: "B\u01B0\u1EDBc \xEAm tr\xEAn l\xE1 kh\xF4."
+    icon: {fileID: 21300000, guid: 00f6481686ed6054789e5dc8010e5377, type: 3}
+    kind: 4
+    level: 7
+    rarity: 1
+    price: 400
+    hp: 0
+    mana: 0
+    attack: 0
+    defense: 15
+    speed: 8
+    healPercent: 0
+    manaAmount: 0
+    exp: 0
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 0
+  - id: steel_boots
+    name: "Gi\xE0y th\xE9p"
+    note: "N\u1EB7ng nh\u01B0ng ch\u1EAFc."
+    icon: {fileID: 21300000, guid: db31a2f6bc803ee4d88765cff01ac1f8, type: 3}
+    kind: 4
+    level: 10
+    rarity: 2
+    price: 950
+    hp: 100
+    mana: 0
+    attack: 0
+    defense: 45
+    speed: 8
+    healPercent: 0
+    manaAmount: 0
+    exp: 0
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 0
+  - id: wind_boots
+    name: "Gi\xE0y gi\xF3"
+    note: "Ch\xE2n g\u1EA7n nh\u01B0 kh\xF4ng ch\u1EA1m \u0111\u1EA5t."
+    icon: {fileID: 21300000, guid: 078de219f2c88244da1bc647c3b58520, type: 3}
+    kind: 4
+    level: 13
+    rarity: 3
+    price: 2300
+    hp: 180
+    mana: 0
+    attack: 0
+    defense: 60
+    speed: 14
+    healPercent: 0
+    manaAmount: 0
+    exp: 0
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 0
+  - id: silver_ring
+    name: "Nh\u1EABn b\u1EA1c"
+    note: "Slime Ch\xFAa hay nu\u1ED1t ph\u1EA3i."
+    icon: {fileID: 21300000, guid: d55a4116bebb2e44c9d1cdd8e3eae006, type: 3}
+    kind: 5
+    level: 2
+    rarity: 0
+    price: 90
+    hp: 0
+    mana: 0
+    attack: 8
+    defense: 0
+    speed: 0
+    healPercent: 0
+    manaAmount: 0
+    exp: 0
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 0
+  - id: power_ring
+    name: "Nh\u1EABn s\u1EE9c m\u1EA1nh"
+    note: "Tay c\u1EA7m ki\u1EBFm nh\u1EB9 h\u1EB3n \u0111i."
+    icon: {fileID: 21300000, guid: 9d07f7c7b70f3544897037645f211bfa, type: 3}
+    kind: 5
+    level: 7
+    rarity: 2
+    price: 480
+    hp: 0
+    mana: 0
+    attack: 45
+    defense: 0
+    speed: 0
+    healPercent: 0
+    manaAmount: 0
+    exp: 0
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 0
+  - id: star_medal
+    name: "Huy ch\u01B0\u01A1ng sao"
+    note: "Huy ch\u01B0\u01A1ng c\u1EE7a k\u1EF5 s\u0129 \u0111\xE3 khu\u1EA5t."
+    icon: {fileID: 21300000, guid: 6fcbd9aa17716e24c8b06151363a0c65, type: 3}
+    kind: 5
+    level: 12
+    rarity: 3
+    price: 2100
+    hp: 0
+    mana: 0
+    attack: 130
+    defense: 0
+    speed: 0
+    healPercent: 0
+    manaAmount: 0
+    exp: 0
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 0
+  - id: bone_necklace
+    name: "V\xF2ng x\u01B0\u01A1ng"
+    note: "B\xF9a may m\u1EAFn c\u1EE7a goblin."
+    icon: {fileID: 21300000, guid: eb7a3b46814044341ad229e67fd21256, type: 3}
+    kind: 6
+    level: 2
+    rarity: 0
+    price: 80
+    hp: 20
+    mana: 5
+    attack: 0
+    defense: 0
+    speed: 0
+    healPercent: 0
+    manaAmount: 0
+    exp: 0
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 0
+  - id: blue_necklace
+    name: "D\xE2y chuy\u1EC1n lam"
+    note: "M\xE1t l\u1EA1nh khi ch\u1EA1m v\xE0o."
+    icon: {fileID: 21300000, guid: 26e360f795034df499d76ed8bfb6a287, type: 3}
+    kind: 6
+    level: 6
+    rarity: 1
+    price: 350
+    hp: 50
+    mana: 30
+    attack: 0
+    defense: 0
+    speed: 0
+    healPercent: 0
+    manaAmount: 0
+    exp: 0
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 0
+  - id: ruby_necklace
+    name: "D\xE2y chuy\u1EC1n ruby"
+    note: "Vi\xEAn ruby \u0111\u1EADp nh\u01B0 tim."
+    icon: {fileID: 21300000, guid: 7d019d13be56d19468d5bf8f03327881, type: 3}
+    kind: 6
+    level: 11
+    rarity: 2
+    price: 1600
+    hp: 200
+    mana: 40
+    attack: 60
+    defense: 0
+    speed: 0
+    healPercent: 0
+    manaAmount: 0
+    exp: 0
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 0
+  - id: holy_cross
+    name: "Th\xE1nh gi\xE1"
+    note: "\u0110\u01B0\u1EE3c ban ph\u01B0\u1EDBc ch\u1ED1ng Ph\xE1p S\u01B0 L\u1EEDa."
+    icon: {fileID: 21300000, guid: f22daea76e726d44584ffc35f81dd57a, type: 3}
+    kind: 6
+    level: 15
+    rarity: 4
+    price: 4200
+    hp: 450
+    mana: 80
+    attack: 0
+    defense: 60
+    speed: 0
+    healPercent: 0
+    manaAmount: 0
+    exp: 0
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 0
+  - id: bread
+    name: "B\xE1nh m\xEC"
+    note: "H\u1ED3i 15% m\xE1u."
+    icon: {fileID: 21300000, guid: d9db2c2f67b4c3043afd07b43a18733f, type: 3}
+    kind: 7
+    level: 1
+    rarity: 0
+    price: 8
+    hp: 0
+    mana: 0
+    attack: 0
+    defense: 0
+    speed: 0
+    healPercent: 15
+    manaAmount: 0
+    exp: 0
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 0
+  - id: potion_hp
+    name: "B\xECnh m\xE1u"
+    note: "H\u1ED3i 35% m\xE1u."
+    icon: {fileID: 21300000, guid: f8e775285c1f44841b86da1733603cf9, type: 3}
+    kind: 7
+    level: 1
+    rarity: 0
+    price: 25
+    hp: 0
+    mana: 0
+    attack: 0
+    defense: 0
+    speed: 0
+    healPercent: 35
+    manaAmount: 0
+    exp: 0
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 0
+  - id: potion_hp_big
+    name: "B\xECnh m\xE1u l\u1EDBn"
+    note: "H\u1ED3i 75% m\xE1u."
+    icon: {fileID: 21300000, guid: 1b7e47a1fe1b9394988800e3219a6817, type: 3}
+    kind: 7
+    level: 1
+    rarity: 1
+    price: 70
+    hp: 0
+    mana: 0
+    attack: 0
+    defense: 0
+    speed: 0
+    healPercent: 75
+    manaAmount: 0
+    exp: 0
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 0
+  - id: potion_mana
+    name: "B\xECnh mana"
+    note: "H\u1ED3i 40 mana, ho\u1EB7c 40% n\u1EBFu nhi\u1EC1u h\u01A1n. \u0110\u01B0\u1EE3c
+      v\u01B0\u1EE3t m\u1EE9c t\u1ED1i \u0111a."
+    icon: {fileID: 21300000, guid: a67924ccd59c379419000c0a98037946, type: 3}
+    kind: 7
+    level: 1
+    rarity: 0
+    price: 30
+    hp: 0
+    mana: 0
+    attack: 0
+    defense: 0
+    speed: 0
+    healPercent: 0
+    manaAmount: 40
+    exp: 0
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 0
+  - id: potion_atk
+    name: "Thu\u1ED1c cu\u1ED3ng n\u1ED9"
+    note: "T\u0103ng 30% t\u1EA5n c\xF4ng trong 60 gi\xE2y."
+    icon: {fileID: 21300000, guid: 43decdfc06a899a42925aa770608371c, type: 3}
+    kind: 7
+    level: 1
+    rarity: 1
+    price: 80
+    hp: 0
+    mana: 0
+    attack: 0
+    defense: 0
+    speed: 0
+    healPercent: 0
+    manaAmount: 0
+    exp: 0
+    buffAttack: 30
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 60
+  - id: potion_def
+    name: "Thu\u1ED1c h\u1ED9 th\u1EC3"
+    note: "T\u0103ng 30% gi\xE1p trong 60 gi\xE2y."
+    icon: {fileID: 21300000, guid: ee048e073dff5044eae4ceb220c8383a, type: 3}
+    kind: 7
+    level: 1
+    rarity: 1
+    price: 80
+    hp: 0
+    mana: 0
+    attack: 0
+    defense: 0
+    speed: 0
+    healPercent: 0
+    manaAmount: 0
+    exp: 0
+    buffAttack: 0
+    buffDefense: 30
+    buffSpeed: 0
+    buffSeconds: 60
+  - id: potion_speed
+    name: "Thu\u1ED1c t\u1ED1c h\xE0nh"
+    note: "Ch\u1EA1y nhanh h\u01A1n 25% trong 45 gi\xE2y."
+    icon: {fileID: 21300000, guid: 4ef9c3f9c9ee3b54c969b35f359aebb6, type: 3}
+    kind: 7
+    level: 1
+    rarity: 1
+    price: 60
+    hp: 0
+    mana: 0
+    attack: 0
+    defense: 0
+    speed: 0
+    healPercent: 0
+    manaAmount: 0
+    exp: 0
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 25
+    buffSeconds: 45
+  - id: exp_book
+    name: "S\xE1ch kinh nghi\u1EC7m"
+    note: "Nh\u1EADn ngay 100 kinh nghi\u1EC7m."
+    icon: {fileID: 21300000, guid: d00137941c47da944a45c38aae5129dc, type: 3}
+    kind: 7
+    level: 1
+    rarity: 2
+    price: 250
+    hp: 0
+    mana: 0
+    attack: 0
+    defense: 0
+    speed: 0
+    healPercent: 0
+    manaAmount: 0
+    exp: 100
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 0
+  - id: mat_slime
+    name: "Nh\u1EF1a slime"
+    note: "C\u01B0\u1EDDng h\xF3a +1, +2. R\u01A1i \u1EDF \u0110\u1ED3ng C\u1ECF
+      Slime."
+    icon: {fileID: 21300000, guid: a2602fadb12535c41a788d77667b8a47, type: 3}
+    kind: 8
+    level: 1
+    rarity: 0
+    price: 15
+    hp: 0
+    mana: 0
+    attack: 0
+    defense: 0
+    speed: 0
+    healPercent: 0
+    manaAmount: 0
+    exp: 0
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 0
+  - id: mat_fang
+    name: Nanh goblin
+    note: "C\u01B0\u1EDDng h\xF3a +3, +4. R\u01A1i \u1EDF B\xE3i Goblin v\xE0 Hoang
+      M\u1EA1c."
+    icon: {fileID: 21300000, guid: e5d1de7331943864480054a5bac52edd, type: 3}
+    kind: 8
+    level: 1
+    rarity: 0
+    price: 30
+    hp: 0
+    mana: 0
+    attack: 0
+    defense: 0
+    speed: 0
+    healPercent: 0
+    manaAmount: 0
+    exp: 0
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 0
+  - id: mat_crystal
+    name: "Tinh th\u1EC3 r\u1EEBng"
+    note: "C\u01B0\u1EDDng h\xF3a +5, +6. R\u01A1i \u1EDF R\u1EEBng Th\xEC Th\u1EA7m."
+    icon: {fileID: 21300000, guid: ce69834670d6b8b44b50f03f9423773d, type: 3}
+    kind: 8
+    level: 4
+    rarity: 1
+    price: 60
+    hp: 0
+    mana: 0
+    attack: 0
+    defense: 0
+    speed: 0
+    healPercent: 0
+    manaAmount: 0
+    exp: 0
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 0
+  - id: mat_iron
+    name: "Qu\u1EB7ng s\u1EAFt"
+    note: "C\u01B0\u1EDDng h\xF3a +7, +8. R\u01A1i \u1EDF Tr\u1EA1i Goblin."
+    icon: {fileID: 21300000, guid: e846a92fe4bc76f4eaca2afab637f4a1, type: 3}
+    kind: 8
+    level: 4
+    rarity: 1
+    price: 110
+    hp: 0
+    mana: 0
+    attack: 0
+    defense: 0
+    speed: 0
+    healPercent: 0
+    manaAmount: 0
+    exp: 0
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 0
+  - id: mat_bone
+    name: "X\u01B0\u01A1ng c\u1ED5"
+    note: "C\u01B0\u1EDDng h\xF3a +9, +10. R\u01A1i \u1EDF Ngh\u0129a \u0110\u1ECBa
+      X\u01B0\u01A1ng."
+    icon: {fileID: 21300000, guid: e4e23a51ef8e5aa418405e3b8be4d932, type: 3}
+    kind: 8
+    level: 7
+    rarity: 2
+    price: 180
+    hp: 0
+    mana: 0
+    attack: 0
+    defense: 0
+    speed: 0
+    healPercent: 0
+    manaAmount: 0
+    exp: 0
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 0
+  - id: stone_luck
+    name: "\u0110\xE1 may m\u1EAFn"
+    note: "B\u1EADt khi c\u01B0\u1EDDng h\xF3a: th\xEAm 15% t\u1EC9 l\u1EC7 th\xE0nh
+      c\xF4ng. \u0110\u1EADp xong l\xE0 m\u1EA5t."
+    icon: {fileID: 21300000, guid: b4f97026f1964f94e982fea9d32ca2a7, type: 3}
+    kind: 8
+    level: 4
+    rarity: 1
+    price: 120
+    hp: 0
+    mana: 0
+    attack: 0
+    defense: 0
+    speed: 0
+    healPercent: 0
+    manaAmount: 0
+    exp: 0
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 0
+  - id: charm_guard
+    name: "B\xF9a h\u1ED9 kh\xED"
+    note: "B\u1EADt khi c\u01B0\u1EDDng h\xF3a: \u0111\u1EADp x\u1ECBt kh\xF4ng m\u1EA5t
+      \u0111\u1ED9 b\u1EC1n, kh\xF4ng v\u1EE1 \u0111\u1ED3. Ch\u1EC9 m\u1EA5t b\xF9a
+      khi x\u1ECBt."
+    icon: {fileID: 21300000, guid: 01699c4f1a7844b40a75d7704263f430, type: 3}
+    kind: 8
+    level: 7
+    rarity: 2
+    price: 260
+    hp: 0
+    mana: 0
+    attack: 0
+    defense: 0
+    speed: 0
+    healPercent: 0
+    manaAmount: 0
+    exp: 0
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 0
+  - id: mat_horn
+    name: "S\u1EEBng Minotaur"
+    note: "H\xE0ng qu\xFD, th\u01B0\u01A1ng nh\xE2n tr\u1EA3 gi\xE1 r\u1EA5t cao."
+    icon: {fileID: 21300000, guid: f23fe36f90d07c6449897ea24f30ef91, type: 3}
+    kind: 8
+    level: 7
+    rarity: 2
+    price: 0
+    hp: 0
+    mana: 0
+    attack: 0
+    defense: 0
+    speed: 0
+    healPercent: 0
+    manaAmount: 0
+    exp: 0
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 0
+  - id: mat_core
+    name: "L\xF5i l\u1EEDa"
+    note: "C\u1EA7n cho c\u1EA5p +10. Ch\u1EC9 Ph\xE1p S\u01B0 L\u1EEDa c\xF3."
+    icon: {fileID: 21300000, guid: c51da10f86359f54ca14b5ca613481d4, type: 3}
+    kind: 8
+    level: 13
+    rarity: 4
+    price: 0
+    hp: 0
+    mana: 0
+    attack: 0
+    defense: 0
+    speed: 0
+    healPercent: 0
+    manaAmount: 0
+    exp: 0
+    buffAttack: 0
+    buffDefense: 0
+    buffSpeed: 0
+    buffSeconds: 0
+  skins:
+  - id: red
+    name: "K\u1EF5 s\u0129 \u0110\u1ECF"
+    note: "\xC1o kho\xE1c c\u1EE7a ch\xE0ng ph\u1EE5 b\u1EBFp ng\xE0y \u0111\u1EA7u
+      t\u1EDBi l\xE0ng."
+    icon: {fileID: 21300000, guid: d266fb09ec581f04aa6cac10a7535a8d, type: 3}
+    sprites:
+    - {fileID: -817289721, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: 1237885495, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: 1305549824, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: -2060497793, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: -1553774666, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: -64365364, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: -490987735, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: 1767166569, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: -1549929548, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: 2133929113, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: 7510027743094058658, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: -5049496960051042213, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: -2551098314080840859, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: -6242164376606552362, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: -8369292476395106991, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: 1924225290559997061, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: 3217807003629156241, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: 2322436442770731874, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: 4025950838232403271, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: 381368400643499555, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: -1717638455237881810, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: 8416188848154742691, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: -2838670598628749093, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: -736085951737203066, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: 874730000360117759, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: 917759979441637335, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: -1252355834960764210, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: -1100770951140091456, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: 263708802948221888, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: 917589617110516534, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: 357447177685919837, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: -6315855612008810014, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: 6798330278508136398, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: -8086673980299973100, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: -7874292044655507329, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: 5208131444195354427, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: -6987794219301479810, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: -20203981865763721, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: -1467618699315559060, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: -8362348726013967261, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: 7867429675002638017, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: 1528111450303863106, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: -184321882672866626, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: 5282580344714913394, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: -5542791883880368963, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: -1323909596465522971, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: -4264642519569569506, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: 6991682273327262166, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: -7722428766660582579, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: 5874374501656079563, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: 8385772769283865049, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: -3504657124631731127, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: -206348822805768985, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: 2599390245111221111, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: -3751654382509973649, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    - {fileID: 4766200910837961934, guid: fa10e51c3fcafba4fb4d3b7a4a6e8a96, type: 3}
+    fx: {r: 1, g: 0.4392157, b: 0.14117648, a: 1}
+    unlockQuest: 
+    price: 0
+    hp: 0
+    attack: 0
+    defense: 0
+  - id: blue
+    name: "K\u1EF5 s\u0129 Lam"
+    note: "Gi\xE1p c\u1EE7a Sao Mai, ng\u01B0\u1EDDi canh b\xECnh minh."
+    icon: {fileID: 21300000, guid: 579dd0dc5f4ab9e4a852e00b98bb09c9, type: 3}
+    sprites:
+    - {fileID: 1072127596, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: 448099759, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: -145639609, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: 2060257365, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: 1051331566, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: 1078097098, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: -2026302431, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: 32893599, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: 1142617577, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: 1803080780, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: -6163601911175252282, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: -2080615348174940345, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: -131247409038478718, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: 5578535799753955595, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: -4433030522816761728, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: 7734343890428578501, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: 1903153797594566232, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: 1019008146485214152, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: -8604345879770115878, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: -2585015272349941960, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: -1927868637742252437, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: -8250874068283699632, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: 6753833470850610344, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: 569757577875450184, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: -5375253830788271427, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: 6916696996729524536, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: -4520036202887779137, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: -7621173986932094257, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: 924327982913066329, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: -2245214180724488395, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: -5480031640052747531, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: 7936715865111567798, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: -7541201279205332177, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: -4776987090252008785, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: 8859639528794139993, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: -5102120050217934846, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: -1672341945493214561, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: 4946609284785417470, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: 2595129438033907954, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: -4692591400528088118, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: 264050123457659180, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: 6115578116252385526, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: -2867070508144201703, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: -5949024592661806281, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: -3713475220383553943, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: -1684784591721400797, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: -7038113357872011576, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: -6270483820270871502, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: 8925884242892075061, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: 14808011355448173, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: 8511455743797902483, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: 158610502217420718, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: -5098225288899961641, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: -2740354357246269002, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: -7042132999471629255, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    - {fileID: -3761439744704371710, guid: 16f14afb5b0b51b46a58a445c9af81a6, type: 3}
+    fx: {r: 0.1764706, g: 1, b: 0.9529412, a: 1}
+    unlockQuest: quest2
+    price: 0
+    hp: 30
+    attack: 0
+    defense: 0
+  - id: yellow
+    name: "K\u1EF5 s\u0129 Kim"
+    note: "Gi\xE1p c\u1EE7a M\u1EB7t Tr\u1EDDi, c\xF2n n\xF3ng nh\u01B0 gi\u1EEFa
+      tr\u01B0a."
+    icon: {fileID: 21300000, guid: 0f534a341dbb207489acae9322bbf122, type: 3}
+    sprites:
+    - {fileID: -296804515, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: -190492139, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: 337778670, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: 23151048, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: -415964859, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: 877675568, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: -1900129058, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: 197126209, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: -178375235, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: 270852919, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: -2869234751102828928, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: -3915248110546875546, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: -2849805782412786114, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: 3432819257499540619, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: -8502276946160880043, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: 3397761068924373890, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: -3513383319150437492, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: -4929000689169309372, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: -6679043957855807470, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: -223611849622226680, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: 1549914427257108310, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: 5885187794789107408, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: -7110581180306953920, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: 6574518415802784986, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: 8248385952943522653, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: -8467889998271041023, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: -7458019580743307259, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: 1458669628114684208, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: -288870384130218616, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: -330469203441575423, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: 4538537711814162815, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: -2656518602061999146, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: -8212190988681017573, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: -4547532126597424806, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: -5165491446288810989, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: -6483857473889392427, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: -763835454589793262, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: 5526767062957900376, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: 3648382191700010858, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: -2089481517146535254, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: -2496479009166864442, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: -2247019780003439851, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: -6678640255438223277, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: -7792381932503683983, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: 8051879337184519356, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: 8357663441215405385, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: -8128320934612942319, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: -2094187134372959404, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: -5545817910045021421, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: 788878861741617849, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: -4948009496446352978, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: 4050437135037162234, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: 5066968681664488814, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: -3995108403466831753, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: -7825008519753110814, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    - {fileID: -763065141167184916, guid: c919f5c4392b3c740924a09e708d3e04, type: 3}
+    fx: {r: 1, g: 0.80784315, b: 0.21960784, a: 1}
+    unlockQuest: Quest3
+    price: 0
+    hp: 40
+    attack: 15
+    defense: 0
+  - id: purple
+    name: "K\u1EF5 s\u0129 T\u1EED"
+    note: "\xC1o cho\xE0ng c\u1EE7a Sao H\xF4m, nh\u1EB9 nh\u01B0 b\xF3ng chi\u1EC1u."
+    icon: {fileID: 21300000, guid: d96a04b658e440b4aa153e64d81a9d43, type: 3}
+    sprites:
+    - {fileID: 943597759, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: -1241980514, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: -1309823957, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: -1260637176, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: 487788860, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: -544232238, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: -1784425916, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: -735712687, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: -37105865, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: -128305611, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: 2342903176433518072, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: 7097294972472484966, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: 5737316188180133801, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: 8956697873545035647, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: 4898818499233057156, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: 3857773729894254628, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: 2843854931556266763, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: -7453296785905129199, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: -8493866099748522755, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: -1387982796750978337, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: 5601819994144566047, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: -5360572288276393902, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: -8147796621374963965, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: 1493340560050717187, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: 3564937403336990693, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: -5326077258287158523, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: -4993295740896084853, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: -1370742193290576117, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: 6325703864897076729, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: 6107800411760119439, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: 4596510317729872211, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: -2023246792629456733, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: 7384249548154069958, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: 1199189369664604748, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: -1044596479778406301, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: -6812264286834225308, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: 834165290439041446, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: 7338927199988601205, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: 138605313394696064, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: -611798630770601184, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: 842417660645358158, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: 5191246966003094427, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: -1543662547646646012, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: -1662970518004617256, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: -4417712063491563563, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: 8923038748051139501, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: 33259354082952662, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: -6035862325725106061, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: 5055817063015212796, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: 3051542915476425746, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: -8096107430597416459, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: -348040452335092452, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: 5642194774132420903, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: 9160468032092138411, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: -8938656964733971090, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    - {fileID: 1469262864897576395, guid: 73f0f48ea2739224c98285ef6a6667a9, type: 3}
+    fx: {r: 0.8392157, g: 0.36078432, b: 1, a: 1}
+    unlockQuest: Story_Camp
+    price: 0
+    hp: 60
+    attack: 30
+    defense: 15
+  - id: white
+    name: "K\u1EF5 s\u0129 B\u1EA1ch Kim"
+    note: "Th\u1EE3 may trong l\xE0ng may ri\xEAng cho ng\u01B0\u1EDDi ch\u1ECBu
+      chi."
+    icon: {fileID: 21300000, guid: c234c296f975d0941887a557f82846f3, type: 3}
+    sprites:
+    - {fileID: -1843859623, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: -314647023, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: 759168098, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: 684816736, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: -609931477, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: 1516917732, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: 953714471, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: -100333519, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: 300093474, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: 1767861832, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: 3211846975483020231, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: 9051655711594612119, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: 2717840298910022652, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: -7654757510323547562, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: 3620584949323837164, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: -756772557872588315, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: -7173673347713210633, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: 322001462007414924, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: 7085429910954881326, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: -4954849282844051093, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: -8916368658040718837, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: 6170818813451328476, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: 4354763115926723852, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: 7030978620463960919, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: 315709435986338137, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: 1278495183288298385, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: -7740363077208179060, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: -732978698077130923, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: -3378042517634684352, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: -456205115909611383, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: -4643083417546573434, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: 8961796670102940762, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: -8099862483977866597, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: -2057533184670943266, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: -3605562679335491862, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: -2164346858324643581, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: 1163973810588420588, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: 2239343322192593845, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: -6570874455881918705, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: 1102369078674481629, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: -8242483922022355561, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: -6211693065287184187, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: 3522121232839343679, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: 3497737136459500779, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: -3645893569900586987, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: -1808382229953410251, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: -3171504048908413483, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: -7598258754923869320, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: 2334022560142622230, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: 756084390970014804, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: 8534289043537302819, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: -4253700283691669100, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: -8404132996109560297, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: 1549800119971881305, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: 2412518397767207972, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    - {fileID: -4797288464588994217, guid: 9100bee183478164bb383fa2bea2593f, type: 3}
+    fx: {r: 0.5882353, g: 0.87058824, b: 1, a: 1}
+    unlockQuest: 
+    price: 3000
+    hp: 80
+    attack: 25
+    defense: 20
+  - id: black
+    name: "H\u1EAFc K\u1EF5 S\u0129"
+    note: "B\u1ED9 gi\xE1p B\xF3ng \u0110\xEAm, gi\u1EDD kh\xF4ng c\xF2n ai ph\u1EA3i
+      s\u1EE3 n\xF3."
+    icon: {fileID: 21300000, guid: e6def71c322a14d42a881fc213ec2ce2, type: 3}
+    sprites:
+    - {fileID: 305669611, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: 1579053003, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: -195490531, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: -1111322990, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: -812366123, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: -1796078546, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: -857318512, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: -3768008, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: -449194321, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: -864290336, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: 3346334019605814887, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: 6107613632993817360, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: 318723934683108386, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: 5836088606810342651, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: 8990096435941423305, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: -5656058172727131493, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: -7329062172065296114, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: 2577922636107643805, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: 3034066624669759900, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: 4722084344634632196, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: 6111369841244443576, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: -7939527268989939637, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: 4017263084290765658, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: 7277769287509633772, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: -3033353729929512825, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: 8726429962888425354, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: 7019106702659145592, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: 517277719278472947, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: -1595779954145477745, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: -9002208067344499507, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: 1885515089452252496, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: 2773700531440298856, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: -8603602397531694379, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: -7650987784408539968, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: 6862566221751675812, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: -4531664159738020691, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: -3638042383382928295, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: -2669345066835581636, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: 3819490442879918677, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: -2948863773814803688, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: 6886393956671964809, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: -7816206215350013, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: -1908561242138341416, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: 5450845766526834551, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: 3036483268429050624, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: 5456075597999026221, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: -3573424787289937065, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: -6451859713363222240, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: -7560528395609228960, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: 3375900310500670148, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: -3207818342554146463, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: -239544747731047114, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: -5800174544281264710, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: 5875477596859906317, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: -6427445185372427987, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    - {fileID: 7351086964647014943, guid: 30e297195b179fc41931022fcb3027f9, type: 3}
+    fx: {r: 1, g: 0.15686275, b: 0.28235295, a: 1}
+    unlockQuest: Quest4
+    price: 0
+    hp: 150
+    attack: 80
+    defense: 40
+  areas:
+  - id: start
+    name: "\u0110\u1EA3o Kh\u1EDFi \u0110\u1EA7u"
+    purpose: "N\u01A1i b\u1EAFt \u0111\u1EA7u. C\xF3 th\u01B0\u01A1ng nh\xE2n, th\u1EE3
+      r\xE8n, th\u1EE3 may, v\xE0 \u0111\u1EA5u tr\u01B0\u1EDDng \u0111\xE1nh theo
+      \u0111\u1EE3t \u1EDF g\xF3c \u0111\xF4ng nam."
+    levels: "An to\xE0n"
+    drops: []
+    unlockQuest: 
+    bounds:
+      serializedVersion: 2
+      x: -9
+      y: -5
+      width: 38
+      height: 24
+    arrival: {x: 1.2, y: 0.6}
+    travelCost: 0
+  - id: meadow
+    name: "\u0110\u1ED3ng C\u1ECF Slime"
+    purpose: "T\u1EADp \u0111\xE1nh, l\xEAn c\u1EA5p \u0111\u1EA7u v\xE0 ki\u1EBFm
+      nh\u1EF1a slime \u0111\u1EC3 c\u01B0\u1EDDng h\xF3a +1, +2. Slime Ch\xFAa \u1EDF
+      ph\xEDa b\u1EAFc r\u01A1i nh\u1EABn b\u1EA1c."
+    levels: "Qu\xE1i c\u1EA5p 1-3"
+    drops:
+    - mat_slime
+    - silver_ring
+    - bread
+    unlockQuest: Quest1
+    bounds:
+      serializedVersion: 2
+      x: 3
+      y: 25
+      width: 27
+      height: 17
+    arrival: {x: 16.9, y: 27}
+    travelCost: 10
+  - id: village
+    name: "L\xE0ng Gi\xF3"
+    purpose: "L\xE0ng \u0111\u1EA7u ti\xEAn. Mua \u0111\u1ED3, r\xE8n \u0111\u1ED3
+      v\xE0 nh\u1EADn nhi\u1EC7m v\u1EE5 c\u1EE7a HiuTao."
+    levels: "An to\xE0n"
+    drops: []
+    unlockQuest: 
+    bounds:
+      serializedVersion: 2
+      x: -43
+      y: -2
+      width: 29
+      height: 18
+    arrival: {x: -29.3, y: 6.4}
+    travelCost: 0
+  - id: goblin
+    name: "B\xE3i Goblin"
+    purpose: "S\u0103n nanh goblin \u0111\u1EC3 c\u01B0\u1EDDng h\xF3a +3, +4. \u0110\u1EA7u
+      l\u0129nh Goblin canh s\u1ED1 h\xE0ng b\u1ECB c\u01B0\u1EDBp."
+    levels: "Qu\xE1i c\u1EA5p 3-5"
+    drops:
+    - mat_fang
+    - potion_hp
+    - bone_necklace
+    unlockQuest: Story_Meadow
+    bounds:
+      serializedVersion: 2
+      x: -40
+      y: -17
+      width: 26
+      height: 12.5
+    arrival: {x: -32, y: -5.5}
+    travelCost: 20
+  - id: guild
+    name: "Th\u1ECB Tr\u1EA5n Guild"
+    purpose: "Tr\u1EE5 s\u1EDF k\u1EF5 s\u0129, c\xF3 th\u1EE3 r\xE8n. Ch\u1EE7 Guild
+      giao nhi\u1EC7m v\u1EE5 Minotaur."
+    levels: "An to\xE0n"
+    drops: []
+    unlockQuest: Story_Meadow
+    bounds:
+      serializedVersion: 2
+      x: -69
+      y: -18
+      width: 29
+      height: 17
+    arrival: {x: -55.7, y: -7.4}
+    travelCost: 0
+  - id: desert
+    name: "Hoang M\u1EA1c Goblin"
+    purpose: "Ch\u1ED7 ki\u1EBFm xu t\u1ED1t: goblin \u0111\xF4ng v\xE0 r\u01A1i
+      nhi\u1EC1u ti\u1EC1n. Di\u1EC7t nh\xF3m canh \u0111\u1EC3 m\u1EDF r\u01B0\u01A1ng
+      l\u1EDBn."
+    levels: "Qu\xE1i c\u1EA5p 5-7"
+    drops:
+    - mat_fang
+    - power_ring
+    - potion_hp
+    unlockQuest: quest2
+    bounds:
+      serializedVersion: 2
+      x: -66
+      y: -34
+      width: 26
+      height: 12.5
+    arrival: {x: -58, y: -22.5}
+    travelCost: 30
+  - id: labyrinth
+    name: "\u0110\u1EA5u Tr\u01B0\u1EDDng Minotaur"
+    purpose: "Boss ch\u01B0\u01A1ng 4. Sau khi th\u1EAFng c\xF3 th\u1EC3 t\u1ED1n
+      40 mana g\u1ECDi l\u1EA1i \u0111\u1EC3 s\u0103n s\u1EEBng b\xE1n l\u1EA5y xu."
+    levels: "Boss c\u1EA5p 8"
+    drops:
+    - mat_horn
+    - steel_armor
+    unlockQuest: quest2
+    bounds:
+      serializedVersion: 2
+      x: -89
+      y: -38
+      width: 23
+      height: 20
+    arrival: {x: -68, y: -28.6}
+    travelCost: 40
+  - id: forest
+    name: "R\u1EEBng Th\xEC Th\u1EA7m"
+    purpose: "S\u0103n tinh th\u1EC3 \u0111\u1EC3 c\u01B0\u1EDDng h\xF3a +5, +6.
+      N\u1EA5m \u0110\u1ED9c V\u01B0\u01A1ng \u1EDF ph\xEDa b\u1EAFc r\u01A1i d\xE2y
+      chuy\u1EC1n."
+    levels: "Qu\xE1i c\u1EA5p 7-9"
+    drops:
+    - mat_crystal
+    - blue_necklace
+    - potion_mana
+    unlockQuest: Quest3
+    bounds:
+      serializedVersion: 2
+      x: 36
+      y: 25
+      width: 30
+      height: 23
+    arrival: {x: 37, y: 33}
+    travelCost: 40
+  - id: camp
+    name: "Tr\u1EA1i Goblin"
+    purpose: "\u0110\xE0o qu\u1EB7ng s\u1EAFt \u0111\u1EC3 c\u01B0\u1EDDng h\xF3a
+      +7, +8. D\u1ECDn s\u1EA1ch tr\u1EA1i \u0111\u1EC3 m\u1EDF kho b\xE1u c\u1EE7a
+      T\xF9 Tr\u01B0\u1EDFng."
+    levels: "Qu\xE1i c\u1EA5p 9-11"
+    drops:
+    - mat_iron
+    - jade_axe
+    - ruby_necklace
+    unlockQuest: Story_Forest
+    bounds:
+      serializedVersion: 2
+      x: 38
+      y: -2
+      width: 31
+      height: 22
+    arrival: {x: 50, y: 19.4}
+    travelCost: 50
+  - id: south
+    name: "L\xE0ng Ph\xEDa Nam"
+    purpose: "Hai ng\xF4i l\xE0ng d\u01B0\u1EDBi ch\xE2n ngh\u0129a \u0111\u1ECBa,
+      ch\u1ED7 ngh\u1EC9 tr\u01B0\u1EDBc tr\u1EADn cu\u1ED1i."
+    levels: "An to\xE0n"
+    drops: []
+    unlockQuest: Story_Camp
+    bounds:
+      serializedVersion: 2
+      x: -35
+      y: -47
+      width: 53
+      height: 24
+    arrival: {x: -33, y: -32}
+    travelCost: 0
+  - id: graveyard
+    name: "Ngh\u0129a \u0110\u1ECBa X\u01B0\u01A1ng"
+    purpose: "S\u0103n x\u01B0\u01A1ng c\u1ED5 \u0111\u1EC3 c\u01B0\u1EDDng h\xF3a
+      +9, +10. K\u1EF5 S\u0129 X\u01B0\u01A1ng gi\u1EEF ki\u1EBFm b\xF3ng \u0111\xEAm."
+    levels: "Qu\xE1i c\u1EA5p 11-14"
+    drops:
+    - mat_bone
+    - shadow_sword
+    - star_medal
+    unlockQuest: Story_Camp
+    bounds:
+      serializedVersion: 2
+      x: -39
+      y: -66
+      width: 57
+      height: 19
+    arrival: {x: 1.5, y: -48.2}
+    travelCost: 60
+  - id: tower
+    name: "\u0110i\u1EC7n Ph\xE1p S\u01B0"
+    purpose: "Tr\u1EADn cu\u1ED1i v\u1EDBi Ph\xE1p S\u01B0 L\u1EEDa. G\u1ECDi l\u1EA1i
+      b\u1EB1ng 40 mana \u0111\u1EC3 s\u0103n l\xF5i l\u1EEDa v\xE0 gi\xE1p NFT."
+    levels: "Boss c\u1EA5p 15"
+    drops:
+    - mat_core
+    - holy_cross
+    unlockQuest: Story_Graveyard
+    bounds:
+      serializedVersion: 2
+      x: -87
+      y: -66
+      width: 48
+      height: 20
+    arrival: {x: -66, y: -56.5}
+    travelCost: 80
+  chapters:
+  - {fileID: 11400000, guid: 8365286a2a09af646a4bea94656697a5, type: 2}
+  - {fileID: 11400000, guid: 2cd9558bfb25f474e89f0bd7bb6afa84, type: 2}
+  - {fileID: 11400000, guid: 4134791cf89196344b2c008cb33ccdab, type: 2}
+  - {fileID: 11400000, guid: ed8b52461b5e0fe47b9598f4622d7aa9, type: 2}
+  - {fileID: 11400000, guid: f6ff8f191008bc64681e30614a174ccf, type: 2}
+  - {fileID: 11400000, guid: 4579407482c43e3428e24d7fa5feceac, type: 2}
+  - {fileID: 11400000, guid: 65717ffe80ca71d43b69692e06c36a7d, type: 2}
+  - {fileID: 11400000, guid: fdb8d5ab184505e449204f277692a368, type: 2}
+  font: {fileID: 11400000, guid: ac5b596f5431a3d4e944346add02c751, type: 2}
+  outline: {fileID: 2100000, guid: 817eeeb48d5703b409251c4e861cc8a7, type: 2}
+  promptPlate: {fileID: 21300000, guid: c80c224f445b64a42adfe903f1f8ab05, type: 3}
+  shadow: {fileID: 21300000, guid: 6dc7aef16431c7443b8e981e3989d283, type: 3}

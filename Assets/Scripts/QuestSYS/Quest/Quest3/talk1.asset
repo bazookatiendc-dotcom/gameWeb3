@@ -13,14 +13,8 @@ MonoBehaviour:
   m_Name: talk1
   m_EditorClassIdentifier: Assembly-CSharp::TalkObjective
   description: "N\xF3i chuy\u1EC7n v\u1EDBi h\u1ED9i tr\u01B0\u1EDFng"
+  displayText: "G\u1EB7p Ch\u1EE7 Guild \u1EDF th\u1ECB tr\u1EA5n ph\xEDa t\xE2y"
   isCompleted: 0
   npcID: npc3
   dialogueToPlay:
   - {fileID: 11400000, guid: 734ca3484a01f83458e4eb3c8c896004, type: 2}
-  - {fileID: 11400000, guid: ff9d48e8029cec34cadcf98b7c53ddb5, type: 2}
-  - {fileID: 11400000, guid: 02b8ef82a4090ee4c8e83f0b87cc183d, type: 2}
-  - {fileID: 11400000, guid: fe3f4505fe2edd14b8931e18d564347d, type: 2}
-  - {fileID: 11400000, guid: fe3f4505fe2edd14b8931e18d564347d, type: 2}
-  - {fileID: 11400000, guid: ffbe0baa5031df147ba02abdeb4a7929, type: 2}
-  - {fileID: 11400000, guid: d0b82aac696fb2e4b9299d11afd3e971, type: 2}
-  - {fileID: 11400000, guid: c44cff639296eb547aab90f00d98d666, type: 2}

@@ -284,6 +284,12 @@ GameObject:
   - component: {fileID: 3178727196508905486}
   - component: {fileID: 8673034857454778942}
   - component: {fileID: 4264627623856535171}
+  - component: {fileID: 9185715756371021079}
+  - component: {fileID: 394422433871995583}
+  - component: {fileID: 5991860881273849714}
+  - component: {fileID: 8153598990777481741}
+  - component: {fileID: 8639354245647067120}
+  - component: {fileID: 1034613757707299439}
   m_Layer: 6
   m_Name: Minotaur
   m_TagString: Untagged
@@ -463,18 +469,184 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f733b8b1ed030e846bca50ca6bbe1de4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NormalEnemy
+  species: minotaur
+  displayName: Minotaur
+  level: 8
+  elite: 1
+  boss: 1
   player: {fileID: 0}
   detectionRange: 6
   attackRange: 2.5
   moveSpeed: 3
+  keepDistance: 0
+  knockbackResistance: 0.7
+  deathFx: {fileID: 11400000, guid: f928d20bbcd96854999c584834cade0a, type: 2}
   showAttackGizmos: 1
   hpBarFill: {fileID: 832455847227725758}
-  maxHealth: 60
-  attackDamage: 8
+  maxHealth: 11700
+  attackDamage: 170
   attackCooldown: 1.5
   defense: 0
-  exp: 10
-  coin: 10
+  exp: 150
+  coin: 500
+--- !u!114 &9185715756371021079
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6822575178484639065}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 06033ddf6b105d54c81c6ab0c20a0a4f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SlamSkill
+  minRange: 0
+  maxRange: 3
+  cooldown: 8
+  minPhase: 0
+  castTime: 0.8
+  damageMultiplier: 1.5
+  sfx: 10
+  telegraph: {fileID: 11400000, guid: 1e371bf5c2653c943aef522cc6644cc9, type: 2}
+  explosion: {fileID: 11400000, guid: e34354cd5ac1f744b8c7daa19f2bada4, type: 2}
+  radius: 2.6
+  atPlayer: 0
+  strikes: 1
+  interval: 0.45
+  scatter: 0
+  shake: 0.35
+  selfDestruct: 0
+--- !u!114 &394422433871995583
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6822575178484639065}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0c75269d4b7323d428da705d65f675dd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LootDropper
+  loot:
+  - itemId: mat_horn
+    chance: 1
+    min: 1
+    max: 2
+  - itemId: steel_armor
+    chance: 0.2
+    min: 1
+    max: 1
+  - itemId: potion_hp_big
+    chance: 1
+    min: 1
+    max: 2
+--- !u!114 &5991860881273849714
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6822575178484639065}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a269cb14430166c4e8b9f426327dfc7d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ChargeSkill
+  minRange: 3
+  maxRange: 8
+  cooldown: 9
+  minPhase: 0
+  castTime: 0.7
+  damageMultiplier: 1.4
+  sfx: 7
+  speed: 13
+  distance: 7
+  hitRadius: 1.2
+  trail: {r: 1, g: 0.5, b: 0.3, a: 0.5}
+  startFx: {fileID: 0}
+  repeats: 2
+  slashFx: {fileID: 0}
+--- !u!114 &8153598990777481741
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6822575178484639065}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6b7a66b1a3cc73f449933461b9d91026, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpinSkill
+  minRange: 0
+  maxRange: 5
+  cooldown: 14
+  minPhase: 1
+  castTime: 0.8
+  damageMultiplier: 0.7
+  sfx: 6
+  radius: 2.1
+  seconds: 2.6
+  speed: 4.4
+  tick: 0.35
+  color: {r: 1, g: 0.75, b: 0.45, a: 1}
+--- !u!114 &8639354245647067120
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6822575178484639065}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 478ce21a86cff9947b0f56918db6bb77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LeapSkill
+  minRange: 3
+  maxRange: 8
+  cooldown: 12
+  minPhase: 1
+  castTime: 0.5
+  damageMultiplier: 1.7
+  sfx: 10
+  radius: 2.2
+  airTime: 0.8
+  height: 4
+  hops: 2
+  shake: 0.45
+  color: {r: 1, g: 0.75, b: 0.45, a: 1}
+  shards: 0
+  shard: {fileID: 0}
+--- !u!114 &1034613757707299439
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6822575178484639065}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 777baf2ab46da07439f3627e2705812c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LaneSkill
+  minRange: 0
+  maxRange: 8
+  cooldown: 13
+  minPhase: 2
+  castTime: 0.8
+  damageMultiplier: 1.5
+  sfx: 10
+  blast: {fileID: 11400000, guid: e34354cd5ac1f744b8c7daa19f2bada4, type: 2}
+  color: {r: 1, g: 1, b: 1, a: 1}
+  lift: 0
+  blastScale: 1.8
+  length: 9
+  halfWidth: 0.8
+  lanes: 3
+  fan: 32
+  travel: 0.05
 --- !u!1 &9021168338955490910
 GameObject:
   m_ObjectHideFlags: 0

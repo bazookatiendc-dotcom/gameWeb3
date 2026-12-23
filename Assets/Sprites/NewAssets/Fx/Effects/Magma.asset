@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6d5eeb25456668648a54ed160c0bb1cf, type: 3}
+  m_Name: Magma
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteFx
+  frames:
+  - {fileID: -1553152082, guid: 61992d5a8e810cb4492101658342609c, type: 3}
+  - {fileID: -1120905248, guid: 61992d5a8e810cb4492101658342609c, type: 3}
+  - {fileID: 1761864793, guid: 61992d5a8e810cb4492101658342609c, type: 3}
+  - {fileID: 1639808932, guid: 61992d5a8e810cb4492101658342609c, type: 3}
+  - {fileID: 1373812133, guid: 61992d5a8e810cb4492101658342609c, type: 3}
+  - {fileID: 512936310, guid: 61992d5a8e810cb4492101658342609c, type: 3}
+  - {fileID: -193562140, guid: 61992d5a8e810cb4492101658342609c, type: 3}
+  - {fileID: -482305247, guid: 61992d5a8e810cb4492101658342609c, type: 3}
+  - {fileID: -1738818584, guid: 61992d5a8e810cb4492101658342609c, type: 3}
+  - {fileID: -66106901, guid: 61992d5a8e810cb4492101658342609c, type: 3}
+  - {fileID: -3310167051026260025, guid: 61992d5a8e810cb4492101658342609c, type: 3}
+  - {fileID: 5239701164803589650, guid: 61992d5a8e810cb4492101658342609c, type: 3}
+  - {fileID: 1937428501111558431, guid: 61992d5a8e810cb4492101658342609c, type: 3}
+  fps: 18
+  tint: {r: 1, g: 1, b: 1, a: 1}
+  scale: 1
+  sortingOrder: 20
+  spin: 0
+  glow: 0

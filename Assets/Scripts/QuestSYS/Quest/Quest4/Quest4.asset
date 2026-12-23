@@ -13,15 +13,27 @@ MonoBehaviour:
   m_Name: Quest4
   m_EditorClassIdentifier: Assembly-CSharp::QuestSO
   questID: Quest4
-  title: "\u0110\xE1nh b\u1EA1i Evil"
-  description: "\u0110\xE1nh b\u1EA1i Evil"
+  title: "B\xF3ng \u0110\xEAm v\xE0 Ng\u1ECDn L\u1EEDa"
+  description: "Tr\u01B0\u1EDBc c\u1EEDa \u0111i\u1EC7n l\xE0 hi\u1EC7p s\u0129 cu\u1ED1i
+    c\xF9ng, k\u1EBB m\xE0 ai c\u0169ng g\u1ECDi l\xE0 Th\u1EA7n Ch\u1EBFt. Sau l\u01B0ng
+    h\u1EAFn l\xE0 Ph\xE1p S\u01B0 L\u1EEDa, v\xE0 ch\u1ECB c\u1EE7a Linh."
   objectives:
   - {fileID: 11400000, guid: 309a6367da995d947ba0888433f98bbe, type: 2}
+  - {fileID: 11400000, guid: cef138f6744215541ba2bc044bb7c672, type: 2}
   - {fileID: 11400000, guid: 858d1e85dba53df45ad175e8253dcd31, type: 2}
   - {fileID: 11400000, guid: 34a118d5c9d9ff24197b14c6b00e84fb, type: 2}
   reward:
-    gold: 200
-    exp: 200
-  prerequisiteQuest: {fileID: 0}
+    gold: 3000
+    exp: 800
+    items:
+    - id: holy_sword
+      count: 1
+    - id: mat_core
+      count: 1
+    - id: exp_book
+      count: 2
+    - id: charm_guard
+      count: 3
+  prerequisiteQuest: {fileID: 11400000, guid: 65717ffe80ca71d43b69692e06c36a7d, type: 2}
   isRepeatable: 0
   dialogueAfterCompleted: {fileID: 11400000, guid: 7f3747884cfb95949b2534afab6656f0, type: 2}

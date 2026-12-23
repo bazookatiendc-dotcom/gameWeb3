@@ -13,12 +13,8 @@ MonoBehaviour:
   m_Name: TalkEnd
   m_EditorClassIdentifier: Assembly-CSharp::TalkObjective
   description: "T\xECm ch\u1EE7 guild"
+  displayText: "B\xE1o tin cho Ch\u1EE7 Guild"
   isCompleted: 0
   npcID: npc3
   dialogueToPlay:
   - {fileID: 11400000, guid: 51576be1a14efb4409ed14b9e81d395f, type: 2}
-  - {fileID: 11400000, guid: c20b63a377559244ebaec36b34e8ee4f, type: 2}
-  - {fileID: 11400000, guid: fc17e37531738204fadcd4790648037b, type: 2}
-  - {fileID: 11400000, guid: c22f51b08c78a8b44aff17b94c21e13c, type: 2}
-  - {fileID: 11400000, guid: 97183694815214849aaa67cdb5135da5, type: 2}
-  - {fileID: 11400000, guid: 7d2166791d6e29546b30139e37a8f76d, type: 2}

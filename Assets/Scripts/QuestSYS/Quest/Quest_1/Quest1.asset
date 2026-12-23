@@ -13,8 +13,12 @@ MonoBehaviour:
   m_Name: Quest1
   m_EditorClassIdentifier: Assembly-CSharp::QuestSO
   questID: Quest1
-  title: "\u0110i theo Anhb"
-  description: "\u0110i theo Anhb"
+  title: "K\u1EBB t\u1EEB nh\xE0 b\u1EBFp"
+  description: "Ch\u1ECB c\u1EE7a Linh b\u1ECB Ph\xE1p S\u01B0 L\u1EEDa giam trong
+    \u0111i\u1EC7n ph\xEDa nam. C\xF4 t\u1EDBi Guild xin m\u1ED9t k\u1EF5 s\u0129,
+    Guild l\u1EA1i c\u1EED b\u1EA1n: ng\u01B0\u1EDDi r\u1EEDa b\xE1t \xE1o \u0111\u1ECF,
+    kh\xF4ng t\xEAn, kh\xF4ng huy hi\u1EC7u. B\u1ED1n con \u0111\u01B0\u1EDDng t\u1EDBi
+    \u0111i\u1EC7n \u0111\u1EC1u c\xF3 m\u1ED9t hi\u1EC7p s\u0129 canh gi\u1EEF."
   objectives:
   - {fileID: 11400000, guid: 09c7924f756578845bd9a1c6b071ff33, type: 2}
   - {fileID: 11400000, guid: 8169a20cb4f204a4bbd537c14d7adc97, type: 2}
@@ -23,7 +27,16 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 9a7255d6972fbc1419543f3c00e9b453, type: 2}
   reward:
     gold: 100
-    exp: 10
+    exp: 20
+    items:
+    - id: wood_sword
+      count: 1
+    - id: bread
+      count: 5
+    - id: potion_hp
+      count: 2
+    - id: stone_luck
+      count: 1
   prerequisiteQuest: {fileID: 0}
   isRepeatable: 0
   dialogueAfterCompleted: {fileID: 11400000, guid: 607cb4ae706185043bee97f9caec2c07, type: 2}

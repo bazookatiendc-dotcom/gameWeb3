@@ -1,8 +1,8 @@
-﻿using UnityEngine;
-using UnityEngine.UI;
-using System.Collections;
 using TMPro;
+using UnityEngine;
+using UnityEngine.UI;
 
+/// <summary>Một giáp NFT trong túi: mặc/tháo, mint và niêm yết lên chợ.</summary>
 public class InventorySlotUI : MonoBehaviour
 {
     [Header("UI Elements")]
@@ -10,124 +10,133 @@ public class InventorySlotUI : MonoBehaviour
     public Image frameImage;
     public Button actionButton;
     public Button btnEquid;
-    public Text buttonText;
-    public TextMeshProUGUI walletText;
-    public TextMeshProUGUI error;
-    public GameObject showData;
+    public TextMeshProUGUI buttonText;
+    public TextMeshProUGUI equipText;
+    public TextMeshProUGUI nameText;
+    public TextMeshProUGUI statsText;
 
     [Header("Item Data")]
     public ItemData currentItem;
     private string documentId;
-    private bool isMinted = false;
+    private bool isListed = false;
+    private bool busy;
+    private string mintedTokenId; // đã là NFT → chỉ cần niêm yết, không mint lại
 
-    public void Setup(ItemData data, TextMeshProUGUI wallet, string docId, bool mintedStatus = false)
+    private string ReadyButtonText => string.IsNullOrEmpty(mintedTokenId) ? "Mint NFT" : "Bán lên chợ";
+
+    private bool Worn => PlayerGear.Instance != null && PlayerGear.Instance.WearsNft && PlayerGear.Instance.Data.nft.docId == documentId;
+
+    public void Setup(ItemData data, string docId, string tokenId = "")
     {
         currentItem = data;
-        walletText = wallet;
         documentId = docId;
-        isMinted = mintedStatus;
-     
-        if (currentItem != null)
-        {
-            iconImage.sprite = currentItem.itemIcon;
-            iconImage.enabled = true;
-        }
+        mintedTokenId = tokenId;
 
-        if (isMinted)
-        {
-            SetAsNFTStyle();
-        }
-        else if(currentItem.basePrice == "")
-        {
-            actionButton.interactable = false;
-        }
-        else
-        {
-            buttonText.text = "MINT NFT";
-            actionButton.interactable = true;
-        }
+        iconImage.sprite = currentItem.itemIcon;
+        iconImage.enabled = true;
+        nameText.text = NameOf(currentItem);
+        statsText.text = StatsOf(currentItem);
 
         actionButton.onClick.RemoveAllListeners();
         actionButton.onClick.AddListener(OnMintButtonClick);
+        btnEquid.onClick.RemoveAllListeners();
+        btnEquid.onClick.AddListener(OnEquipClick);
+
+        PlayerGear.Changed += Refresh;
+        Refresh();
     }
 
-    public void SetAsNFTStyle()
-    {
-        isMinted = true;
-        buttonText.text = "ON MARKET";
-        actionButton.interactable = false;
+    private void OnDestroy() => PlayerGear.Changed -= Refresh;
 
-        if (frameImage != null)
-        {
-            frameImage.color = new Color(1f, 0.84f, 0f);
-        }
+    public static string NameOf(ItemData item) => string.IsNullOrEmpty(item.itemName) ? "Giáp cổ" : item.itemName;
+
+    public static string StatsOf(ItemData item) =>
+        $"Tấn công +{Value(item.attack)}  Giáp +{Value(item.armor)}\nMáu +{Value(item.hp)}  Mana +{Value(item.mana)}";
+
+    private static string Value(string number) => Firestore.ParseFloat(number).ToString("0");
+
+    private void Refresh()
+    {
+        if (busy || isListed) return;
+        bool worn = Worn;
+        equipText.text = worn ? "Tháo ra" : "Mặc";
+        buttonText.text = ReadyButtonText;
+        btnEquid.interactable = true;
+        actionButton.interactable = !worn && !string.IsNullOrEmpty(currentItem.basePrice); // đang mặc thì phải tháo ra mới bán được
+        if (frameImage != null) frameImage.enabled = worn;
+    }
+
+    private void OnEquipClick()
+    {
+        if (PlayerGear.Instance == null || busy || isListed) return;
+        if (Worn) PlayerGear.Instance.Unequip(GearKind.Armor);
+        else PlayerGear.Instance.EquipNft(documentId, currentItem);
     }
 
     public async void OnMintButtonClick()
     {
-        string myWallet = walletText.text.Trim();
-        if (string.IsNullOrEmpty(myWallet) || myWallet.Length < 10) return;
+        string wallet = ShowWalletAddress.CurrentWallet;
+        if (wallet == "" || Worn) return;
 
-        actionButton.interactable = false;
-        buttonText.text = "MINTING...";
+        busy = true;
+        actionButton.interactable = btnEquid.interactable = false; // không cho trang bị vật phẩm đang mint dở
 
         try
         {
-           
-            string tokenId = await Web3Manager.Instance.MintNFT(myWallet, currentItem.itemId, currentItem, documentId);
+            if (string.IsNullOrEmpty(mintedTokenId))
+            {
+                buttonText.text = "Đang mint...";
+                string tokenId = await Web3Manager.Instance.MintNFT(wallet, currentItem);
 
-            if (tokenId != "failed")
-            {
-                Web3Manager.Instance.StartCoroutine(Web3Manager.Instance.PostToMarketplace(tokenId, myWallet, currentItem.itemId, currentItem));
-                //Web3Manager.Instance.StartCoroutine(Web3Manager.Instance.UpdateFirebaseMintStatus(tokenId, documentId, myWallet));
-                Web3Manager.Instance.StartCoroutine(Web3Manager.Instance.DeleteItemFromFirebase(myWallet, documentId,this.gameObject));
-                SetAsNFTStyle();
-                if (error != null) error.text = "Đang xử lý niêm yết ngầm...";
-                _ = Web3Manager.Instance.ListNFT(tokenId, currentItem.basePrice);
+                if (tokenId == "failed")
+                {
+                    Failed("Mint không thành công, vật phẩm vẫn còn trong túi");
+                    return;
+                }
+
+                mintedTokenId = tokenId;
+                FirestoreManager.Instance.SetInventoryTokenId(wallet, documentId, tokenId);
             }
-            else
+
+            // Slot có thể đã bị hủy nếu người chơi mở lại inventory trong lúc chờ giao dịch
+            if (this != null) buttonText.text = "Đang bán...";
+
+            // Chỉ đưa lên Marketplace và xóa khỏi inventory khi đã niêm yết thành công trên blockchain
+            string listResult = await Web3Manager.Instance.ListNFT(mintedTokenId, currentItem.basePrice);
+            if (listResult != "success")
             {
-                ResetButton();
+                Failed("Chưa niêm yết được, bấm lại để thử tiếp");
+                return;
             }
+
+            isListed = true;
+            if (this != null) buttonText.text = "Đã lên chợ";
+            FirestoreManager.Instance.AddToMarketplace(wallet, currentItem, mintedTokenId, posted =>
+            {
+                if (!posted)
+                {
+                    // Vẫn giữ trong inventory để bấm bán lại, nếu xóa thì vật phẩm biến mất ở cả hai nơi
+                    isListed = false;
+                    Failed("Chưa đưa lên chợ được, bấm lại để thử tiếp");
+                    return;
+                }
+                FirestoreManager.Instance.DeleteInventoryItem(wallet, documentId, _ =>
+                {
+                    if (this != null) Destroy(gameObject);
+                });
+            });
         }
         catch (System.Exception e)
         {
-            if (error != null) error.text = "Lỗi: " + e.Message;
-            ResetButton();
+            Debug.LogError("Mint/List lỗi: " + e);
+            Failed("Giao dịch lỗi, vật phẩm vẫn còn trong túi");
         }
     }
 
-    private void ResetButton()
+    private void Failed(string message)
     {
-        if (this != null && !isMinted)
-        {
-            actionButton.interactable = true;
-            buttonText.text = "MINT NFT";
-        }
-    }
-
-    public void Equided()
-    {
-        string myWallet = walletText.text.Trim();
-        if (string.IsNullOrEmpty(myWallet) || myWallet.Length < 10) return;
-        PlayerStats.Instance.strength += float.Parse(currentItem.attack);
-        PlayerStats.Instance.maxHp += float.Parse(currentItem.hp);
-        PlayerStats.Instance.currentHp += float.Parse(currentItem.hp);
-        PlayerStats.Instance.maxMana += float.Parse(currentItem.mana);
-        PlayerStats.Instance.currentMana += float.Parse(currentItem.mana);
-        PlayerStats.Instance.defense += float.Parse(currentItem.armor);
-        PlayerStats.Instance.SaveData();
-        Web3Manager.Instance.StartCoroutine(Web3Manager.Instance.DeleteItemFromFirebase(myWallet, documentId, this.gameObject));
-        btnEquid.interactable = false;
-    }
-
-    public void ShowDataItem()
-    {
-        GameObject instance = Instantiate(showData);
-        DataItemUI dataUI = instance.GetComponent<DataItemUI>();
-        if (dataUI != null)
-        {
-            dataUI.SetValueData(currentItem); // truyền thẳng item vào
-        }
+        Toast.Show(message, Toast.Bad);
+        busy = false;
+        if (this != null) Refresh();
     }
 }
